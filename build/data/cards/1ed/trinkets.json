@@ -5,7 +5,7 @@
     "color": "gold",
     "type": "basic skill - ranged",
     "tier": null,
-    "text": "**Choose one –**\n1. You may remove the Turret. Move up to 3 spaces and place the Turret into a space adjacent to you. It counts as terrain.\n2. An enemy hero in range of both you and the turret discards a card, if able.\n3. Defeat a minion in range of both you and the turret.",
+    "text": "**Choose one –**\n- You may remove the Turret. Move up to 3 spaces and place the Turret into a space adjacent to you. It counts as terrain.\n- An enemy hero in range of both you and the turret discards a card, if able.\n- Defeat a minion in range of both you and the turret.",
     "alternative": false
   },
   {
@@ -14,7 +14,7 @@
     "color": "gold",
     "type": "basic skill - ranged",
     "tier": "H",
-    "text": "**Choose one –**\n1. You may remove the Turret. Move up to 2 spaces and place the Turret into a space adjacent to you. It counts as terrain.\n2. An enemy hero in range of both you and the turret discards a card, if able.",
+    "text": "**Choose one –**\n- You may remove the Turret. Move up to 2 spaces and place the Turret into a space adjacent to you. It counts as terrain.\n- An enemy hero in range of both you and the turret discards a card, if able.",
     "alternative": false
   },
   {
@@ -23,7 +23,7 @@
     "color": "silver",
     "type": "basic skill",
     "tier": null,
-    "text": "**Choose one –**\n1. You may remove the Turret. Place the Turret into a space adjacent to you. It counts as terrain.\n2. Remove the Turret. Move up to 3 spaces.",
+    "text": "**Choose one –**\n- You may remove the Turret. Place the Turret into a space adjacent to you. It counts as terrain.\n- Remove the Turret. Move up to 3 spaces.",
     "alternative": false
   },
   {

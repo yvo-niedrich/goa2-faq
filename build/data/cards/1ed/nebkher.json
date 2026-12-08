@@ -5,7 +5,7 @@
     "color": "gold",
     "type": "basic skill - ranged",
     "tier": null,
-    "text": "**Choose one –**\n1. Perform the primary action of the card in the previous turn slot of an enemy hero in range; apply no item bonuses. If you would place a token, place an illusion token instead. Ignore effects that give markers.\n2. Defeat a minion adjacent to you.",
+    "text": "**Choose one –**\n- Perform the primary action of the card in the previous turn slot of an enemy hero in range; apply no item bonuses. If you would place a token, place an illusion token instead. Ignore effects that give markers.\n- Defeat a minion adjacent to you.",
     "alternative": false
   },
   {
@@ -23,7 +23,7 @@
     "color": "silver",
     "type": "basic skill - radius",
     "tier": null,
-    "text": "**Choose one –**\n1. You swap with an illusion token in radius.\n2. You swap with a friendly minion in radius.\n3. You are defeated. Enemies gain no coins.\n4. **Next turn:** Gain +2 Initiative.",
+    "text": "**Choose one –**\n- You swap with an illusion token in radius.\n- You swap with a friendly minion in radius.\n- You are defeated. Enemies gain no coins.\n- **Next turn:** Gain +2 Initiative.",
     "alternative": false
   },
   {
@@ -50,7 +50,7 @@
     "color": "red",
     "type": "attack - ranged",
     "tier": "I",
-    "text": "**Choose one –**\n1. Before the attack: Move a friendly minion in range up to 3 spaces to a space adjacent to an enemy hero in range. Target that hero.\n2. Target a minion adjacent to you.",
+    "text": "**Choose one –**\n- Before the attack: Move a friendly minion in range up to 3 spaces to a space adjacent to an enemy hero in range. Target that hero.\n- Target a minion adjacent to you.",
     "alternative": false
   },
   {
@@ -77,7 +77,7 @@
     "color": "red",
     "type": "attack - ranged",
     "tier": "II",
-    "text": "**Choose one –**\n1. Before the attack: Move a friendly minion in range up to 4 spaces to a space adjacent to an enemy hero in range. Target that hero.\n2. Target a minion adjacent to you.",
+    "text": "**Choose one –**\n- Before the attack: Move a friendly minion in range up to 4 spaces to a space adjacent to an enemy hero in range. Target that hero.\n- Target a minion adjacent to you.",
     "alternative": false
   },
   {
@@ -131,7 +131,7 @@
     "color": "red",
     "type": "attack - ranged",
     "tier": "III",
-    "text": "**Choose one –**\n1. Before the attack: Move a friendly minion in range up to 4 spaces to a space adjacent to an enemy hero in range. Target that hero.\n2. Target a minion adjacent to you.\nYou may choose both.",
+    "text": "**Choose one –**\n- Before the attack: Move a friendly minion in range up to 4 spaces to a space adjacent to an enemy hero in range. Target that hero.\n- Target a minion adjacent to you.\nYou may choose both.",
     "alternative": false
   },
   {

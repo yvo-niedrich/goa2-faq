@@ -5,7 +5,7 @@
     "color": "gold",
     "type": "basic skill - ranged",
     "tier": null,
-    "text": "**Choose one –**\n1. A hero in range with an unresolved card may choose to retrieve that card. If they do not, name a color; that hero discards a card of that color, if able.\n2. Defeat a minion adjacent to you.",
+    "text": "**Choose one –**\n- A hero in range with an unresolved card may choose to retrieve that card. If they do not, name a color; that hero discards a card of that color, if able.\n- Defeat a minion adjacent to you.",
     "alternative": false
   },
   {
@@ -23,7 +23,7 @@
     "color": "silver",
     "type": "basic skill",
     "tier": null,
-    "text": "The nearest friendly hero names a color, you may then **choose one –**\n1. Discard a card of that color. If you do, perform any one action on that card.\n2. Retrieve a discarded card of that color.",
+    "text": "The nearest friendly hero names a color, you may then **choose one –**\n- Discard a card of that color. If you do, perform any one action on that card.\n- Retrieve a discarded card of that color.",
     "alternative": false
   },
   {
