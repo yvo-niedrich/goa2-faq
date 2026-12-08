@@ -5,7 +5,7 @@
     "color": "gold",
     "type": "basic skill",
     "tier": null,
-    "text": "If your discard is empty, **choose one –**\n1. An enemy hero adjacent to you discards a card, if able.\nYou then move 2 spaces in a straight line, if able.\n2. Defeat a non-heavy minion adjacent to you.",
+    "text": "If your discard is empty, **choose one –**\n- An enemy hero adjacent to you discards a card, if able.\nYou then move 2 spaces in a straight line, if able.\n- Defeat a non-heavy minion adjacent to you.",
     "alternative": false
   },
   {
@@ -50,7 +50,7 @@
     "color": "red",
     "type": "attack - ranged",
     "tier": "I",
-    "text": "**Choose one –**\n1. Target a unit adjacent to you.\n2. Target a hero in range, adjacent to your friendly hero.",
+    "text": "**Choose one –**\n- Target a unit adjacent to you.\n- Target a hero in range, adjacent to your friendly hero.",
     "alternative": false
   },
   {
@@ -77,7 +77,7 @@
     "color": "red",
     "type": "attack - ranged",
     "tier": "II",
-    "text": "**Choose one –**\n1. Target a unit adjacent to you.\n2. Target a hero in range, adjacent to your friendly hero.",
+    "text": "**Choose one –**\n- Target a unit adjacent to you.\n- Target a hero in range, adjacent to your friendly hero.",
     "alternative": false
   },
   {
@@ -131,7 +131,7 @@
     "color": "red",
     "type": "attack - ranged",
     "tier": "III",
-    "text": "**Choose one, or both,** in any order\n1. Target a unit adjacent to you.\n2. Target a hero in range, adjacent to your friendly hero and not adjacent to you.",
+    "text": "**Choose one, or both,** in any order\n- Target a unit adjacent to you.\n- Target a hero in range, adjacent to your friendly hero and not adjacent to you.",
     "alternative": false
   },
   {

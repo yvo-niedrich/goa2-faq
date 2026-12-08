@@ -5,7 +5,7 @@
     "color": "gold",
     "type": "basic skill",
     "tier": null,
-    "text": "**Choose one –**\n1. Push an enemy hero adjacent to you up to 3 spaces; if that hero is pushed into another zone, that hero discards a card, or is defeated.\n2. Defeat a minion adjacent to you.",
+    "text": "**Choose one –**\n- Push an enemy hero adjacent to you up to 3 spaces; if that hero is pushed into another zone, that hero discards a card, or is defeated.\n- Defeat a minion adjacent to you.",
     "alternative": false
   },
   {

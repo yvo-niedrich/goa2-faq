@@ -23,7 +23,7 @@
     "color": "silver",
     "type": "basic skill - radius",
     "tier": null,
-    "text": "**Choose one –**\n1. **This round:** You and friendly units in radius cannot be moved, pushed, swapped, or forced to move by enemy heroes.\n2. If your discard is empty, retrieve this card.",
+    "text": "**Choose one –**\n- **This round:** You and friendly units in radius cannot be moved, pushed, swapped, or forced to move by enemy heroes.\n- If your discard is empty, retrieve this card.",
     "alternative": false
   },
   {
@@ -41,7 +41,7 @@
     "color": "blue",
     "type": "skill",
     "tier": "I",
-    "text": "**Choose one –**\n1. Remove a token adjacent to you.\n2. Push an enemy minion adjacent to you up to 2 spaces.",
+    "text": "**Choose one –**\n- Remove a token adjacent to you.\n- Push an enemy minion adjacent to you up to 2 spaces.",
     "alternative": false
   },
   {
@@ -68,7 +68,7 @@
     "color": "blue",
     "type": "skill",
     "tier": "II",
-    "text": "Move up to 1 space, then **Choose one –**\n1. Remove a token adjacent to you.\n2. Push an enemy minion adjacent to you up to 2 spaces.",
+    "text": "Move up to 1 space, then **Choose one –**\n- Remove a token adjacent to you.\n- Push an enemy minion adjacent to you up to 2 spaces.",
     "alternative": false
   },
   {
@@ -122,7 +122,7 @@
     "color": "blue",
     "type": "skill",
     "tier": "III",
-    "text": "Move up to 1 space, then **Choose one –**\n1. Remove a token adjacent to you.\n2. Push an enemy unit adjacent to you up to 2 spaces.",
+    "text": "Move up to 1 space, then **Choose one –**\n- Remove a token adjacent to you.\n- Push an enemy unit adjacent to you up to 2 spaces.",
     "alternative": false
   },
   {

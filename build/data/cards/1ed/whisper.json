@@ -5,7 +5,7 @@
     "color": "gold",
     "type": "basic skill - ranged",
     "tier": null,
-    "text": "**Choose one –**\n1. An enemy hero in range discards a card, if able; then, if able, that hero moves the number of spaces equal to that card's printed movement value in a straight line.\n2. Defeat a minion adjacent to you.",
+    "text": "**Choose one –**\n- An enemy hero in range discards a card, if able; then, if able, that hero moves the number of spaces equal to that card's printed movement value in a straight line.\n- Defeat a minion adjacent to you.",
     "alternative": false
   },
   {
@@ -23,7 +23,7 @@
     "color": "silver",
     "type": "basic skill - radius",
     "tier": null,
-    "text": "If an enemy hero in radius has a card in their discard, **choose one –**\n1. **This turn:** You are immune to attacks.\n2. You may retrieve a discarded card.",
+    "text": "If an enemy hero in radius has a card in their discard, **choose one –**\n- **This turn:** You are immune to attacks.\n- You may retrieve a discarded card.",
     "alternative": false
   },
   {
@@ -95,7 +95,7 @@
     "color": "blue",
     "type": "skill - ranged",
     "tier": "II",
-    "text": "An enemy hero in range **chooses one –** 1. That hero discards a card, if able.\n2. You defeat a minion adjacent to you.",
+    "text": "An enemy hero in range **chooses one –**\n- That hero discards a card, if able.\n- You defeat a minion adjacent to you.",
     "alternative": true
   },
   {
@@ -149,7 +149,7 @@
     "color": "blue",
     "type": "skill - ranged",
     "tier": "III",
-    "text": "An enemy hero in range **chooses one –** 1. That hero discards a card, or is defeated.\n2. You defeat up to 3 minions adjacent to you.",
+    "text": "An enemy hero in range **chooses one –**\n- That hero discards a card, or is defeated.\n- You defeat up to 3 minions adjacent to you.",
     "alternative": true
   },
   {

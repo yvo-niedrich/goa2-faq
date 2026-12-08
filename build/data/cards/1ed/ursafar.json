@@ -113,7 +113,7 @@
     "color": "green",
     "type": "skill",
     "tier": "II",
-    "text": "If not enraged, **This round:** You are enraged; otherwise, **choose one –**\n1. Perform an action on your discarded card.\n2. You may retrieve a discarded card.",
+    "text": "If not enraged, **This round:** You are enraged; otherwise, **choose one –**\n- Perform an action on your discarded card.\n- You may retrieve a discarded card.",
     "alternative": true
   },
   {
@@ -167,7 +167,7 @@
     "color": "green",
     "type": "skill",
     "tier": "III",
-    "text": "If not enraged, **This round:** You are enraged; otherwise, **choose one –**\n1. Perform an action on your discarded card.\n2. You may retrieve a discarded card.\nYou may choose both.",
+    "text": "If not enraged, **This round:** You are enraged; otherwise, **choose one –**\n- Perform an action on your discarded card.\n- You may retrieve a discarded card.\nYou may choose both.",
     "alternative": true
   }
 ]

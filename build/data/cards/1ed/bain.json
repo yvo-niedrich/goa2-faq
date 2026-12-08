@@ -5,7 +5,7 @@
     "color": "gold",
     "type": "basic skill - radius",
     "tier": null,
-    "text": "You may give a hero in radius a bounty marker. The hero with a bounty marker spends 1 additional life counter when defeated. You may then **choose one –**\n1. An enemy hero adjacent to you discards a card, if able.\n2. Defeat a minion adjacent to you.",
+    "text": "You may give a hero in radius a bounty marker. The hero with a bounty marker spends 1 additional life counter when defeated. You may then **choose one –**\n- An enemy hero adjacent to you discards a card, if able.\n- Defeat a minion adjacent to you.",
     "alternative": false
   },
   {
