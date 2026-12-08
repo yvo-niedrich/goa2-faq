@@ -1,0 +1,173 @@
+[
+  {
+    "id": "tri1ed-gold",
+    "name": "Rapid Deployment",
+    "color": "gold",
+    "type": "basic skill - ranged",
+    "tier": null,
+    "text": "**Choose one –**\n1. You may remove the Turret. Move up to 3 spaces and place the Turret into a space adjacent to you. It counts as terrain.\n2. An enemy hero in range of both you and the turret discards a card, if able.\n3. Defeat a minion in range of both you and the turret.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-gold-h",
+    "name": "Ramshackle Turret",
+    "color": "gold",
+    "type": "basic skill - ranged",
+    "tier": "H",
+    "text": "**Choose one –**\n1. You may remove the Turret. Move up to 2 spaces and place the Turret into a space adjacent to you. It counts as terrain.\n2. An enemy hero in range of both you and the turret discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-silver",
+    "name": "Salvage Parts",
+    "color": "silver",
+    "type": "basic skill",
+    "tier": null,
+    "text": "**Choose one –**\n1. You may remove the Turret. Place the Turret into a space adjacent to you. It counts as terrain.\n2. Remove the Turret. Move up to 3 spaces.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-purple-iv",
+    "name": "Fortified Positions",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "Whenever you perform an action, you can count any barrier token, or a friendly minion in play as a Turret.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-blue-i",
+    "name": "Disruptor Jolt",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "**This turn:** Enemy heroes in radius of the Turret cannot perform non-basic skills.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-red-i",
+    "name": "Makeshift Minigun",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "Target a unit in range of both you and the Turret.\nAfter the attack: **Next turn:** Gain +1 Range if you target a hero.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-green-i",
+    "name": "Early Prototype",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Swap yourself, a friendly unit, or a token, in radius of the Turret, with the Turret.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-blue-ii",
+    "name": "Disruptor Pulse",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "You may cancel skills with active effects of enemies in radius of the Turret. **This turn:** Enemy heroes in the radius of the Turret cannot perform skills.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-red-ii",
+    "name": "Gatling Gun",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range of both you and the Turret.\nAfter the attack: **Next turn:** Gain +1 Range; if you target a hero with no cards in their hand with your basic skill, defeat that hero instead.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-green-ii",
+    "name": "Teleportation Device",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Swap yourself, a friendly unit, or a token, in radius of the Turret, with the Turret.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-blue-ii-alt",
+    "name": "Deployable Barrier",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Place up to 2 barrier tokens in radius of the Turret and adjacent to another barrier token, if able. You and friendly heroes gain +1 Defense for each adjacent Barrier token.",
+    "alternative": true
+  },
+  {
+    "id": "tri1ed-red-ii-alt",
+    "name": "Steam Discharge",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range of both you and the Turret.\nAfter the attack: One other enemy hero in range of you and adjacent to the Turret discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "tri1ed-green-ii-alt",
+    "name": "Self Destruct",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Enemy heroes in radius of the Turret discard a card, if able. Remove the Turret.",
+    "alternative": true
+  },
+  {
+    "id": "tri1ed-blue-iii",
+    "name": "Disruptor Grid",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "You may cancel skills with active effects of enemies in radius of the Turret. **This turn:** Enemy heroes in the radius of the Turret cannot perform skills.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-red-iii",
+    "name": "Repeater Cannon",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range of both you and the Turret.\nAfter the attack: **Next turn:** Gain +2 Range; if you target a hero with no cards in their hand with your basic skill, defeat that hero instead.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-green-iii",
+    "name": "Perfected Design",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Swap yourself, a friendly unit, or a token, in radius of the Turret, with the Turret.",
+    "alternative": false
+  },
+  {
+    "id": "tri1ed-blue-iii-alt",
+    "name": "Deployable Bastion",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Place up to 3 barrier tokens in radius of the Turret and adjacent to another barrier token, if able. You and friendly heroes gain +1 Defense for each adjacent Barrier token.",
+    "alternative": true
+  },
+  {
+    "id": "tri1ed-red-iii-alt",
+    "name": "Flame Belcher",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range of both you and the Turret.\nAfter the attack: One other enemy hero in range of you and adjacent to the Turret discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "tri1ed-green-iii-alt",
+    "name": "Emergency Protocol",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Enemy heroes in radius of the Turret discard a card, or are defeated. Remove the Turret.",
+    "alternative": true
+  }
+]

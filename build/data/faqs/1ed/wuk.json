@@ -1,0 +1,12 @@
+{
+    "faq-wuk1ed-izh0KMvz": {
+        "q": "Do the properties of Wuk’s trees (from Silver) always stick with his tokens, even if his Silver is discarded or he doesn’t play it in a round?",
+        "a": "Yes. Tree tokens always work as described on Wuk’s Silver.",
+        "ref": ["wuk1ed-silver"]
+    },
+    "faq-wuk1ed-cHWN4SaV": {
+        "q": "Can Wuk’s Tier III Primary Red target a Minion and then repeat on a Hero?",
+        "a": "Yes. “Different Hero” means “different unit, which is a hero.”",
+        "ref": ["wuk1ed-red-iii"]
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "faq-min1ed-Fcp2T5nU": {
+        "q": "If Min’s Gold uses the “After the attack:” text from his Tier III Alt Red, what exactly is repeated?",
+        "a": "His Gold applies the “After the attack” ability as if it were resolving the Red. In this case, the Red (Cobra Stance) repeats itself, so, it performs a non-ranged attack of base strength 4.",
+        "ref": ["min1ed-gold", "min1ed-gold-h", "min1ed-red-iii-alt"]
+    },
+    "faq-min1ed-Ec9KmQzO": {
+        "q": "How does Min’s Silver prevent attacks?",
+        "a": "When any enemy hero resolves a card that would target (affect in any way) any other unit, they can’t choose a unit with the Smoke Bomb on the straight line between them. This includes ranged attacks, but also friendly heals and cards like Wasp’s Silver (_Static Barrier_).\n- Note that the effect of Smoke Bomb is evaluated at the time of targeting. For example:\n- Brogan’s Primary Red (_Mad Dash_) could charge _through_ the Smoke Bomb to hit Min, since he does not target until after the movement.\n- Misa’s Primary Blue (_Sudden Breeze_) could move straight through the Smoke Bomb and then Min, then reposition Min — since Misa would be targeting Min from the other side of Smoke Bomb. However, Misa could _not_ move straight through Min and then the Smoke Bomb and then reposition Min — since Misa would finish her movement and try to look at Min through the Smoke Bomb.",
+        "ref": ["min1ed-silver"]
+    },
+    "faq-min1ed-cOxSDUlP": {
+        "q": "Can Min’s Tier III Primary Red target a Minion and then repeat on a Hero?",
+        "a": "Yes. “Different Hero” means “different unit, which is a hero.”",
+        "ref": ["min1ed-red-iii-alt"]
+    },
+    "faq-min1ed-ZVMZHc37": {
+        "q": "How do the mines on Min’s Primary Blue work?",
+        "a": "Place the tokens as indicated. Enemies may move through them (may not end movement on them), and check for blasts after doing so. Note that this is a property of the token, and the effect remains even if the Blue card would be canceled or move states or if Min is defeated. This is in contrast to the grenade on Alt Blue (_Death Grenade_), which can be canceled by a card effect, moving states, or if Min is defeated.",
+        "ref": ["min1ed-blue-i", "min1ed-blue-ii", "min1ed-blue-iii"]
+    },
+    "faq-min1ed-H4NBZter": {
+        "q": "If Min plays Alt Blue and multiple enemies are adjacent to the Grenade, are all affected? Who picks which Hero discards?",
+        "a": "Min’s Alt Blue says “an enemy hero adjacent to the grenade” discards. This is the same as “target enemy hero” — only one discards, and Min chooses (Rulebook, p. 10).",
+        "ref": ["min1ed-blue-ii-alt", "min1ed-blue-iii-alt"]
+    },
+    "faq-min1ed-7RM0RZ5e": {
+        "q": "How does the timing of Min’s Alt Blue relate to immunity that lasts for the turn?",
+        "a": "Active Effects that trigger at “End of Turn”, such as Min’s Grenade, still happen during the turn. If a Hero is immune during that turn, they are still immune to the grenade.",
+        "ref": ["min1ed-blue-ii-alt", "min1ed-blue-iii-alt"]
+    },
+    "faq-min1ed-mPT0x1Nn": {
+        "q": "Does Min’s Alt Green double Defense Item bonuses while defending?",
+        "a": "Min’s Alt Green is intended to double his Defense Item bonuses while active with an empty discard. However, the sequencing as written would technically prevent this.\n- **Errata on _Inner Strength_ and _Perfect Self_**: While you have no cards in the discard or are performing a defense action on the only card in your discard,.",
+        "ref": ["min1ed-green-ii-alt", "min1ed-green-iii-alt"]
+    }
+}

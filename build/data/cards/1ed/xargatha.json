@@ -1,0 +1,173 @@
+[
+  {
+    "id": "xar1ed-gold",
+    "name": "Backlash",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": null,
+    "text": "Target a unit adjacent to you.\nAfter the attack: **This turn:** After you discard a card for any reason, perform the primary action on an attack card in your discard, if able.\n_(First complete the action causing the discard.)_",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-gold-h",
+    "name": "Counter Swing",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": "H",
+    "text": "Target a hero adjacent to you.\nAfter the attack: **This turn:** After you discard a card for any reason, perform the primary action on an attack card in your discard, if able.\n_(First complete the action causing the discard.)_",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-silver",
+    "name": "Siren's Call",
+    "color": "silver",
+    "type": "basic skill - ranged",
+    "tier": null,
+    "text": "Target the nearest non-immune enemy unit in range not adjacent to you; move that unit up to 2 spaces along the shortest valid path towards you. May repeat once.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-purple-iv",
+    "name": "Metamorphosis",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "You may move through obstacles. Before you perform an action, one enemy hero adjacent to you discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-blue-i",
+    "name": "Stone Gaze",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "**This turn:** The nearest enemy heroes in radius are immune, cannot perform a movement action, and count as terrain.\n_(Will affect multiple heroes if they are at the same distance.)_",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-red-i",
+    "name": "Dangerous Slash",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Target a unit adjacent to you.\n+1 Attack for every enemy unit adjacent to you.\n_(Count all enemy units, including the target)._",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-green-i",
+    "name": "Charming Aura",
+    "color": "green",
+    "type": "movement - radius",
+    "tier": "I",
+    "text": "**This round:** Enemy melee minions in radius count as friendly when calculating defense totals.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-blue-ii",
+    "name": "Petrifying Stare",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "**This turn:** The nearest enemy heroes in radius are immune, cannot perform a movement action, and count as terrain.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-red-ii",
+    "name": "Deadly Swipe",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\n+2 Attack for every enemy unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-green-ii",
+    "name": "Aura of Control",
+    "color": "green",
+    "type": "movement - radius",
+    "tier": "II",
+    "text": "**This round:** Enemy ranged and melee minions in radius count as friendly when calculating defense totals.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-blue-ii-alt",
+    "name": "Fresh Converts",
+    "color": "blue",
+    "type": "skill",
+    "tier": "II",
+    "text": "If you are adjacent to a minion, you may retrieve a discarded card.",
+    "alternative": true
+  },
+  {
+    "id": "xar1ed-red-ii-alt",
+    "name": "Long Thrust",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range, not adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "xar1ed-green-ii-alt",
+    "name": "Constrict",
+    "color": "green",
+    "type": "movement",
+    "tier": "II",
+    "text": "**Next turn:** Enemy heroes adjacent to you cannot move, except when performing a movement action on a gold or a red card.",
+    "alternative": true
+  },
+  {
+    "id": "xar1ed-blue-iii",
+    "name": "Turn into Statues",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "**This turn:** Enemy heroes in radius are immune, cannot perform a movement action, and count as terrain.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-red-iii",
+    "name": "Lethal Spin",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\n+3 Attack for every enemy unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-green-iii",
+    "name": "Aura of Domination",
+    "color": "green",
+    "type": "movement - radius",
+    "tier": "III",
+    "text": "**This round:** All enemy minions in radius, including the immune ones, count as friendly when calculating defense totals.",
+    "alternative": false
+  },
+  {
+    "id": "xar1ed-blue-iii-alt",
+    "name": "Devoted Followers",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "If you are adjacent to a minion, you may retrieve a discarded card and **This turn:** You are immune to attack actions.",
+    "alternative": true
+  },
+  {
+    "id": "xar1ed-red-iii-alt",
+    "name": "Rapid Thrusts",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range, not adjacent to you.\nAfter the attack: If you are adjacent to an enemy hero, may repeat once on a different target unit.",
+    "alternative": true
+  },
+  {
+    "id": "xar1ed-green-iii-alt",
+    "name": "Deadly Embrace",
+    "color": "green",
+    "type": "movement",
+    "tier": "III",
+    "text": "**Next turn:** Enemy heroes adjacent to you cannot move, except when performing a movement action on a gold card.",
+    "alternative": true
+  }
+]

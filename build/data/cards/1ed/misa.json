@@ -1,0 +1,173 @@
+[
+  {
+    "id": "mis1ed-gold",
+    "name": "Watch Me Soar",
+    "color": "gold",
+    "type": "basic movement",
+    "tier": null,
+    "text": "You may move through obstacles. **This turn:** You are immune to non-ranged attacks and skills. Ignore effects of tokens.\nOther units may move through you.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-silver",
+    "name": "Swoop In",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "Place yourself into a space in radius, adjacent to an enemy hero. **This turn:** Heroes in radius must attack you, if able, when performing an attack action.\nThe first time you discard a card, gain 2 coins.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-silver-h",
+    "name": "Step In",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": "H",
+    "text": "Place yourself into a space in radius, adjacent to an enemy hero. **This turn:** Heroes in radius must attack you, or a minion, if able, when performing an attack action.\nThe first time you discard a card, gain 2 coins.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-purple-iv",
+    "name": "Power Overwhelming",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "You may move through obstacles.\nYour actions with **\"Next turn\"** active effects count as if they had a **\"This round\"** active effect instead.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-blue-i",
+    "name": "Sudden Breeze",
+    "color": "blue",
+    "type": "skill",
+    "tier": "I",
+    "text": "Move up to 3 spaces in a straight line ignoring the obstacles.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-red-i",
+    "name": "Challenge Accepted",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Target a unit adjacent to you.\nAfter the attack: If the target defends successfully, gain 2 coins.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-green-i",
+    "name": "Focus",
+    "color": "green",
+    "type": "skill",
+    "tier": "I",
+    "text": "**Next turn:** After you resolve a skill, you may repeat it once.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-blue-ii",
+    "name": "Gust of Wind",
+    "color": "blue",
+    "type": "skill",
+    "tier": "II",
+    "text": "Move up to 3 spaces in a straight line, ignoring obstacles.\nYou may place 1 unit moved through into a space adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-red-ii",
+    "name": "Matter of Honor",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nAfter the attack: If the target defends successfully, gain 3 coins.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-green-ii",
+    "name": "Discipline",
+    "color": "green",
+    "type": "skill",
+    "tier": "II",
+    "text": "**Next turn:** After you resolve an attack or a skill, you may repeat it once. Cannot attack the same hero twice this way.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-blue-ii-alt",
+    "name": "Living Tornado",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Swap two enemy units in radius, not adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "mis1ed-red-ii-alt",
+    "name": "Power Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range.\nAfter the attack: If the target is not adjacent to you, you may move it 1 space, to a space farther away from you.",
+    "alternative": true
+  },
+  {
+    "id": "mis1ed-green-ii-alt",
+    "name": "Dash and Slash",
+    "color": "green",
+    "type": "skill",
+    "tier": "II",
+    "text": "**Next turn:** The first enemy hero you move through discards a card, if able. If a hero discards a card this way, gain 1 coin.",
+    "alternative": true
+  },
+  {
+    "id": "mis1ed-blue-iii",
+    "name": "Crushing Squall",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "Move up to 4 spaces in a straight line, ignoring obstacles.\nYou may place 1 unit moved through into a space adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-red-iii",
+    "name": "Worthy Opponent",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Target a unit adjacent to you. If you target a hero, that hero cannot choose to not defend.\nAfter the attack: If the target defends successfully, gain 4 coins.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-green-iii",
+    "name": "Mastery",
+    "color": "green",
+    "type": "defense/skill",
+    "tier": "III",
+    "text": "**Next turn:** After you resolve an action, you may repeat it once. Cannot attack the same hero twice this way.",
+    "alternative": false
+  },
+  {
+    "id": "mis1ed-blue-iii-alt",
+    "name": "Storm Spirit",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Swap with an enemy in radius, not adjacent to you, or swap two enemy units in radius, not adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "mis1ed-red-iii-alt",
+    "name": "Thunder Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range.\nAfter the attack: If the target is not adjacent to you, you may move it 1 space to a space farther away from you, up to 2 times.",
+    "alternative": true
+  },
+  {
+    "id": "mis1ed-green-iii-alt",
+    "name": "Death from Above",
+    "color": "green",
+    "type": "skill",
+    "tier": "III",
+    "text": "**Next turn:** The first enemy hero you move through this turn discards a card, or is defeated. If a hero discards a card this way, gain 2 coins.",
+    "alternative": true
+  }
+]

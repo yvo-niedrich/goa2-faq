@@ -1,0 +1,27 @@
+{
+    "faq-was1ed-c6vlcOhp": {
+        "q": "How does Wasp’s Gold work?",
+        "a": "After attacking, any enemy Heroes adjacent to you cancel their active effects. Active effects have bold text saying “Next turn:”, “This round:”, etc. and are turned sideways. This includes Active effects that are not yet in effect (for example, Min’s Alt Blue, _Death Grenade_, is an “End of turn:” Active effect that would still be canceled and not happen). Additionally, for the rest of the turn, enemy Heroes next to you cannot perform skill actions (the primary action on skill cards). This is checked on their turn, so if the Hero is no longer adjacent to you, they would be able to perform skill actions again.\n- Wasp’s Gold can “interrupt” a skill that moves a hero next to Wasp (like Tigerclaw’s Primary Green, _Master Thief_): they will not be able to perform the rest of the action.",
+        "ref": ["was1ed-gold", "was1ed-gold-h"]
+    },
+    "faq-was1ed-RsIXH6qE": {
+        "q": "How does Wasp’s Silver work?",
+        "a": "Static Barrier divides the map into 2 regions: spaces within its radius and outside its radius, and enemy units cannot move or fast travel across the “barrier” between the two:\n- They cannot take a move action (to move of fast travel) to move across the barrier.\n- They cannot use an attack or skill involving movement to cross the barrier.\n- They cannot cross the barrier on their path, even if they cross back. That is, a hero outside the barrier cannot walk into the radius and then walk back out.\n- They _can_ use a “place” or “swap” effect (such as Arien’s Alt Blue) to cross the barrier.\n- They _can_ be pushed across the barrier (pushing is not movement) or moved by another player’s card.",
+        "ref": ["was1ed-silver"]
+    },
+    "faq-was1ed-zVFSU7zT": {
+        "q": "How does Wasp’s Primary Blue move units and tokens?",
+        "a": "The target cannot move farther away or closer, so the distance between you and the target must remain unchanged.",
+        "ref": ["was1ed-blue-i", "was1ed-blue-ii", "was1ed-blue-iii"]
+    },
+    "faq-was1ed-6kSyOdEp": {
+        "q": "When does Wasp’s Alt Blue force a discard?",
+        "a": "This card pushes adjacent enemies away from you (in a straight line). If an enemy Hero cannot be pushed the full distance, because an obstacle is located along the straight line path, the Hero is forced to discard.",
+        "ref": ["was1ed-blue-ii-alt", "was1ed-blue-iii-alt"]
+    },
+    "faq-was1ed-bNf2MnLi": {
+        "q": "Why do Wasp’s Primary TII/TIII Greens say “If you do”? Why would the block fail?",
+        "a": "You can always discard a card to attempt to Defend, even if it does not Defend successfully. In this case, the Block’s condition must be met (the attacker is not adjacent) in order to apply the second half of the card (forcing the attacker to discard).",
+        "ref": ["was1ed-green-ii", "was1ed-green-iii"]
+    }
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "sil1ed-gold",
+    "name": "Hit and Run",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": null,
+    "text": "Cannot attack if you are adjacent to an enemy unit. Target a unit in range.\nAfter the attack: You may fast travel, if able.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-gold-h",
+    "name": "Keep the Distance",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": "H",
+    "text": "Cannot attack if you are adjacent to an enemy unit. Target a unit in range.\nAfter the attack: You may fast travel within the same zone, if able.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-silver",
+    "name": "Trailblazer",
+    "color": "silver",
+    "type": "basic skill",
+    "tier": null,
+    "text": "If you are not adjacent to an enemy unit, you may move up to 4 spaces in a straight line to a space not adjacent to an enemy unit.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-purple-iv",
+    "name": "Wild Hunt",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "Each time before you perform an action you may move 2 spaces in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-blue-i",
+    "name": "Grasping Roots",
+    "color": "blue",
+    "type": "movement - radius",
+    "tier": "I",
+    "text": "**This turn:** Enemy heroes in radius adjacent to terrain cannot fast travel, or move more than 1 space with a movement action.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-red-i",
+    "name": "Snap Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "-2 Range for every unit adjacent to the target, including you. Target a hero in range, or a minion adjacent to you, and in range.\n_(If your range is below 1, you cannot perform this action)._",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-green-i",
+    "name": "Disorient",
+    "color": "green",
+    "type": "skill",
+    "tier": "I",
+    "text": "Move an enemy unit adjacent to you up to 1 space. If you do, move that number of spaces in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-blue-ii",
+    "name": "Entangled Vines",
+    "color": "blue",
+    "type": "movement - radius",
+    "tier": "II",
+    "text": "**This turn:** Enemy heroes in radius adjacent to terrain, or to their friendly hero, cannot fast travel, or move more than 1 space with a movement action.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-red-ii",
+    "name": "Opportunity Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "-2 Range for every unit adjacent to the target, including you. Target a unit in range.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-green-ii",
+    "name": "Divert Attention",
+    "color": "green",
+    "type": "skill",
+    "tier": "II",
+    "text": "Move an enemy unit adjacent to you up to 2 spaces. If you do, move that number of spaces in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-blue-ii-alt",
+    "name": "Warning Shot",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "If you are not adjacent to an enemy unit, **End of turn:** An enemy hero in radius discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "sil1ed-red-ii-alt",
+    "name": "Long Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit at maximum range.",
+    "alternative": true
+  },
+  {
+    "id": "sil1ed-green-ii-alt",
+    "name": "Fae Healing",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "If you are not adjacent to an enemy unit, another hero in radius may retrieve a discarded card.",
+    "alternative": true
+  },
+  {
+    "id": "sil1ed-blue-iii",
+    "name": "Grappling Branches",
+    "color": "blue",
+    "type": "movement - radius",
+    "tier": "III",
+    "text": "**This turn:** Enemy heroes in radius adjacent to terrain, or to their friendly unit, cannot fast travel, or move more than 1 space with any movement action.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-red-iii",
+    "name": "Clear Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "-2 Range for every unit adjacent to the target, including you. Target a unit in range.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-green-iii",
+    "name": "Lead Astray",
+    "color": "green",
+    "type": "skill",
+    "tier": "III",
+    "text": "Move an enemy unit adjacent to you up to 3 spaces. If you do, move that number of spaces in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "sil1ed-blue-iii-alt",
+    "name": "Treetop Sentinel",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "If you are not adjacent to an enemy unit, **End of turn:** An enemy hero in radius discards a card, or is defeated.",
+    "alternative": true
+  },
+  {
+    "id": "sil1ed-red-iii-alt",
+    "name": "Rain of Arrows",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit at maximum range. If you target a hero, may repeat up to two times on different heroes.",
+    "alternative": true
+  },
+  {
+    "id": "sil1ed-green-iii-alt",
+    "name": "Nature's Blessing",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "If you are not adjacent to an enemy unit, you and up to one hero in radius may retrieve a discarded card.",
+    "alternative": true
+  }
+]

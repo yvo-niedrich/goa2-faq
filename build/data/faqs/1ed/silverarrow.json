@@ -1,0 +1,17 @@
+{
+    "faq-sil1ed-py02YSYB": {
+        "q": "When can Silverarrow’s Gold Fast Travel?",
+        "a": "The Fast Travel has all the normal restrictions of a Fast Travel action: there must be no enemy Heroes or Minions in her Zone, and if not, she can move anywhere in her Zone or to an adjacent Zone with no enemy Heroes or Minions.\n- Note that this is a rare instance of a Fast Travel which is _not_ replacing a movement action. Silverarrow could Fast Travel (if valid), even if she cannot move due to another effect.",
+        "ref": ["sil1ed-gold", "sil1ed-gold-h"]
+    },
+    "faq-sil1ed-JkeRlS7y": {
+        "q": "Does Silverarrow’s Primary Blue affect a Hero who moves adjacent to terrain during their movement?",
+        "a": "No, movement restrictions are checked at the beginning of the movement.",
+        "ref": ["sil1ed-blue-i", "sil1ed-blue-ii", "sil1ed-blue-iii"]
+    },
+    "faq-sil1ed-Usit5xjI": {
+        "q": "How does the timing of Silverarrow’s Alt Blue relate to immunity that lasts for the turn?",
+        "a": "Active Effects that trigger at “End of Turn”, such as Silverarrow’s Alt Blue, still happen during the turn. If a Hero is immune during that turn, they are still immune to the discard.",
+        "ref": ["sil1ed-blue-ii-alt", "sil1ed-blue-iii-alt"]
+    }
+}

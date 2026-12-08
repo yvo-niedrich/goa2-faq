@@ -1,0 +1,173 @@
+[
+  {
+    "id": "tig1ed-gold",
+    "name": "Blink Strike",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": null,
+    "text": "Before the attack: Move 2 spaces in a straight line through an enemy unit; target that unit.\n_(If you cannot make this move, you cannot attack.)_",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-gold-h",
+    "name": "Nimble Strike",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": "H",
+    "text": "Before the attack: Move 2 spaces in a straight line through an enemy hero; target that hero.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-silver",
+    "name": "Blend into Shadows",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "If you are adjacent to an obstacle, place yourself into a space in radius not adjacent to an enemy unit. If you do, **Next turn:** You are immune, and may move through units.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-purple-iv",
+    "name": "Cloak and Daggers",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "If you are immune: Before you perform (or repeat) any action, move up to 2 spaces; after you perform a basic attack, you may repeat it once on a different target.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-blue-i",
+    "name": "Dodge",
+    "color": "blue",
+    "type": "defense",
+    "tier": "I",
+    "text": "Block a ranged attack.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-red-i",
+    "name": "Hit and Run",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Target a unit adjacent to you.\nAfter the attack: You may move 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-green-i",
+    "name": "Light-Fingered",
+    "color": "green",
+    "type": "skill",
+    "tier": "I",
+    "text": "Move up to 2 spaces, then take up to 1 coin from an enemy hero adjacent to you.\nThen move 2 spaces in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-blue-ii",
+    "name": "Sidestep",
+    "color": "blue",
+    "type": "defense",
+    "tier": "II",
+    "text": "Block a ranged attack.\nIf you do, you may move 2 spaces in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-red-ii",
+    "name": "Combat Reflexes",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Before the attack: You may move 1 space. Target a unit adjacent to you.\nAfter the attack: If you did not move before the attack, you may move 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-green-ii",
+    "name": "Pick Pocket",
+    "color": "green",
+    "type": "skill",
+    "tier": "II",
+    "text": "Move up to 2 spaces, then take up to 2 coins from an enemy hero adjacent to you.\nThen move 2 spaces in a straight line",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-blue-ii-alt",
+    "name": "Parry",
+    "color": "blue",
+    "type": "defense",
+    "tier": "II",
+    "text": "Block a non-ranged attack.\nThe attacker discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "tig1ed-red-ii-alt",
+    "name": "Backstab",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Target a unit adjacent to you. +2 Attack if a friendly unit is adjacent to the target.\n_(A \"friendly\" unit is another hero or a minion on your team)._",
+    "alternative": true
+  },
+  {
+    "id": "tig1ed-green-ii-alt",
+    "name": "Poisoned Dagger",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "Give a hero in range a poison marker. Each Initiative and Attack item of a hero with a poison marker reduces that value by 1, instead of increasing it by 1.",
+    "alternative": true
+  },
+  {
+    "id": "tig1ed-blue-iii",
+    "name": "Evade",
+    "color": "blue",
+    "type": "defense",
+    "tier": "III",
+    "text": "Block a ranged attack.\nIf you do, you may move 2 spaces in a straight line and you may swap this card with a card in your hand.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-red-iii",
+    "name": "Leaping Strike",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Before the attack: You may move 1 space. Target a unit adjacent to you.\nAfter the attack: You may move 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-green-iii",
+    "name": "Master Thief",
+    "color": "green",
+    "type": "skill",
+    "tier": "III",
+    "text": "Move up to 2 spaces, then take up to 3 coins from an enemy hero adjacent to you.\nThen move 2 spaces in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "tig1ed-blue-iii-alt",
+    "name": "Riposte",
+    "color": "blue",
+    "type": "defense",
+    "tier": "III",
+    "text": "Block a non-ranged attack.\nThe attacker discards a card, or is defeated.",
+    "alternative": true
+  },
+  {
+    "id": "tig1ed-red-iii-alt",
+    "name": "Backstab with a Ballista",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range. +3 Attack and this attack cannot be blocked, if a friendly unit is adjacent to the target.\n_(\"Block\" is a keyword – the target hero can still defend!)_",
+    "alternative": true
+  },
+  {
+    "id": "tig1ed-green-iii-alt",
+    "name": "Poison Dart",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "Give a hero in range a poison marker. Each Initiative, Attack, and Defense item of a hero with a poison marker reduces that value by 1, instead of increasing it by 1.",
+    "alternative": true
+  }
+]

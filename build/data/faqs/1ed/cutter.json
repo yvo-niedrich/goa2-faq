@@ -1,0 +1,22 @@
+{
+    "faq-cut1ed-1AeWyKPA": {
+        "q": "What can Cutter’s Silver target?",
+        "a": "Any obstacle (units, tokens, terrain, or other miniatures) can be targeted by Grappling Bolt. This includes immune units as well as the terrain spaces around the edge of the map (she can grapple onto the water).",
+        "ref": ["cut1ed-silver"]
+    },
+    "faq-cut1ed-IvS857M4": {
+        "q": "Can Cutter’s Silver effectively cancel an attack by moving her away so that she becomes an invalid target?",
+        "a": "No. Attacks are “locked in” when they check for the validity of targeting restrictions (such as being adjacent, in range, in a straight line, etc.). The defender may then play a defense card and resolve its text (if it has a primary defense action). Defense totals are then checked, but the game does not check for targeting validity again, so Cutter cannot Grappling Bolt herself out of range to dodge the attack (see Rulebook, p. 14) . (It is possible that Grappling Bolt repositioning changes minion defense modifiers.)",
+        "ref": ["cut1ed-silver"]
+    },
+    "faq-cut1ed-9VDtRFgg": {
+        "q": "Can Cutter’s Alt Blue place coins on occupied spaces?",
+        "a": "No. Coins are not obstacles, but the placement rules still require placing something on an empty space (a space with no obstacles). A token or unit _can_ be placed or move onto a space with a coin, since a coin is not an obstacle (the space is considered empty).",
+        "ref": ["cut1ed-blue-ii-alt", "cut1ed-blue-iii-alt"]
+    },
+    "faq-cut1ed-hYwS7tex": {
+        "q": "What if Cutter plays her Alt Blue and then is defeated?",
+        "a": "All of the effects of coins come from Cutter’s Alt Blue, including their removal. If she is defeated on the same turn she places coins, or the Skill is canceled, the coins remain in play and have no effect — they cannot be collected, Cutter cannot be moved to such a space, and they are not removed. The coins will remain on the board with no effect (their spaces are still empty) until Cutter plays her Alt Blue again, at which point she will place new coins (on spaces already containing coins, if she’d like) and the End of Turn effect (if she survives this turn) will affect coins as normal: Heroes can collect any of them, Cutter can move to any of them (possibly a very long distance), and then all are removed.",
+        "ref": ["cut1ed-blue-ii-alt", "cut1ed-blue-iii-alt"]
+    }
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "tal1ed-gold",
+    "name": "Turn Into Ice",
+    "color": "gold",
+    "type": "basic skill - ranged",
+    "tier": null,
+    "text": "**Choose one –**\n1. A hero in range with an unresolved card may choose to retrieve that card. If they do not, name a color; that hero discards a card of that color, if able.\n2. Defeat a minion adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-gold-h",
+    "name": "Cold Touch",
+    "color": "gold",
+    "type": "basic skill - ranged",
+    "tier": "H",
+    "text": "A hero in range with an unresolved card may choose to retrieve that card. If they do not, name a color.\nThat hero discards a card of that color, if able.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-silver",
+    "name": "Commune with Spirits",
+    "color": "silver",
+    "type": "basic skill",
+    "tier": null,
+    "text": "The nearest friendly hero names a color, you may then **choose one –**\n1. Discard a card of that color. If you do, perform any one action on that card.\n2. Retrieve a discarded card of that color.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-purple-iv",
+    "name": "Reign of Winter",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "Whenever any enemy hero in play retrieves a card as a result of an action, that hero discards a card, if able, and you may retrieve your discarded card.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-blue-i",
+    "name": "Cold Snap",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "The nearest enemy hero in radius discards a card, if able. **Next turn, after playing cards:** That hero may retrieve that discarded card.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-red-i",
+    "name": "Frost Dagger",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Target a unit adjacent to you.\nAfter the attack: If you target a hero, that hero discards a card, if able. **Next turn, after playing cards:** That hero may retrieve that card.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-green-i",
+    "name": "Glacial Barrier",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Place an ice token in radius, adjacent to another ice token, if able. Enemy heroes have -1 Initiative penalty for every ice token they are adjacent to.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-blue-ii",
+    "name": "Snowstorm",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Name a color. The nearest enemy hero in radius discards a card of that color, if able. **Next turn, after playing cards:** That hero may retrieve a discarded card of that color.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-red-ii",
+    "name": "Frost Spear",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nAfter the attack: If you target a hero, name a color. That hero discards a card of that color, if able. **Next turn, after playing cards:** That hero may retrieve that card.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-green-ii",
+    "name": "Wall of Frost",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Place up to 2 ice tokens in radius, adjacent to another ice token, if able. Enemy heroes have -1 Initiative penalty for every ice token they are adjacent to.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-blue-ii-alt",
+    "name": "Guardian Spirit",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "If you have a card in the discard, a friendly hero in radius may retrieve a discarded card.",
+    "alternative": true
+  },
+  {
+    "id": "tal1ed-red-ii-alt",
+    "name": "Spirit Wolf",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "If you have a card in the discard, target a minion in range, or a hero adjacent to you. Otherwise, target a unit adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "tal1ed-green-ii-alt",
+    "name": "Ancestral Totem",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Place a friendly totem token in radius. If a friendly melee minion adjacent to a totem would be defeated, you may remove the totem instead.",
+    "alternative": true
+  },
+  {
+    "id": "tal1ed-blue-iii",
+    "name": "Blizzard",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Name a color. The nearest enemy hero in radius discards a card of that color, if able. **End of next turn:** That hero may retrieve a discarded card of that color.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-red-iii",
+    "name": "Frost Scepter",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\nAfter the attack: If you target a hero, name a color. That hero discards a card of that color, if able. **End of next turn:** That hero may retrieve that card.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-green-iii",
+    "name": "Pack Ice",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Place up to 3 ice tokens in radius, adjacent to another ice token, if able. Enemy heroes have -1 Initiative penalty for every ice token they are adjacent to.",
+    "alternative": false
+  },
+  {
+    "id": "tal1ed-blue-iii-alt",
+    "name": "Vengeful Spirit",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "If you have a card in the discard, you, or a friendly hero in radius may retrieve a discarded card.",
+    "alternative": true
+  },
+  {
+    "id": "tal1ed-red-iii-alt",
+    "name": "Spirit Bear",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "If you have a card in the discard, target a unit in range.\nOtherwise, target a unit adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "tal1ed-green-iii-alt",
+    "name": "Venerated Totem",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Place a totem token in radius. If a friendly minion adjacent to a totem would be defeated, you may remove the totem instead.\nTotems are immune to enemy actions.",
+    "alternative": true
+  }
+]

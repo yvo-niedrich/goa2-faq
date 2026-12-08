@@ -1,0 +1,173 @@
+[
+  {
+    "id": "bai1ed-gold",
+    "name": "Dead or Alive",
+    "color": "gold",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "You may give a hero in radius a bounty marker. The hero with a bounty marker spends 1 additional life counter when defeated. You may then **choose one –**\n1. An enemy hero adjacent to you discards a card, if able.\n2. Defeat a minion adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-gold-h",
+    "name": "Side Quest",
+    "color": "gold",
+    "type": "basic skill - radius",
+    "tier": "H",
+    "text": "Up to one enemy hero adjacent to you discards a card, if able. Give a hero in radius a bounty marker. The hero with a bounty marker spends 1 additional life counter when defeated.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-silver",
+    "name": "Get Over Here!",
+    "color": "silver",
+    "type": "basic skill - ranged",
+    "tier": null,
+    "text": "Target a unit in a straight line and in range, with no obstacles between you. Then move that unit towards you by the shortest valid path, until it is adjacent to you. **This turn:** If it is an enemy unit, it cannot move.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-purple-iv",
+    "name": "A Complicated Profession",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "After you perform a basic skill, an enemy hero adjacent to you discards a card, or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-blue-i",
+    "name": "A Game of Chance",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "An enemy hero in radius with 2 or more cards in hand discards a card facedown. Name a color and reveal that card. If it's not the color you named, gain 1 coin and the enemy hero may retrieve their card.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-red-i",
+    "name": "Light Crossbow",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "Target a minion adjacent to you, or a hero in range, and in a straight line, with no other units, or terrain, between you.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-green-i",
+    "name": "Close Call",
+    "color": "green",
+    "type": "defense",
+    "tier": "I",
+    "text": "Block the attack. The attacker may swap their attack card with a card in their hand.\n_(The card is swapped after the attack card is resolved)._",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-blue-ii",
+    "name": "Dead Man's Hand",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "An enemy hero in radius with 2 or more cards in hand discards a card facedown. Name a color and reveal that card. If it's not the color you named, gain 2 coins and the enemy hero may retrieve their card.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-red-ii",
+    "name": "Heavy Crossbow",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range, and in a straight line, with no other units, or terrain, between you.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-green-ii",
+    "name": "Narrow Escape",
+    "color": "green",
+    "type": "defense",
+    "tier": "II",
+    "text": "Block the attack and move up to 1 space. The attacker may swap their attack card with a card in their hand.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-blue-ii-alt",
+    "name": "Drinking Bonus",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "A hero in radius may retrieve a discarded card.\n**This turn:** Enemy heroes in radius may not move to a space in a straight line from them with a movement action.",
+    "alternative": true
+  },
+  {
+    "id": "bai1ed-red-ii-alt",
+    "name": "Hand Crossbow",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "+2 Range if you target a hero with a bounty marker.\nTarget a unit in range.",
+    "alternative": true
+  },
+  {
+    "id": "bai1ed-green-ii-alt",
+    "name": "Vantage Point",
+    "color": "green",
+    "type": "movement",
+    "tier": "II",
+    "text": "**Next turn:** You may ignore restrictions to have no obstacles between you and the target when performing attacks and skills.",
+    "alternative": true
+  },
+  {
+    "id": "bai1ed-blue-iii",
+    "name": "We're Not Done Yet!",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "An enemy hero in radius with 2 or more cards in hand discards a card facedown. Name a color and reveal that card. If it's not the color you named, gain 2 coins and the enemy hero may retrieve their card. If they do, repeat once.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-red-iii",
+    "name": "Impaler",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range, and in a straight line, with no friendly unit, or terrain, between you.\nBefore the attack: Up to one enemy hero between you and the target discards a card, or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-green-iii",
+    "name": "Perfect Getaway",
+    "color": "green",
+    "type": "defense",
+    "tier": "III",
+    "text": "Block the attack and move up to 3 spaces in a straight line. The attacker may swap their attack card with a card in their hand.",
+    "alternative": false
+  },
+  {
+    "id": "bai1ed-blue-iii-alt",
+    "name": "Another One!",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "A hero in radius may retrieve a discarded card. **This turn and next turn:** Enemy heroes in radius may not move to a space in a straight line from them with a movement action.",
+    "alternative": true
+  },
+  {
+    "id": "bai1ed-red-iii-alt",
+    "name": "Hunter-Seeker",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "+2 Range if you target a hero with a bounty marker. Target a unit in range. If the target has a bounty marker, you may repeat once on a different unit adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "bai1ed-green-iii-alt",
+    "name": "High Ground",
+    "color": "green",
+    "type": "movement",
+    "tier": "III",
+    "text": "You may ignore obstacles. **Next turn:** You may ignore restrictions to have no obstacles between you and the target when performing attacks and skills.",
+    "alternative": true
+  }
+]

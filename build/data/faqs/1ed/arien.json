@@ -1,0 +1,23 @@
+{
+    "faq-ari1ed-9jYg7Sjj": {
+        "q": "Does Arien’s Alt Red require a hero behind the target?",
+        "a": "No, this effect is errata’d to say “up to 1”. The correct text reads as follows:\n- _Violent Torrent_: Target a unit adjacent to you. Before the attack: Up to 1 enemy hero in any of the 3 spaces in a straight line directly behind the target, discards a card, or is defeated.\n- _Raging Waters_: Target a unit adjacent to you. Before the attack: Up to 1 enemy hero in any of the 5 spaces in a straight line directly behind the target, discards a card, or is defeated. May repeat once on a different target.",
+        "ref": ["ari1ed-red-ii-alt", "ari1ed-red-iii-alt"]
+    },
+    "faq-ari1ed-PvttfbfM": {
+        "q": "What does Arien’s Alt Blue restrict?",
+        "a": "Arien’s Alt Blue restricts the movement, by a movement action, of Heroes in radius. It will not affect pushing, swapping, or placement effects (including fast travel!). It also will not restrict movement as part of other actions (such as Brogan’s Primary Red or Tigerclaw’s Primary Green). Additionally, because movement restrictions are checked at the beginning of a movement, a Hero can freely move into and through the radius of Arien’s effect without being affected.",
+        "ref": ["ari1ed-blue-ii-alt", "ari1ed-blue-iii-alt"]
+    },
+    "faq-ari1ed-LZuPjII4": {
+        "q": "Do Arien’s Greens perform movement?",
+        "a": "No. The Primary Green “places” Arien, the Alt Green “swaps.” These are not movement and are not restricted by effects that restrict movement.",
+        "ref": [
+            "ari1ed-green-i",
+            "ari1ed-green-ii",
+            "ari1ed-green-iii",
+            "ari1ed-green-ii-alt",
+            "ari1ed-green-iii-alt"
+        ]
+    }
+}

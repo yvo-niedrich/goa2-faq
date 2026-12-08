@@ -1,0 +1,34 @@
+{
+    "faq-bai1ed-b3AGxpwu": {
+        "q": "What does a Bounty Marker from Bain’s Gold do?",
+        "a": "A Bounty Marker doesn’t do anything by itself. If Bain’s enemy is defeated that round, they spend an additional life counter (and return the Marker). At the end of the round, the Bounty Marker is returned. If Bain is defeated, the Marker is _not_ returned.",
+        "ref": ["bai1ed-gold", "bai1ed-gold-h"]
+    },
+    "faq-bai1ed-5lg16H4v": {
+        "q": "How does Bain’s Alt Blue restrict movement?",
+        "a": "Enemy heroes in radius may not move (using a movement action or other action) if the spaces where their movement began and ended are in a straight line. A movement of 1 space is always a straight line, so is impossible. Pushing, placing, and swapping are not affected.",
+        "ref": ["bai1ed-blue-ii-alt", "bai1ed-blue-iii-alt"]
+    },
+    "faq-bai1ed-cWRwr2qu": {
+        "q": "Does Bain’s Primary Green allow the attacker to play another card?",
+        "a": "No. The attacker is given the option of swapping their card after resolution (in order to recover their attack card).",
+        "ref": ["bai1ed-green-i", "bai1ed-green-ii", "bai1ed-green-iii"]
+    },
+    "faq-bai1ed-vSquety6": {
+        "q": "What if Bain plays Primary Green after he is attacked by a Skill (not an attack)?",
+        "a": "Some skills are capable of performing attacks, such as NebKher’s Gold (_Mind Grip_) and Swift’s Gold (_Reload!_). If Bain is attacked by one of these and defends with Primary Green, they will not have an attack card (from this attack) to return to their hand, and cannot swap.",
+        "ref": ["bai1ed-green-i", "bai1ed-green-ii", "bai1ed-green-iii"]
+    },
+    "faq-bai1ed-W3d0dej5": {
+        "q": "What does Bain’s Alt Green change? I thought Guards didn’t have line of sight?",
+        "a": "Bain’s Silver (_Get Over Here!_) and Primary Red (_Light Crossbow_) both have restrictions to target in a straight line, and cannot target through some or all obstacles. Guards doesn’t normally have “line of sight” rules, but Bain adds this special restriction to several cards. His Alt Green ignores these restrictions for the following turn. (Silver, in this case, pulls along the shortest valid path — a clarification usually not needed, as it will pull in a straight line without this effect.)\n- This does not allow Bain to shoot his Crossbow through Min’s Silver _Smoke Bomb_ token: the token does not block the shot as an obstacle, but its ability does prevent this.",
+        "ref": [
+            "bai1ed-green-ii-alt",
+            "bai1ed-green-iii-alt",
+            "bai1ed-silver",
+            "bai1ed-red-i",
+            "bai1ed-red-ii",
+            "bai1ed-red-iii"
+        ]
+    }
+}

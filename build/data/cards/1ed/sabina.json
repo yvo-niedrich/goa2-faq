@@ -1,0 +1,173 @@
+[
+  {
+    "id": "sab1ed-gold",
+    "name": "Point Blank Shot",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": null,
+    "text": "Target a unit in range.\nAfter the attack: Push the target 1 space if it is adjacent to you.\n_(A unit pushed into an obstacle will stop. This is a valid push)._",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-gold-h",
+    "name": "Bang",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": "H",
+    "text": "Target a hero adjacent to you.\nAfter the attack: Push the target 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-silver",
+    "name": "Back to Back",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "You may swap with a friendly minion adjacent to you.\n**This turn:** You and friendly heroes in radius gain +1 Defense if adjacent to one or more friendly minions.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-purple-iv",
+    "name": "Big Sodding Gun",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "Your basic attack has +2 Range and +2 Attack. If you push an enemy hero, that hero discards a card, or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-blue-i",
+    "name": "Basic Drill",
+    "color": "blue",
+    "type": "movement - radius",
+    "tier": "I",
+    "text": "**This round:** When you, or a friendly hero, perform a basic attack, count all friendly minions in radius, including immune ones, as ranged.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-red-i",
+    "name": "Quickdraw",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "Target a unit in range, not adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-green-i",
+    "name": "Command",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Move any 1 friendly minion in radius up to 2 spaces; ignore heavy minion immunity. May repeat once.\n_(You may move a heavy minion with this skill)._",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-blue-ii",
+    "name": "Battle Drill",
+    "color": "blue",
+    "type": "movement - radius",
+    "tier": "II",
+    "text": "**This round:** When you, or a friendly hero, perform an attack, count all friendly minions in radius, including immune ones, as ranged.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-red-ii",
+    "name": "Gunslinger",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range, not adjacent to you.\n+2 Attack if the target hero played an attack card this turn.\n_(A revealed card is \"played\" even if it's not resolved yet.)_",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-green-ii",
+    "name": "Control",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Move any 1 friendly minion in radius up to 3 spaces; ignore heavy minion immunity.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-blue-ii-alt",
+    "name": "Close Support",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "If you are adjacent to a friendly minion, an enemy hero in radius discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "sab1ed-red-ii-alt",
+    "name": "Shootout",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range.\nAfter the attack: if you defeated a minion with this attack, and there is no enemy hero in range, you may remove a non-heavy enemy minion adjacent to you.\n_(You gain no coins for removing a minion)._",
+    "alternative": true
+  },
+  {
+    "id": "sab1ed-green-ii-alt",
+    "name": "Lead the Charge",
+    "color": "green",
+    "type": "defense",
+    "tier": "II",
+    "text": "If you are adjacent to a friendly minion, block the attack.",
+    "alternative": true
+  },
+  {
+    "id": "sab1ed-blue-iii",
+    "name": "Field Promotion",
+    "color": "blue",
+    "type": "movement - radius",
+    "tier": "III",
+    "text": "**This round:** When you, or a friendly hero, perform an attack, count all friendly minions in radius, including the immune ones, as both melee and ranged.\n_(This can reduce the defense total by up to 2 per minion.)_",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-red-iii",
+    "name": "Dead Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range. +2 Attack if the target hero played an attack card this turn.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-green-iii",
+    "name": "Tactical Advantage",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Move any 1 friendly minion in radius up to 3 spaces; ignore heavy minion immunity. May repeat once.",
+    "alternative": false
+  },
+  {
+    "id": "sab1ed-blue-iii-alt",
+    "name": "Covering Fire",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "If you are adjacent to a friendly minion, an enemy hero in radius discards a card, or is defeated.",
+    "alternative": true
+  },
+  {
+    "id": "sab1ed-red-iii-alt",
+    "name": "Bullet Hell",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range.\nAfter the attack: If you defeated a minion with this attack, and there is no enemy hero in range, you may remove a non-heavy enemy minion in range.",
+    "alternative": true
+  },
+  {
+    "id": "sab1ed-green-iii-alt",
+    "name": "Plot Armor",
+    "color": "green",
+    "type": "defense",
+    "tier": "III",
+    "text": "If you are adjacent to a friendly minion, block the attack and **This turn:** You are immune to all other enemy actions.",
+    "alternative": true
+  }
+]

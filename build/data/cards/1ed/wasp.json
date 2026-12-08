@@ -1,0 +1,173 @@
+[
+  {
+    "id": "was1ed-gold",
+    "name": "Dazzling Daggers",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": null,
+    "text": "Target a unit adjacent to you.\nAfter the attack: Cancel active effects on skill cards of enemy heroes adjacent to you. **This turn:** Enemy heroes adjacent to you cannot perform skill actions.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-gold-h",
+    "name": "Depleted Dagger",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": "H",
+    "text": "Target a hero adjacent to you.\nAfter the attack: Cancel active effects on skill cards of enemy heroes adjacent to you. **This turn:** Enemy heroes adjacent to you cannot perform skill actions.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-silver",
+    "name": "Static Barrier",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "**This turn:** Enemy units in radius cannot move or fast travel out of radius. Enemy units outside of radius cannot move or fast travel into radius.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-purple-iv",
+    "name": "Thunder and Lightning",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "After you perform a basic skill one enemy hero in play discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-blue-i",
+    "name": "Lift Up",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Move a unit or a token not adjacent to you and in radius, up to 1 space, without moving it away from you, or closer to you.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-red-i",
+    "name": "Shock",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Target a unit adjacent to you.\nBefore the attack: Up to one enemy hero adjacent to you, except the target, discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-green-i",
+    "name": "Stop Projectiles",
+    "color": "green",
+    "type": "defense",
+    "tier": "I",
+    "text": "If the attacker is not adjacent to you, block a ranged attack.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-blue-ii",
+    "name": "Control Gravity",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Move a unit or a token not adjacent to you and in radius, up to 1 space, without moving it away from you, or closer to you.\nMay repeat once.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-red-ii",
+    "name": "Electrocute",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nBefore the attack: Up to one enemy hero in radius, except the target, discards a card, or is defeated.\n_(Even though there is a radius icon, this is a non-ranged attack and the original target of the attack must be adjacent to you.)_",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-green-ii",
+    "name": "Deflect Projectiles",
+    "color": "green",
+    "type": "defense",
+    "tier": "II",
+    "text": "If the attacker is not adjacent to you, block a ranged attack. If you do, the attacker discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-blue-ii-alt",
+    "name": "Kinetic Repulse",
+    "color": "blue",
+    "type": "skill",
+    "tier": "II",
+    "text": "Push every enemy unit adjacent to you 2 spaces; each enemy hero that was stopped by an obstacle discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "was1ed-red-ii-alt",
+    "name": "Charged Boomerang",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range, not in a straight line.\n_(Adjacent units are in a straight line as well)._",
+    "alternative": true
+  },
+  {
+    "id": "was1ed-green-ii-alt",
+    "name": "Telekinesis",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "Place a unit or a token in range, which is not in a straight line, into a space adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "was1ed-blue-iii",
+    "name": "Center of Mass",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Move a unit or a token not adjacent to you and in radius, up to 1 space, without moving it away from you, or closer to you.\nMay repeat up to 2 times.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-red-iii",
+    "name": "Electroblast",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\nBefore the attack: Up to one enemy hero in radius, except the target, discards a card, or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-green-iii",
+    "name": "Reflect Projectiles",
+    "color": "green",
+    "type": "defense",
+    "tier": "III",
+    "text": "If the attacker is not adjacent to you, block a ranged attack. If you do, the attacker discards a card, if able.\n**This turn:** You are immune to ranged attacks of heroes not adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "was1ed-blue-iii-alt",
+    "name": "Kinetic Blast",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "Push every enemy unit adjacent to you 3 spaces; each enemy hero that was stopped by an obstacle discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "was1ed-red-iii-alt",
+    "name": "Thunder Boomerang",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range, not in a straight line. If you defeat an enemy hero, may repeat once.",
+    "alternative": true
+  },
+  {
+    "id": "was1ed-green-iii-alt",
+    "name": "Mass Telekinesis",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "Place a unit or a token in range, which is not in a straight line, into a space adjacent to you. May repeat once.",
+    "alternative": true
+  }
+]
