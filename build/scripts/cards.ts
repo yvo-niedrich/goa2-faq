@@ -91,9 +91,11 @@ export function toType(value: string): CardType {
     let ranged = false;
     const type: CardType['type'] = [];
 
+    // Actions can be combined with a slash ("defense/skill"), so slashes separate keywords
+    // just like spaces do.
     const keywords = value
         .toLowerCase()
-        .split(/\s+/)
+        .split(/[\s/]+/)
         .map((w) => w.trim())
         .filter((w) => w.length > 0);
 
