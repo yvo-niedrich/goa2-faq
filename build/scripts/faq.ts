@@ -1,4 +1,5 @@
 import { readdirSync, readFileSync, writeFileSync } from 'fs';
+import { basename } from 'path';
 import { __data } from './paths';
 
 interface FAQ {
@@ -22,16 +23,28 @@ function generateId(length = 8) {
 
 const faq = {} as FAQMap;
 const faqPath = __data + '/faqs';
-const files = readdirSync(faqPath).sort((a, b) => {
+
+/** Lists every FAQ file below `dir` as a path relative to it, subfolders included. */
+function jsonFiles(dir: string, prefix = ''): string[] {
+    return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+        const rel = prefix ? `${prefix}/${entry.name}` : entry.name;
+        if (entry.isDirectory()) {
+            return jsonFiles(`${dir}/${entry.name}`, rel);
+        }
+        return entry.name.endsWith('.json') ? [rel] : [];
+    });
+}
+
+const files = jsonFiles(faqPath).sort((a, b) => {
     // Common FAQ records show after the hero-specific ones
-    if (a === 'common.json') return 1;
-    if (b === 'common.json') return -1;
+    const aBase = basename(a);
+    const bBase = basename(b);
+    if (aBase === 'common.json') return 1;
+    if (bBase === 'common.json') return -1;
     return a.localeCompare(b);
 });
 
 for (const file of files) {
-    if (!file.includes('.json')) continue;
-
     let fMap: FAQMap;
     try {
         fMap = JSON.parse(readFileSync(faqPath + '/' + file).toString());
@@ -49,7 +62,8 @@ for (const file of files) {
         let faqKey = key;
 
         if (Number.isInteger(faqKey) || faqKey.match(/^\d+$/)) {
-            faqKey = `faq-${file.substring(0, 3)}-${faqKey}`;
+            // The file name, not its path: a nested FAQ must not be prefixed with the folder.
+            faqKey = `faq-${basename(file).substring(0, 3)}-${faqKey}`;
         }
 
         if (faqKey.match(/-\d+$/)) {
