@@ -1,0 +1,39 @@
+{
+    "faq-tal1ed-zqFLmUXH": {
+        "q": "What happens when Tali’s Gold targets a Hero?",
+        "a": "The targeted hero must have an unresolved card. They choose to either return the card to their hand (they will not take an action this turn), or, Tali names a color of card for them to discard, if able.\n- An enemy target must pick between losing their action for the turn (retrieving the card) or losing another card of Tali’s choice from hand.\n- Targeting friendly heroes, Tali is “over-healing” the hero, keeping an extra card in hand for the round and making them more difficult to kill. (If Tali and her teammate find that they disagree strategically, the teammate could refuse to return the card. Tali could then safely name that color to prevent them from discarding.)",
+        "ref": ["tal1ed-gold", "tal1ed-gold-h"]
+    },
+    "faq-tal1ed-OuqZ8fIy": {
+        "q": "What communication is legal for Tali’s Silver?",
+        "a": "Table Talk and Communication are fully open in Guards, to teammates and opponents (p. 4). A Tali player _can_ give teammates instructions like “Say Blue” or “Say Red if Sabina plays Gold, otherwise say Green,” as long as the opponents can hear (and understand) these instructions. The Tali player may _not_ secretly indicate their desire to their teammates by whispering, gestures, showing cards, a private code, etc.",
+        "ref": ["tal1ed-silver"]
+    },
+    "faq-tal1ed-2OreSfx2": {
+        "q": "If Tali tries to resolve her Silver and her whole team is dead or immune, what happens?",
+        "a": "No friendly hero can be chosen and the card does nothing.",
+        "ref": ["tal1ed-silver"]
+    },
+    "faq-tal1ed-8XgAmCb6": {
+        "q": "If Tali’s Primary Red or Primary Blue causes a “temporary discard,” but then Tali is defeated, what happens?",
+        "a": "The active effect of Tali’s card is canceled, so the opponent never retrieves their card. Through death, Tali scored an extra hit.",
+        "ref": [
+            "tal1ed-red-i",
+            "tal1ed-red-ii",
+            "tal1ed-red-iii",
+            "tal1ed-blue-i",
+            "tal1ed-blue-ii",
+            "tal1ed-blue-iii"
+        ]
+    },
+    "faq-tal1ed-cx1RDgOv": {
+        "q": "How would Tali’s Tier 1 Primary Green place 1 Ice Token next to another Ice Token?",
+        "a": "Since it only places 1 Ice Token, and they’re removed at the end of the round, it usually can’t. Some copy effects or other weird cases can cause it to happen.",
+        "ref": ["tal1ed-green-i"]
+    },
+    "faq-tal1ed-pJUGql7q": {
+        "q": "Tali’s Alternate Green makes a Totem that can protect a minion. If the Totem is removed, does the Hero gain coins?",
+        "a": "No. The Totem is removed instead of the minion being defeated, so no minion is defeated, so no coins are gained.",
+        "ref": ["tal1ed-green-ii-alt", "tal1ed-green-iii-alt"]
+    }
+}

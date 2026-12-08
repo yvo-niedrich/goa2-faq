@@ -1,0 +1,17 @@
+{
+    "faq-neb1ed-zXcIDea0": {
+        "q": "What interactions does NebKher’s Gold have?",
+        "a": "This card has lots of weird interactions:\n- Mind Grip is only played as a skill action on your turn. You could not use Mind Grip’s copy ability to copy a card while defending.\n- Active effects he copies will work normally, as though Neb’s Gold was an exact copy of the card. The effect remains, even if the originally copied card changes state or the hero is defeated.\n- When Neb copies effects that place tokens, he places Illusion tokens instead. They will not take on the properties of the copied tokens.\n- If Neb copies cards that specifically refer to tokens, Neb uses those tokens as those heroes would (such as Min’s mines or smoke bombs, or Wuk’s trees).\n- Neb can copy Trinkets’ cards to remove and/or place the Turret.\n- If Neb copies an action that says “this card”, it means the card with the printed ability, not Neb’s. He cannot copy Brogan’s Silver (_Bulwark_), for example, then retrieve his Gold.\n- Although it can copy attacks, Mind Grip is a skill card, so some card resolutions may happen differently. Examples:\n- If Neb copies a non-ranged attack, he is performing a non-ranged attack (even though his Gold card is a ranged skill). A non-ranged attack he is using could not be blocked by Tigerclaw’s Primary Blue (_Dodge_) or Wasp’s Primary Green (_Stop Projectiles_), both of which only block ranged attacks.\n- If Bain blocks with his Primary Green (_Close Call_), Neb would not pick up Mind Grip, since it is not an attack.\n- If Neb copies Trinkets’ Primary Red (_Makeshift Minigun_), he will get a range bonus on the next turn. If he is subsequently hit by Wasp’s Gold (_Dazzling Dagger_), the active +range bonus copied from Trinkets is canceled).\n- If Neb copies Xargatha’s Green (_Charming Aura_), both heroes may try to “convert” the surrounding minions: these are resolved starting with the team shown on the tie-breaker coin, without flipping it (see Rulebook, p. 18). This means that the tiebreaker coin team may convert several minions to friendly, then the non-tiebreaker team may convert them back, as well as any others that were already enemies.\n- If Neb copies Ignatia’s Silver (_Moment of Equilibrium_), he will re-set the coin to a side of his choice. (Ignatia only prevents ties from changing it.)\n- Neb cannot copy the card of an immune hero.",
+        "ref": ["neb1ed-gold", "neb1ed-gold-h"]
+    },
+    "faq-neb1ed-uCbMDIH0": {
+        "q": "What about units on the line drawn by NebKher’s Alt Blue?",
+        "a": "Units on the line can affect and be affected by units on both sides.",
+        "ref": ["neb1ed-blue-ii-alt", "neb1ed-blue-iii-alt"]
+    },
+    "faq-neb1ed-BXrP3Ix8": {
+        "q": "Does defending count as discarding a card for the purposes of Neb’s Primary Green?",
+        "a": "Yes. You must discard to defend.",
+        "ref": ["neb1ed-green-i", "neb1ed-green-ii", "neb1ed-green-iii"]
+    }
+}

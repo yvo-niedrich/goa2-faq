@@ -1,0 +1,30 @@
+{
+    "faq-ign1ed-JVoi6UuM": {
+        "q": "How do Ignatia’s cards use the tiebreaker coin?",
+        "a": "Ignatia resolves her cards based on the current tiebreaker coin. Note that, in the event of an initiative tie, the coin is flipped _after_ the tying player’s turn.\n- Note that this means, in ties, Ignatia will use her team’s side when resolving the cards. (When Blue Ignatia ties with a blue coin, she’ll use the blue ability and then flip. When Blue Ignatia ties with a red coin, they’ll go, then flip, then she’ll use the blue ability. And vice versa.)",
+        "ref": [
+            "ign1ed-gold",
+            "ign1ed-gold-h",
+            "ign1ed-blue-i",
+            "ign1ed-red-i",
+            "ign1ed-green-i",
+            "ign1ed-blue-ii",
+            "ign1ed-red-ii",
+            "ign1ed-green-ii",
+            "ign1ed-blue-ii-alt",
+            "ign1ed-red-ii-alt",
+            "ign1ed-green-ii-alt",
+            "ign1ed-blue-iii",
+            "ign1ed-red-iii",
+            "ign1ed-green-iii",
+            "ign1ed-blue-iii-alt",
+            "ign1ed-red-iii-alt",
+            "ign1ed-green-iii-alt"
+        ]
+    },
+    "faq-ign1ed-Lhhonba7": {
+        "q": "Can Ignatia’s Tier III Primary Red target a Minion and then repeat on a Hero?",
+        "a": "Yes. “Different Hero” means “different unit, which is a hero.”",
+        "ref": ["ign1ed-red-iii"]
+    }
+}

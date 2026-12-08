@@ -1,0 +1,173 @@
+[
+  {
+    "id": "swi1ed-gold",
+    "name": "Reload!",
+    "color": "gold",
+    "type": "basic skill",
+    "tier": null,
+    "text": "Perform the primary action of the resolved card in your previous turn slot.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-gold-h",
+    "name": "Backup",
+    "color": "gold",
+    "type": "basic skill",
+    "tier": "H",
+    "text": "Perform the primary action of your resolved card in the previous turn slot.\nIf you perform an attack this way, you cannot target minions.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-silver",
+    "name": "Bounce",
+    "color": "silver",
+    "type": "basic skill",
+    "tier": null,
+    "text": "Swap this card with a red or gold card in your hand or discard. If you do, you may push an enemy unit adjacent to you 1 space, then move 2 spaces in a straight line, if able.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-purple-iv",
+    "name": "Bullet Time",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "After you perform any action on your gold card, you may perform an action on your gold card again; it can be the same action. Cannot target the same enemy hero twice.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-blue-i",
+    "name": "Steam Jump",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Place yourself into a space in a straight line and at maximum radius. You may push an enemy unit adjacent to you 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-red-i",
+    "name": "Snipe",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "Target a unit at maximum range, and in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-green-i",
+    "name": "Suppress",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "An enemy hero in radius, not adjacent to you and not adjacent to terrain, or a token, discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-blue-ii",
+    "name": "Assault Jump",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Place yourself into a space in a straight line in radius and not adjacent to you. You may then push an enemy unit adjacent to you 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-red-ii",
+    "name": "Prepared Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range, in a straight line, and not adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-green-ii",
+    "name": "Pin Down",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "An enemy hero in radius, not adjacent to you and not adjacent to terrain, or a token, discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-blue-ii-alt",
+    "name": "Tactical Jump",
+    "color": "blue",
+    "type": "defense/skill - radius",
+    "tier": "II",
+    "text": "You may place yourself into a space in radius not in a straight line from you.",
+    "alternative": true
+  },
+  {
+    "id": "swi1ed-red-ii-alt",
+    "name": "Shotgun",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range.\n+3 Attack if you target a unit adjacent to you.\nBefore the attack: Up to one enemy hero adjacent to the target discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "swi1ed-green-ii-alt",
+    "name": "Steam Cover",
+    "color": "green",
+    "type": "movement",
+    "tier": "II",
+    "text": "**Next turn:** Before you perform an action, you may swap any two of your resolved cards.",
+    "alternative": true
+  },
+  {
+    "id": "swi1ed-blue-iii",
+    "name": "Drop Trooper",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Place yourself into a space in a straight line in radius. You may then push up to two enemy units adjacent to you 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-red-iii",
+    "name": "Killshot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range, in a straight line, and not adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-green-iii",
+    "name": "Killing Ground",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "An enemy hero in radius, not adjacent to you and not adjacent to terrain, or a token, discards a card, or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "swi1ed-blue-iii-alt",
+    "name": "Steam Valkyrie",
+    "color": "blue",
+    "type": "defense/skill - radius",
+    "tier": "III",
+    "text": "You may place yourself into a space in radius not in a straight line from you. You may then fast travel once, if able.",
+    "alternative": true
+  },
+  {
+    "id": "swi1ed-red-iii-alt",
+    "name": "Super-Shotgun",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range.\n+3 Attack if you target a unit adjacent to you.\nBefore the attack: Up to one enemy hero adjacent to the target discards a card, or is defeated.",
+    "alternative": true
+  },
+  {
+    "id": "swi1ed-green-iii-alt",
+    "name": "Fog of War",
+    "color": "green",
+    "type": "movement",
+    "tier": "III",
+    "text": "**Next turn:** Before or After you perform an action, you may swap any two of your resolved cards.",
+    "alternative": true
+  }
+]

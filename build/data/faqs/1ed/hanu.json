@@ -1,0 +1,22 @@
+{
+    "faq-han1ed-vUAwgAcy": {
+        "q": "How does Hanu’s Silver affect initiative and resolution?",
+        "a": "Hanu targets a Hero in range, friendly or enemy, with an unresolved card. The initiative of their card is set to a base value of 11, which is modified by their items and any other initiative modifications. Their card will be resolved as normal in initiative order; if it’s the highest unresolved initiative card, that will be immediately.\n- If the hero uses their card to move, they must move “in a straight line and the full distance, if able.” This means that if it is possible for them to move their full movement in any possible direction, they must pick one such direction and do so. If they cannot move their full distance in a straight line in any of the 6 directions, they may move freely.\n- **Errata on _Hurry Up_**: change \"until it is resolved\" to \"until it changes state\". That is, if the card is not resolved normally but changes state in some other way (like being returned to hand by Tali's Gold, _Turn Into Ice_), it reverts to its printed initiative value.",
+        "ref": ["han1ed-silver"]
+    },
+    "faq-han1ed-f6gocckP": {
+        "q": "Can Hanu’s Tier III Primary Red attack the same Hero twice?",
+        "a": "Yes, it’s one of the few cards that can.",
+        "ref": ["han1ed-red-iii"]
+    },
+    "faq-han1ed-4PYyuJVq": {
+        "q": "How do teammates resolve Hanu’s Alt Blue?",
+        "a": "Tabletalk rules are important here. Your teammate chooses a distance without input, then you choose a direction without input. You cannot confer outside of making your decisions. (But for pity’s sake, look at the other player’s hero first.)",
+        "ref": ["han1ed-blue-ii-alt", "han1ed-blue-iii-alt"]
+    },
+    "faq-han1ed-flfBMaK6": {
+        "q": "Does Hanu die when playing his Primary Green?",
+        "a": "No, even though it simulates aspects of dying and respawning, Hanu does not die (and does not lose any life counters, for example). Just do exactly what the card says.",
+        "ref": ["han1ed-green-i", "han1ed-green-ii", "han1ed-green-iii"]
+    }
+}

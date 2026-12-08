@@ -1,0 +1,173 @@
+[
+  {
+    "id": "cut1ed-gold",
+    "name": "Walk the Plank",
+    "color": "gold",
+    "type": "basic skill",
+    "tier": null,
+    "text": "**Choose one –**\n1. Push an enemy hero adjacent to you up to 3 spaces; if that hero is pushed into another zone, that hero discards a card, or is defeated.\n2. Defeat a minion adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-gold-h",
+    "name": "Few More Steps",
+    "color": "gold",
+    "type": "basic skill",
+    "tier": "H",
+    "text": "Push an enemy hero adjacent to you up to 3 spaces; if that hero is pushed into another zone, that hero discards a card or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-silver",
+    "name": "Grappling Bolt",
+    "color": "silver",
+    "type": "basic defense/skill - ranged",
+    "tier": null,
+    "text": "Target an obstacle in range and in a straight line, with no obstacles between you; ignore immunity. Move any number of spaces in a straight line towards that obstacle.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-purple-iv",
+    "name": "Legend of the Skies",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "The first time each turn after you perform a primary action, you may perform the primary action of a card in the previous turn slot.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-blue-i",
+    "name": "Barrage",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "An enemy hero in radius adjacent to another enemy unit, and not adjacent to you, discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-red-i",
+    "name": "Daring Strike",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Before the attack: You may move 1 space and target a unit adjacent to you in the direction of the move; if you do, gain +2 Attack. Otherwise, target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-green-i",
+    "name": "Brace for Impact",
+    "color": "green",
+    "type": "skill",
+    "tier": "I",
+    "text": "Move 3 spaces in a straight line, ignoring obstacles, to a space adjacent to an enemy hero. That hero discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-blue-ii",
+    "name": "Bombardment",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "An enemy hero in radius adjacent to another enemy unit, and not adjacent to you, discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-red-ii",
+    "name": "Bold Thrust",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Before the attack: You may move 1 or 2 spaces in a straight line and target a unit adjacent to you in the direction of the move; if you do, gain +2 Attack. Otherwise, target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-green-ii",
+    "name": "Ramming Speed",
+    "color": "green",
+    "type": "skill",
+    "tier": "II",
+    "text": "Move 3 or 4 spaces in a straight line, ignoring obstacles, to a space adjacent to an enemy hero.\nThat hero discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-blue-ii-alt",
+    "name": "X Marks the Spot",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Place a coin in a space in radius. **End of turn:** You may place yourself in a space with a coin. Any hero in a space with a coin gains 1 coin. Remove the coin.",
+    "alternative": true
+  },
+  {
+    "id": "cut1ed-red-ii-alt",
+    "name": "Evasive Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range in a straight line, with no other units, or terrain, between you.\nAfter the attack: Move up to 2 spaces in a straight line directly away from the target.",
+    "alternative": true
+  },
+  {
+    "id": "cut1ed-green-ii-alt",
+    "name": "Mediocre!",
+    "color": "green",
+    "type": "defense",
+    "tier": "II",
+    "text": "If the attacker has a card in their discard, block the attack. If you do, the attacker discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "cut1ed-blue-iii",
+    "name": "Broadside",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "An enemy hero in radius adjacent to another enemy unit, and not adjacent to you, discards a card, or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-red-iii",
+    "name": "Fearless Lunge",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Before the attack: You may move 1, 2, or 3 spaces and target a unit adjacent to you in the direction of the move; if you do, gain +3 Attack. Otherwise, target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-green-iii",
+    "name": "Crashland",
+    "color": "green",
+    "type": "skill",
+    "tier": "III",
+    "text": "Move 3, 4, or 5 spaces in a straight line, ignoring obstacles, to a space adjacent to an enemy hero.\nThat hero discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "cut1ed-blue-iii-alt",
+    "name": "A Fistful of Coins",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Place a coin in up to 2 spaces in radius. **End of turn:** You may place yourself in a space with a coin. Heroes in a space with a coin gain 1 coin. Remove the coins.",
+    "alternative": true
+  },
+  {
+    "id": "cut1ed-red-iii-alt",
+    "name": "Tumble Shot",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range in a straight line, with no other units, or terrain, between you.\nAfter the attack: Move up to 3 spaces in a straight line.",
+    "alternative": true
+  },
+  {
+    "id": "cut1ed-green-iii-alt",
+    "name": "Pathetic!",
+    "color": "green",
+    "type": "defense",
+    "tier": "III",
+    "text": "If the attacker has a card in their discard, block the attack. If you do, the attacker discards a card, or is defeated.",
+    "alternative": true
+  }
+]

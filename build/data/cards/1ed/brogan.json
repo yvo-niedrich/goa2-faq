@@ -1,0 +1,173 @@
+[
+  {
+    "id": "bro1ed-gold",
+    "name": "Onslaught",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": null,
+    "text": "Target a unit adjacent to you.\nAfter the attack: Move into the space it occupied.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-gold-h",
+    "name": "Leap Forward",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": "H",
+    "text": "Target a hero adjacent to you.\nAfter the attack: Move into the space it occupied.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-silver",
+    "name": "Bulwark",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "**Choose one –**\n1. **This round:** You and friendly units in radius cannot be moved, pushed, swapped, or forced to move by enemy heroes.\n2. If your discard is empty, retrieve this card.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-purple-iv",
+    "name": "One Man Army",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "You count as 2 minions during minion battle. If you would be removed during minion battle, you lose the push instead.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-blue-i",
+    "name": "Brutal Jab",
+    "color": "blue",
+    "type": "skill",
+    "tier": "I",
+    "text": "**Choose one –**\n1. Remove a token adjacent to you.\n2. Push an enemy minion adjacent to you up to 2 spaces.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-red-i",
+    "name": "Mad Dash",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Before the attack: Move 2 spaces in a straight line to a space adjacent to an enemy unit, then target that unit.\n_(If you cannot make this move, you cannot attack)._",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-green-i",
+    "name": "Shield",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "**This round:** If a friendly melee minion in radius would be defeated, you may discard a card.\nIf you do, the minion is not defeated.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-blue-ii",
+    "name": "Crushing Punch",
+    "color": "blue",
+    "type": "skill",
+    "tier": "II",
+    "text": "Move up to 1 space, then **Choose one –**\n1. Remove a token adjacent to you.\n2. Push an enemy minion adjacent to you up to 2 spaces.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-red-ii",
+    "name": "Bulrush",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Before the attack: Move 2 or 3 spaces in a straight line to a space adjacent to an enemy unit, then target that unit.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-green-ii",
+    "name": "Bolster",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "**This round:** If a friendly non-heavy minion in radius would be defeated, you may discard a card.\nIf you do, the minion is not defeated.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-blue-ii-alt",
+    "name": "Shield Bash",
+    "color": "blue",
+    "type": "skill",
+    "tier": "II",
+    "text": "An enemy hero adjacent to you, who has played an attack card this turn discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "bro1ed-red-ii-alt",
+    "name": "Throwing Axe",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Before the attack: You may discard a card. If you do, +2 Range. Target a unit in range.",
+    "alternative": true
+  },
+  {
+    "id": "bro1ed-green-ii-alt",
+    "name": "War Drummer",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "A friendly hero in range may retrieve a discarded card if either you, or that hero, is adjacent to an enemy unit.",
+    "alternative": true
+  },
+  {
+    "id": "bro1ed-blue-iii",
+    "name": "Savage Kick",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "Move up to 1 space, then **Choose one –**\n1. Remove a token adjacent to you.\n2. Push an enemy unit adjacent to you up to 2 spaces.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-red-iii",
+    "name": "Furious Charge",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Before the attack: Move 2, 3 or 4 spaces in a straight line to a space adjacent to an enemy unit, then target that unit.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-green-iii",
+    "name": "Fortify",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "**This round:** If a friendly minion in radius would be defeated, you may discard a card.\nIf you do, the minion is not defeated.",
+    "alternative": false
+  },
+  {
+    "id": "bro1ed-blue-iii-alt",
+    "name": "Counterattack",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "An enemy hero adjacent to you, who has played an attack card this turn discards a card, or is defeated.",
+    "alternative": true
+  },
+  {
+    "id": "bro1ed-red-iii-alt",
+    "name": "Throwing Spear",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Before the attack: You may discard a card. If you do, +2 Range if you have a card in the discard. Target a unit in range.",
+    "alternative": true
+  },
+  {
+    "id": "bro1ed-green-iii-alt",
+    "name": "Master Skald",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "A friendly hero in range may retrieve a resolved or discarded card if either you, or that hero, is adjacent to an enemy unit.",
+    "alternative": true
+  }
+]

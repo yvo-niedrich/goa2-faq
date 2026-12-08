@@ -1,0 +1,173 @@
+[
+  {
+    "id": "han1ed-gold",
+    "name": "Fight and Flight",
+    "color": "gold",
+    "type": "basic skill",
+    "tier": null,
+    "text": "If your discard is empty, **choose one –**\n1. An enemy hero adjacent to you discards a card, if able.\nYou then move 2 spaces in a straight line, if able.\n2. Defeat a non-heavy minion adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-gold-h",
+    "name": "Fight or Flight",
+    "color": "gold",
+    "type": "basic skill",
+    "tier": "H",
+    "text": "If your discard is empty, an adjacent enemy hero discards a card, if able. You then move 2 spaces in a straight line, if able.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-silver",
+    "name": "Hurry Up!",
+    "color": "silver",
+    "type": "basic skill - ranged",
+    "tier": null,
+    "text": "If your discard is empty, set the printed Initiative value of an unresolved card of a hero in range to 11, until it's resolved. **This turn:** If that hero performs a movement action, that hero must move in a straight line and the full distance, if able.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-purple-iv",
+    "name": "The Ultimate Trick",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "You choose the action, and how it is performed for a hero you target with \"Hurry Up!\".",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-blue-i",
+    "name": "Unexpected Journey",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Swap with an enemy hero in radius.\n**This turn:** That hero is immune to all other actions.\n**End of turn:** Swap with that hero, regardless of radius, if able.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-red-i",
+    "name": "Helping Hand",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "**Choose one –**\n1. Target a unit adjacent to you.\n2. Target a hero in range, adjacent to your friendly hero.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-green-i",
+    "name": "Little to Gain",
+    "color": "green",
+    "type": "defense",
+    "tier": "I",
+    "text": "If you have no cards in the discard, block the attack. Discard your unresolved card, if you have one and place yourself on a spawn point in your throne zone, if able. Each enemy hero gains 1 coin.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-blue-ii",
+    "name": "There and Back Again",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Swap with an enemy unit in radius.\n**This turn:** That unit is immune to all other actions.\n**End of turn:** Swap with that unit, regardless of radius, if able.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-red-ii",
+    "name": "Even the Odds",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "**Choose one –**\n1. Target a unit adjacent to you.\n2. Target a hero in range, adjacent to your friendly hero.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-green-ii",
+    "name": "Basically a Nuisance",
+    "color": "green",
+    "type": "defense",
+    "tier": "II",
+    "text": "If you have no cards in your discard, block the attack and place yourself on a spawn point in your throne zone, if able.\nEach enemy hero gains 1 coin.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-blue-ii-alt",
+    "name": "This Way!",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "A friendly hero in radius chooses a distance of 1 or 2. You choose a direction. You both move that number of spaces in the chosen direction, stopping if an obstacle is reached.",
+    "alternative": true
+  },
+  {
+    "id": "han1ed-red-ii-alt",
+    "name": "Outnumber",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range.\n+1 Attack for each friendly unit adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "han1ed-green-ii-alt",
+    "name": "Hear Nothing",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Swap with an enemy hero in radius. Move up to 1 space.",
+    "alternative": true
+  },
+  {
+    "id": "han1ed-blue-iii",
+    "name": "Safe Travels",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Swap with an enemy unit in radius.\n**This turn:** You and that unit are immune to all other actions. **End of turn:** Swap with that unit, regardless of radius, if able.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-red-iii",
+    "name": "Trusted Sidekick",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "**Choose one, or both,** in any order\n1. Target a unit adjacent to you.\n2. Target a hero in range, adjacent to your friendly hero and not adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-green-iii",
+    "name": "Killing Joke",
+    "color": "green",
+    "type": "defense",
+    "tier": "III",
+    "text": "If you have no cards in your discard, block the attack and place yourself on a spawn point in your throne zone, if able. If you do, retrieve this card. Each enemy hero gains 1 coin.",
+    "alternative": false
+  },
+  {
+    "id": "han1ed-blue-iii-alt",
+    "name": "That Way!",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "A friendly hero in radius chooses a distance of 1, 2, or 3. You choose a direction. You both move that number of spaces in the chosen direction, stopping if an obstacle is reached.",
+    "alternative": true
+  },
+  {
+    "id": "han1ed-red-iii-alt",
+    "name": "Pile On",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range.\n+1 Attack for each friendly unit adjacent to you. If you target a hero, may repeat once on a different target.",
+    "alternative": true
+  },
+  {
+    "id": "han1ed-green-iii-alt",
+    "name": "See Nothing",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Move up to 1 space. Swap with an enemy hero in radius.\nMove up to 1 space.",
+    "alternative": true
+  }
+]

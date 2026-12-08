@@ -1,0 +1,173 @@
+[
+  {
+    "id": "whi1ed-gold",
+    "name": "Swift Justice",
+    "color": "gold",
+    "type": "basic skill - ranged",
+    "tier": null,
+    "text": "**Choose one –**\n1. An enemy hero in range discards a card, if able; then, if able, that hero moves the number of spaces equal to that card's printed movement value in a straight line.\n2. Defeat a minion adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-gold-h",
+    "name": "Vile Accusation",
+    "color": "gold",
+    "type": "basic skill - ranged",
+    "tier": "H",
+    "text": "An enemy hero in range discards a card, if able; then, if able, that hero moves the number of spaces equal to that card's printed movement value in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-silver",
+    "name": "Death Seeker",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "If an enemy hero in radius has a card in their discard, **choose one –**\n1. **This turn:** You are immune to attacks.\n2. You may retrieve a discarded card.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-purple-iv",
+    "name": "Grim Reaper",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "After you perform a basic action, you may repeat it once, choosing the same or different option.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-blue-i",
+    "name": "Cause Fear",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Move up to 3 enemy minions in radius up to 1 space in the same direction.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-red-i",
+    "name": "Blood Trail",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "I",
+    "text": "Before the attack: Move up to 1 space for every empty minion spawn point in radius in the battle zone, up to a maximum of 2 spaces, then target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-green-i",
+    "name": "Shadow Step",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "I",
+    "text": "Place yourself into an empty minion spawn point in range in the battle zone.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-blue-ii",
+    "name": "Instill Dread",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Move up to 3 enemy minions in radius up to 2 spaces in the same direction; they can be moved through obstacles.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-red-ii",
+    "name": "Crimson Thirst",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "II",
+    "text": "Before the attack: Move up to 1 space for every empty minion spawn point in radius in the battle zone, up to a maximum of 3 spaces, then target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-green-ii",
+    "name": "Shadow Walk",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "Place yourself into an empty minion spawn point in range in the battle zone.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-blue-ii-alt",
+    "name": "Lesser Evil",
+    "color": "blue",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "An enemy hero in range **chooses one –** 1. That hero discards a card, if able.\n2. You defeat a minion adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "whi1ed-red-ii-alt",
+    "name": "Sense Blood",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a hero in range with a card in their discard, or a unit adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "whi1ed-green-ii-alt",
+    "name": "No Escape",
+    "color": "green",
+    "type": "movement - radius",
+    "tier": "II",
+    "text": "If an enemy hero in radius has a card in the discard, +2 Movement.",
+    "alternative": true
+  },
+  {
+    "id": "whi1ed-blue-iii",
+    "name": "Strike Terror",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Move up to 3 enemy minions in radius up to 3 spaces in the same direction; they can be moved through obstacles.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-red-iii",
+    "name": "Sanguine Fury",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "III",
+    "text": "Before the attack: Move up to 2 spaces for every empty minion spawn point in radius in the battle zone, up to a maximum of 4 spaces, then target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-green-iii",
+    "name": "Creeping Shadow",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "Place yourself into an empty minion spawn point in range in the battle zone, or into a space in range adjacent to that spawn point.",
+    "alternative": false
+  },
+  {
+    "id": "whi1ed-blue-iii-alt",
+    "name": "Greater Good",
+    "color": "blue",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "An enemy hero in range **chooses one –** 1. That hero discards a card, or is defeated.\n2. You defeat up to 3 minions adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "whi1ed-red-iii-alt",
+    "name": "Blind Frenzy",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a hero in range with a card in their discard, or a unit adjacent to you. May repeat once on a different hero.",
+    "alternative": true
+  },
+  {
+    "id": "whi1ed-green-iii-alt",
+    "name": "Dark Stalker",
+    "color": "green",
+    "type": "movement - radius",
+    "tier": "III",
+    "text": "If an enemy hero in radius has a card in the discard, +2 Movement.",
+    "alternative": true
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "urs1ed-gold",
+    "name": "Claws That Catch",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": null,
+    "text": "Before the attack: If you are enraged and not adjacent to an enemy unit, move up to 1 space. Target a unit adjacent to you.\nAfter the attack: **This round:** You are enraged.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-gold-h",
+    "name": "Jaws That Bite",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": "H",
+    "text": "Before the attack: If you are enraged and not adjacent to an enemy unit, move up to 1 space. Target a hero adjacent to you.\nAfter the attack: **This round:** You are enraged.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-silver",
+    "name": "Angry Roar",
+    "color": "silver",
+    "type": "basic defense/skill",
+    "tier": null,
+    "text": "Push enemy minions adjacent to you up to 1 space.\nIf enraged, you may retrieve a resolved attack card.\n**This round:** You are enraged.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-purple-iv",
+    "name": "Unbound Fury",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "You are always enraged. While an active effect of one or more other cards is also making you enraged, gain +2 Movement.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-blue-i",
+    "name": "Prowling Brute",
+    "color": "blue",
+    "type": "movement",
+    "tier": "I",
+    "text": "If enraged, after you perform this action, you may swap with a minion adjacent to you.\n_(You may choose to move 0 spaces and still swap)._",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-red-i",
+    "name": "Prey Drive",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "I",
+    "text": "Target a unit adjacent to you.\nBefore the attack: If you are enraged and target a hero, you may remove an enemy minion in radius. **This round:** You are enraged.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-green-i",
+    "name": "Sniff Out",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "I",
+    "text": "If not enraged, **This round:** You are enraged; otherwise, an enemy hero in range, not adjacent to you, or to another unit, discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-blue-ii",
+    "name": "Rampaging Beast",
+    "color": "blue",
+    "type": "movement",
+    "tier": "II",
+    "text": "If enraged, after you perform this action, you may swap with a unit or a token adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-red-ii",
+    "name": "Prey Abundance",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nBefore the attack: If you are enraged and target a hero, you may remove an enemy minion in radius. **This round:** You are enraged.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-green-ii",
+    "name": "Eyes on the Prey",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "If not enraged, **This round:** You are enraged; otherwise, an enemy hero in range, not adjacent to you, or to another unit, discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-blue-ii-alt",
+    "name": "Hulking Menace",
+    "color": "blue",
+    "type": "movement",
+    "tier": "II",
+    "text": "If enraged, **this round:** Enemy units cannot move through spaces adjacent to you.\n_(They can move into, or out of those spaces, but not both)._",
+    "alternative": true
+  },
+  {
+    "id": "urs1ed-red-ii-alt",
+    "name": "Rip",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nAfter the attack: If you are enraged, and the target was defeated, gain 1 extra coin.\n**This round:** You are enraged.",
+    "alternative": true
+  },
+  {
+    "id": "urs1ed-green-ii-alt",
+    "name": "Instinctive Reaction",
+    "color": "green",
+    "type": "skill",
+    "tier": "II",
+    "text": "If not enraged, **This round:** You are enraged; otherwise, **choose one –**\n1. Perform an action on your discarded card.\n2. You may retrieve a discarded card.",
+    "alternative": true
+  },
+  {
+    "id": "urs1ed-blue-iii",
+    "name": "Unstoppable Force",
+    "color": "blue",
+    "type": "movement",
+    "tier": "III",
+    "text": "If enraged, before or after you perform this action, you may swap with a unit or a token adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-red-iii",
+    "name": "Feeding Frenzy",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\nBefore the attack: If you are enraged and target a hero, you may remove an enemy minion in radius. **This round:** You are enraged.\nMay repeat once on a different hero.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-green-iii",
+    "name": "Apex Predator",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "If not enraged, **This round:** You are enraged; otherwise, an enemy hero in range, not adjacent to you, or to another unit, discards a card, or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "urs1ed-blue-iii-alt",
+    "name": "Immovable Object",
+    "color": "blue",
+    "type": "movement",
+    "tier": "III",
+    "text": "If enraged, **this round:** Enemy units cannot move through spaces adjacent to you.\n_(They can move into, or out of those spaces, but not both)._\n**This round:** You cannot be placed, pushed, moved, swapped, or forced to move by enemy heroes.\nIgnore the effects that limit, reduce, or prevent movement.",
+    "alternative": true
+  },
+  {
+    "id": "urs1ed-red-iii-alt",
+    "name": "Tear",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\nAfter the attack: If you are enraged, and the target was defeated, gain 3 extra coins; If a hero was defeated, that hero spends 1 extra life counter.\n**This round:** You are enraged.",
+    "alternative": true
+  },
+  {
+    "id": "urs1ed-green-iii-alt",
+    "name": "Evolutionary Response",
+    "color": "green",
+    "type": "skill",
+    "tier": "III",
+    "text": "If not enraged, **This round:** You are enraged; otherwise, **choose one –**\n1. Perform an action on your discarded card.\n2. You may retrieve a discarded card.\nYou may choose both.",
+    "alternative": true
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "gar1ed-gold",
+    "name": "Angry Strike",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": null,
+    "text": "Target a unit adjacent to you.\n+2 Attack if you have exactly one card in the discard.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-gold-h",
+    "name": "Angry Swipe",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": "H",
+    "text": "Target a hero adjacent to you.\n+2 Attack if you have exactly one card in the discard.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-silver",
+    "name": "Chilling Howl",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "You may discard a resolved card in the previous turn slot.\n**This round:** Enemy heroes in radius cannot fast travel, or move more than 2 spaces with a movement action.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-purple-iv",
+    "name": "Death Grip",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "While you are adjacent to exactly one enemy hero, that hero cannot move or be moved, placed, or swapped and you cannot be moved, placed or swapped by enemy heroes.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-blue-i",
+    "name": "Menace",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Move an enemy unit in radius to a space outside of radius by the shortest valid path.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-red-i",
+    "name": "Trace",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Before the attack: If you have exactly one card in the discard, you may move up to 1 space to a space adjacent to an enemy hero and target that hero. Otherwise, target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-green-i",
+    "name": "Hold Ground",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "I",
+    "text": "If there is an enemy in range, you may retrieve a discarded card.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-blue-ii",
+    "name": "Threaten",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Move an enemy unit in radius to a space outside of radius by the shortest valid path.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-red-ii",
+    "name": "Chase",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Before the attack: If you have exactly one card in the discard, you may move up to 2 spaces to a space adjacent to an enemy hero and target that hero. Otherwise, target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-green-ii",
+    "name": "Make a Stand",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "If there is an enemy in range, you may retrieve a discarded card.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-blue-ii-alt",
+    "name": "Shields Up!",
+    "color": "blue",
+    "type": "defense/skill - radius",
+    "tier": "II",
+    "text": "**This round:** You and friendly units in radius are immune to ranged actions of enemy heroes outside of radius.\nCancel this effect if you move or fast travel.",
+    "alternative": true
+  },
+  {
+    "id": "gar1ed-red-ii-alt",
+    "name": "Blunt Force",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nAfter the attack: you may move up to 2 spaces to a space adjacent to the nearest enemy hero. Push that hero up to 2 spaces.",
+    "alternative": true
+  },
+  {
+    "id": "gar1ed-green-ii-alt",
+    "name": "Light Pilum",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "An enemy hero in range, not adjacent to you, discards a card, if able.",
+    "alternative": true
+  },
+  {
+    "id": "gar1ed-blue-iii",
+    "name": "Terrify",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Move an enemy unit in radius to a space outside of radius by the shortest valid path. If you do, **This turn:** That hero cannot move back into radius with a movement action.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-red-iii",
+    "name": "Hunt Down",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Before the attack: If you have exactly one card in the discard, you may move up to 3 spaces to a space adjacent to an enemy hero and target that hero. Otherwise, target a unit adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-green-iii",
+    "name": "Battle Ready",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "If there is an enemy in range, you may retrieve a discarded card. **End of next turn:** May repeat once.",
+    "alternative": false
+  },
+  {
+    "id": "gar1ed-blue-iii-alt",
+    "name": "Form Testudo!",
+    "color": "blue",
+    "type": "defense/skill - radius",
+    "tier": "III",
+    "text": "**This round:** You and friendly units in radius are immune to ranged actions of enemy heroes outside of radius.\nCancel this effect if you move more than 2 spaces in a single turn, or fast travel.",
+    "alternative": true
+  },
+  {
+    "id": "gar1ed-red-iii-alt",
+    "name": "Send Flying",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\nAfter the attack: you may move up to 3 spaces to a space adjacent to the nearest enemy hero. Push that hero up to 3 spaces.",
+    "alternative": true
+  },
+  {
+    "id": "gar1ed-green-iii-alt",
+    "name": "Heavy Pilum",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "An enemy hero in range, not adjacent to you, discards a card, or is defeated.",
+    "alternative": true
+  }
+]

@@ -1,0 +1,22 @@
+{
+    "faq-urs1ed-bK6d0olV": {
+        "q": "If Ursafar discards Silver to defend, is he still enraged?",
+        "a": "Yes. Primary Defense (or Defense/Skill) actions resolve their text, including Active Effects, even if they end up in the Discard Pile. (Note that if it later changes state, the Active Effect is canceled.)",
+        "ref": ["urs1ed-silver"]
+    },
+    "faq-urs1ed-j5ky8Kmf": {
+        "q": "Does Ursafar gain coins for removing a minion on his Primary Red?",
+        "a": "No. Coins are only gained for defeating a Minion, not Removing one.",
+        "ref": ["urs1ed-red-i", "urs1ed-red-ii", "urs1ed-red-iii"]
+    },
+    "faq-urs1ed-EP2hBkzV": {
+        "q": "When Ursafar’s Alternate Blue is Active, can Heroes move next to him? Can they move away from him?",
+        "a": "Yes. Enemy Heroes cannot move through spaces adjacent to Ursafar. As the reminder text on Tier II indicates, they can move into or out of an adjacent space, but not both.",
+        "ref": ["urs1ed-blue-ii-alt", "urs1ed-blue-iii-alt"]
+    },
+    "faq-urs1ed-cbvYzZyS": {
+        "q": "Would Ursafar’s Ultimate allow him to move using his Silver?",
+        "a": "No. The second effect on Angry Roar, +2 Movement, will only increase the Movement value of a card which already has a Movement Action.",
+        "ref": ["urs1ed-purple-iv", "urs1ed-silver"]
+    }
+}

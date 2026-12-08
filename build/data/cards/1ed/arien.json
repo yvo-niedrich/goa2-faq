@@ -1,0 +1,173 @@
+[
+  {
+    "id": "ari1ed-gold",
+    "name": "Noble Blade",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": null,
+    "text": "Target a unit adjacent to you.\nBefore the attack: You may move another unit that is adjacent to the target 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-gold-h",
+    "name": "Ceremonial Blade",
+    "color": "gold",
+    "type": "basic attack",
+    "tier": "H",
+    "text": "Target a hero adjacent to you.\nBefore the attack: You may move another unit that is adjacent to the target 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-silver",
+    "name": "Spell Break",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "**This turn:** Enemy heroes in radius cannot perform skills.\n_(Spell Break will not stop an attack action)_",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-purple-iv",
+    "name": "Living Tsunami",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "After you perform a basic skill, you may trigger a minion battle in the battle zone you are in.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-blue-i",
+    "name": "Aspiring Duelist",
+    "color": "blue",
+    "type": "defense",
+    "tier": "I",
+    "text": "Ignore all minion defense modifiers.\n_(This includes your minions, as well as enemy minions)._",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-red-i",
+    "name": "Gush of Water",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "Target a unit in range.\nAfter the attack: Push up to one token, or an enemy unit, adjacent to you 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-green-i",
+    "name": "Waveform",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "I",
+    "text": "Place yourself into a space in range without a spawn point and not adjacent to an enemy spawn point.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-blue-ii",
+    "name": "Expert Duelist",
+    "color": "blue",
+    "type": "defense",
+    "tier": "II",
+    "text": "Ignore all minion defense modifiers. **This turn:** You are immune to all other enemy attack actions.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-red-ii",
+    "name": "High Tide",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range.\nAfter the attack: Push up to one token, or an enemy unit, adjacent to you 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-green-ii",
+    "name": "Magical Current",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "Place yourself into a space in range without a spawn point and not adjacent to an enemy spawn point.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-blue-ii-alt",
+    "name": "Slippery Ground",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "**This turn:** Enemies in radius cannot move more than 1 space with a movement action.\n_(Enemies who start movement out of radius are unaffected)._",
+    "alternative": true
+  },
+  {
+    "id": "ari1ed-red-ii-alt",
+    "name": "Violent Torrent",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nBefore the attack: One enemy hero in any of the 3 spaces in a straight line directly behind the target discards a card, or is defeated.",
+    "alternative": true
+  },
+  {
+    "id": "ari1ed-green-ii-alt",
+    "name": "Arcane Swap",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "Swap with a minion or a friendly hero in range.\n_(Swap spaces with the target. This is not movement)._",
+    "alternative": true
+  },
+  {
+    "id": "ari1ed-blue-iii",
+    "name": "Master Duelist",
+    "color": "blue",
+    "type": "defense",
+    "tier": "III",
+    "text": "Ignore all minion defense modifiers.\n**This turn:** You are immune to all other enemy actions.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-red-iii",
+    "name": "Rogue Wave",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range.\nAfter the attack: Move the target up to 1 space.\nPush up to one token, or an enemy unit, adjacent to you 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-green-iii",
+    "name": "Stranger Tide",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "Place yourself into a space in range without a spawn point.",
+    "alternative": false
+  },
+  {
+    "id": "ari1ed-blue-iii-alt",
+    "name": "Deluge",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "**This turn and next turn:** Enemies in radius cannot move more than 1 space with a movement action.",
+    "alternative": true
+  },
+  {
+    "id": "ari1ed-red-iii-alt",
+    "name": "Raging Waters",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\nBefore the attack: One enemy hero in any of the 5 spaces in a straight line directly behind the target discards a card, or is defeated.\nMay repeat once on a different target.",
+    "alternative": true
+  },
+  {
+    "id": "ari1ed-green-iii-alt",
+    "name": "Empowered Swap",
+    "color": "green",
+    "type": "skill - ranged",
+    "tier": "III",
+    "text": "Swap with a unit or a token in range.",
+    "alternative": true
+  }
+]

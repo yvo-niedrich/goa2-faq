@@ -1,0 +1,173 @@
+[
+  {
+    "id": "ign1ed-gold",
+    "name": "Chaos Bolt",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": null,
+    "text": "BLUE : Target a minion in range, not adjacent to you. /\nRED : Target a hero in range, not adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-gold-h",
+    "name": "Unreliable Bolt",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": "H",
+    "text": "BLUE : Target a hero adjacent to you. /\nRED : Target a hero in range, not adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-silver",
+    "name": "Moment of Equilibrium",
+    "color": "silver",
+    "type": "basic skill",
+    "tier": null,
+    "text": "Flip the Tie Breaker coin to a side of your choice. **This turn and next turn:** Do not flip the Tie Breaker coin after a tie.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-purple-iv",
+    "name": "Chaos Incarnate",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "After you perform a primary action, you may flip the Tie Breaker token to the other side, and repeat that action once, if able.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-blue-i",
+    "name": "Abrupt Combustion",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "BLUE : An enemy hero in radius, adjacent to a token, or a minion, discards a card, If able. /\nRED : An enemy hero adjacent to you discards a card, If able.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-red-i",
+    "name": "Playing with Fire",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "BLUE : Target a hero in range, in a straight line.\nRED : Target a hero in range, not in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-green-i",
+    "name": "Path of Ashes",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "BLUE : Move up to 2 spaces in a straight line. Place a magma token in each empty space you moved through, or out of. /\nRED : Place up to 2 magma tokens in radius adjacent to another magma token, if able.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-blue-ii",
+    "name": "Spontaneous Immolation",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "BLUE : An enemy hero in radius, adjacent to a token, or a minion, discards a card, If able. /\nRED : An enemy hero adjacent to you discards a card, If able.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-red-ii",
+    "name": "Erratic Fireblast",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "BLUE: Target a unit in range, in a straight line. /\nRED : Target a unit in range, not in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-green-ii",
+    "name": "Path of Cinders",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "BLUE : Move up to 3 spaces in a straight line. Place a magma token in each empty space you moved through, or out of. /\nRED : Place up to 3 magma tokens in radius adjacent to another magma token, if able.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-blue-ii-alt",
+    "name": "Searing Heat",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "BLUE : Move an enemy unit adjacent to you up to 3 spaces. /\nRED : Move an enemy unit in radius, and not adjacent to you, up to 1 space.",
+    "alternative": true
+  },
+  {
+    "id": "ign1ed-red-ii-alt",
+    "name": "Crack of Doom",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "BLUE : Target a unit at maximum range. /\nRED : Target a unit adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "ign1ed-green-ii-alt",
+    "name": "Unstable Portal",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "BLUE : Swap with a friendly unit in radius. /\nRED : Swap with an enemy unit in radius.",
+    "alternative": true
+  },
+  {
+    "id": "ign1ed-blue-iii",
+    "name": "Violent Conflagration",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "BLUE : An enemy hero in radius, adjacent to a token, or a minion, discards a card, or is defeated. /\nRED : An enemy hero adjacent to you discards a card, or is defeated.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-red-iii",
+    "name": "Loosely-Aimed Firebolts",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "BLUE : Target a hero in range, in a straight line. May repeat once on a different hero. /\nRED: Target a hero in range, not in a straight line.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-green-iii",
+    "name": "Path of Flames",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "BLUE : Move up to 4 spaces in a straight line. Place a magma token in each empty space you moved through, or out of. /\nRED : Place up to 4 magma tokens in radius adjacent to another magma token, if able.",
+    "alternative": false
+  },
+  {
+    "id": "ign1ed-blue-iii-alt",
+    "name": "Scorching Blaze",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "BLUE : Move an enemy unit adjacent to you up to 4 spaces.\nMay repeat once. /\nRED : Move an enemy unit in radius, and not adjacent to you, up to 2 spaces.",
+    "alternative": true
+  },
+  {
+    "id": "ign1ed-red-iii-alt",
+    "name": "Imminent Eruption",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "BLUE : Target a unit at maximum range. /\nRED : Target a unit adjacent to you. May repeat once on a minion.",
+    "alternative": true
+  },
+  {
+    "id": "ign1ed-green-iii-alt",
+    "name": "Chaos Gate",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "BLUE : Swap with a friendly unit in radius. /\nRED : Swap with an enemy unit in radius.",
+    "alternative": true
+  }
+]

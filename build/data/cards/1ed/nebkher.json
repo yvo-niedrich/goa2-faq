@@ -1,0 +1,173 @@
+[
+  {
+    "id": "neb1ed-gold",
+    "name": "Mind Grip",
+    "color": "gold",
+    "type": "basic skill - ranged",
+    "tier": null,
+    "text": "**Choose one –**\n1. Perform the primary action of the card in the previous turn slot of an enemy hero in range; apply no item bonuses. If you would place a token, place an illusion token instead. Ignore effects that give markers.\n2. Defeat a minion adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-gold-h",
+    "name": "Mind Probe",
+    "color": "gold",
+    "type": "basic skill - ranged",
+    "tier": "H",
+    "text": "Perform the primary action of a non-attack card in the previous turn slot of an enemy hero in range; Apply no item bonuses. If you would place a token, place an illusion token instead. Ignore effects that give markers.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-silver",
+    "name": "Diabolical Laughter",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "**Choose one –**\n1. You swap with an illusion token in radius.\n2. You swap with a friendly minion in radius.\n3. You are defeated. Enemies gain no coins.\n4. **Next turn:** Gain +2 Initiative.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-purple-iv",
+    "name": "What the Hell Are You?",
+    "color": "purple",
+    "type": "ultimate - radius",
+    "tier": "IV",
+    "text": "If you would be defeated as part of your own action, first defeat all enemy minions in radius and enemy heroes in radius discard a card, or are defeated. Spend no life counters.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-blue-i",
+    "name": "Imbue Doubt",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "A hero in radius must swap their unresolved card with another.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-red-i",
+    "name": "Assume Control",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "**Choose one –**\n1. Before the attack: Move a friendly minion in range up to 3 spaces to a space adjacent to an enemy hero in range. Target that hero.\n2. Target a minion adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-green-i",
+    "name": "Fleeting Image",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Place an illusion token in radius. **This round:** After an action makes you discard a card, swap with an illusion token, regardless of radius, then remove that token.\n_(Complete the action causing the discard before the swap)._",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-blue-ii",
+    "name": "Time to Reconsider",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "A hero in radius must swap their unresolved card with another.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-red-ii",
+    "name": "Direct Control",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "**Choose one –**\n1. Before the attack: Move a friendly minion in range up to 4 spaces to a space adjacent to an enemy hero in range. Target that hero.\n2. Target a minion adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-green-ii",
+    "name": "Multiple Projections",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Place up to 2 illusion tokens in radius. **This round:** After an action makes you discard a card, swap with an illusion token, regardless of radius, then remove that token.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-blue-ii-alt",
+    "name": "Crack in Reality",
+    "color": "blue",
+    "type": "skill",
+    "tier": "II",
+    "text": "Split the board with a straight line of spaces drawn through your space. **This turn:** Units on either side of the line are immune to actions of units on the opposite side of the line.",
+    "alternative": true
+  },
+  {
+    "id": "neb1ed-red-ii-alt",
+    "name": "Twist Fate",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range.\nAfter the attack: If you target a hero, you may swap any two of their resolved cards.\n_(Any active effects on the swapped cards are cancelled)._",
+    "alternative": true
+  },
+  {
+    "id": "neb1ed-green-ii-alt",
+    "name": "Phantasmal Warrior",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Place an illusion token in radius.\n**This round:** While you are performing actions, the illusion tokens count as friendly melee minions.",
+    "alternative": true
+  },
+  {
+    "id": "neb1ed-blue-iii",
+    "name": "An Illusion of Choice",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "A hero in radius must swap their unresolved card with another.\nMay repeat once on the same Hero.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-red-iii",
+    "name": "Master of Puppets",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "**Choose one –**\n1. Before the attack: Move a friendly minion in range up to 4 spaces to a space adjacent to an enemy hero in range. Target that hero.\n2. Target a minion adjacent to you.\nYou may choose both.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-green-iii",
+    "name": "Master of Illusions",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Place up to 3 illusion tokens in radius. **This round:** After an action makes you discard a card, swap with an illusion token, regardless of radius, then remove that token.",
+    "alternative": false
+  },
+  {
+    "id": "neb1ed-blue-iii-alt",
+    "name": "Shift Reality",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "Split the board with a straight line of spaces drawn through your space. **This turn:** Units on either side of the line are immune to actions of units on the opposite side of the line.\n**This turn:** You are immune to actions of units on either side of the line.",
+    "alternative": true
+  },
+  {
+    "id": "neb1ed-red-iii-alt",
+    "name": "Devious Scheme",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range.\nAfter the attack: If you target a hero, you may instead swap any two of their resolved, unresolved, or discarded cards.\n_(Any active effects on the swapped cards are cancelled)._",
+    "alternative": true
+  },
+  {
+    "id": "neb1ed-green-iii-alt",
+    "name": "Phantasmal Colossus",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Place an illusion token in radius.\n**This round:** While you are performing actions, the illusion tokens count as friendly melee minions.\n**This round:** Illusion tokens are immune to enemy actions.",
+    "alternative": true
+  }
+]

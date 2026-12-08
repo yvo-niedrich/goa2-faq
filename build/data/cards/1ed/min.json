@@ -1,0 +1,173 @@
+[
+  {
+    "id": "min1ed-gold",
+    "name": "Fast as Lightning",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": null,
+    "text": "Target a unit in range.\nAfter the attack: Apply the \"After the attack\" text of your resolved or discarded non-basic attack card, using that card's values.\n_(In case of a repeat, repeat the action on the other card._",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-gold-h",
+    "name": "Chop Down",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": "H",
+    "text": "Target a hero adjacent to you.\nAfter the attack: Apply the \"After the attack\" text of your resolved or discarded non-basic attack card, using that card's values.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-silver",
+    "name": "Smoke Bomb",
+    "color": "silver",
+    "type": "basic defense/skill - radius",
+    "tier": null,
+    "text": "Place a smoke bomb token in radius. Units can move through the smoke bomb. Enemy heroes cannot target another unit if there is a smoke bomb on a straight line between them and the target.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-purple-iv",
+    "name": "Flurry of Blows",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "After you perform a movement action, all enemy heroes adjacent to you discard a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-blue-i",
+    "name": "Trip Mine",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "Place 2 mine tokens, 1 blast and 1 dud, facedown in radius. Units may move through them. After an enemy hero moves through a mine, remove it. For every blast removed, that hero discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-red-i",
+    "name": "Crane Stance",
+    "color": "red",
+    "type": "attack",
+    "tier": "I",
+    "text": "Target a unit adjacent to you.\nAfter the attack: Push an enemy hero adjacent to you up to 1 space.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-green-i",
+    "name": "Poof!",
+    "color": "green",
+    "type": "defense - radius",
+    "tier": "I",
+    "text": "Swap with a mine, a grenade, or a smoke bomb in radius.\nIf you did, block the attack.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-blue-ii",
+    "name": "Cluster Mine",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Place 3 mine tokens, 1 blast and 2 duds, facedown in radius. Units may move through them. After an enemy hero moves through a mine, remove it. For every blast removed, that hero discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-red-ii",
+    "name": "Tiger Stance",
+    "color": "red",
+    "type": "attack",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nAfter the attack: Push an enemy hero adjacent to you up to 2 spaces.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-green-ii",
+    "name": "Vanish",
+    "color": "green",
+    "type": "defense/skill - radius",
+    "tier": "II",
+    "text": "Swap with a mine, a grenade, or a smoke bomb in radius.\nIf you did, when used as a defense, block the attack.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-blue-ii-alt",
+    "name": "Death Grenade",
+    "color": "blue",
+    "type": "skill - ranged",
+    "tier": "II",
+    "text": "Place a grenade token into a space in range, not adjacent to you. **End of turn:** An enemy hero adjacent to the grenade discards a card, if able; remove the grenade.",
+    "alternative": true
+  },
+  {
+    "id": "min1ed-red-ii-alt",
+    "name": "Viper Stance",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "II",
+    "text": "Target a unit adjacent to you.\nAfter the attack: You may swap with a smoke bomb or mine in radius.",
+    "alternative": true
+  },
+  {
+    "id": "min1ed-green-ii-alt",
+    "name": "Inner Strength",
+    "color": "green",
+    "type": "skill",
+    "tier": "II",
+    "text": "**This round:** While you have no cards in the discard, double your item bonuses.",
+    "alternative": true
+  },
+  {
+    "id": "min1ed-blue-iii",
+    "name": "Mine Field",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "Place 3 mine tokens, 2 blasts and 1 dud, facedown in radius. Units may move through them. After an enemy hero moves through a mine, remove it. For every blast removed, that hero discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-red-iii",
+    "name": "Dragon Stance",
+    "color": "red",
+    "type": "attack",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\nAfter the attack: Move up to 1 space to a space adjacent to the target, if able. Push an enemy hero adjacent to you up to 2 spaces.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-green-iii",
+    "name": "Ruse",
+    "color": "green",
+    "type": "defense/skill - radius",
+    "tier": "III",
+    "text": "Swap with a mine, a grenade, or a smoke bomb in radius.\nIf you do, when used as a defense, block the attack and you may retrieve a resolved or discarded silver card.",
+    "alternative": false
+  },
+  {
+    "id": "min1ed-blue-iii-alt",
+    "name": "Holy Death Grenade",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "Place a grenade token into a space in range, not adjacent to you. **End of turn:** An enemy hero adjacent to the grenade discards a card, or is defeated; remove the grenade.",
+    "alternative": true
+  },
+  {
+    "id": "min1ed-red-iii-alt",
+    "name": "Cobra Stance",
+    "color": "red",
+    "type": "attack - radius",
+    "tier": "III",
+    "text": "Target a unit adjacent to you.\nAfter the attack: You may swap with a smoke bomb or mine in radius.\nIf you do, may repeat once, on a different hero.",
+    "alternative": true
+  },
+  {
+    "id": "min1ed-green-iii-alt",
+    "name": "Perfect Self",
+    "color": "green",
+    "type": "skill",
+    "tier": "III",
+    "text": "You may retrieve a discarded card. **This round:** While you have no cards in the discard, double your item bonuses.",
+    "alternative": true
+  }
+]

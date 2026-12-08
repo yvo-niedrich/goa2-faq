@@ -1,0 +1,173 @@
+[
+  {
+    "id": "dod1ed-gold",
+    "name": "Dread Razor",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": null,
+    "text": "+1 range if you are adjacent to an empty minion spawn point in the battle zone. Target a unit in range.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-gold-h",
+    "name": "Rusty Razor",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": "H",
+    "text": "+1 range if you are adjacent to an empty minion spawn point in the battle zone. Target a hero in range.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-silver",
+    "name": "Death Trap",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "You may remove a friendly minion in radius.\nOne enemy hero in radius who is adjacent to an empty minion spawn point in the battle zone, discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-purple-iv",
+    "name": "Tides of Darkness",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "Whenever you perform an action, all spaces count as if they are in the battle zone and have a minion spawn point.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-blue-i",
+    "name": "Shield of Decay",
+    "color": "blue",
+    "type": "defense - radius",
+    "tier": "I",
+    "text": "+3 Defense if there are 2 or more empty minion spawn points in radius in the battle zone.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-red-i",
+    "name": "Little Finger of Death",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "Target a unit in range.\n+2 Attack if you target a hero with a card in the discard.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-green-i",
+    "name": "Dark Ritual",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "I",
+    "text": "You may remove a friendly minion in radius. If there are 3 or more empty minion spawn points in radius in the battle zone, gain 1 coin.\n_(Removing the minion is optional!)_",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-blue-ii",
+    "name": "Vampiric Shield",
+    "color": "blue",
+    "type": "defense - radius",
+    "tier": "II",
+    "text": "You may remove a friendly minion in radius.\n+3 Defense if there are 2 or more empty minion spawn points in radius in the battle zone.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-red-ii",
+    "name": "Finger of Death",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range.\n+3 Attack if you target a hero with a card in the discard.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-green-ii",
+    "name": "Darker Ritual",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "You may remove a friendly minion in radius. If there are 3 or more empty minion spawn points in radius in the battle zone, gain 2 coins.\n_(Removing the minion is optional!)_",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-blue-ii-alt",
+    "name": "Drain Essence",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Perform a non-attack action of a card in the discard of an enemy hero in radius; apply no item bonuses.",
+    "alternative": true
+  },
+  {
+    "id": "dod1ed-red-ii-alt",
+    "name": "Burning Skull",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range.\nAfter the attack: Push every enemy unit adjacent to the target 1 space away from the target's space.",
+    "alternative": true
+  },
+  {
+    "id": "dod1ed-green-ii-alt",
+    "name": "Necromancy",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "If an enemy hero in radius has a card in the discard, respawn a friendly minion in a spawn point adjacent to you in the battle zone.",
+    "alternative": true
+  },
+  {
+    "id": "dod1ed-blue-iii",
+    "name": "Aegis of Doom",
+    "color": "blue",
+    "type": "defense - radius",
+    "tier": "III",
+    "text": "You may remove a friendly minion in radius. If there are 2 or more empty minion spawn points in radius in the battle zone +4 Defense and **This turn:** You are immune.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-red-iii",
+    "name": "Middle Finger of Death",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range.\n+3 Attack if you target a hero with a card in the discard.\n**This turn**: The target cannot retrieve cards.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-green-iii",
+    "name": "Darkest Ritual",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "You may remove a friendly minion in radius. If there are 3 or more empty minion spawn points in radius in the battle zone, gain 2 coins, and you may retrieve a discarded card.",
+    "alternative": false
+  },
+  {
+    "id": "dod1ed-blue-iii-alt",
+    "name": "Soul Siphon",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Perform a non-attack action of a card in the discard of an enemy hero in radius; apply no item bonuses.",
+    "alternative": true
+  },
+  {
+    "id": "dod1ed-red-iii-alt",
+    "name": "Blazing Skull",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range.\nBefore the attack: Push every enemy unit adjacent to the target 1 space away from the target's space.",
+    "alternative": true
+  },
+  {
+    "id": "dod1ed-green-iii-alt",
+    "name": "Necromastery",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "If an enemy hero in radius has a card in the discard, respawn a friendly minion in a spawn point adjacent to you in the battle zone.",
+    "alternative": true
+  }
+]

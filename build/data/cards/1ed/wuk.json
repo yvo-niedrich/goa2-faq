@@ -1,0 +1,173 @@
+[
+  {
+    "id": "wuk1ed-gold",
+    "name": "Tree Slam",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": null,
+    "text": "If you are adjacent to a tree token, target a unit in range; otherwise, target a minion adjacent to you.\nAfter the attack: If the target was adjacent to you, move it 1 space to a space adjacent to you, if able.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-gold-h",
+    "name": "Makeshift Weapon",
+    "color": "gold",
+    "type": "basic attack - ranged",
+    "tier": "H",
+    "text": "Cannot attack if you are not adjacent to a tree token. Target a hero in range.\nAfter the attack: If the target was adjacent to you, move it 1 space to a space adjacent to you, if able.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-silver",
+    "name": "Mystic Saplings",
+    "color": "silver",
+    "type": "basic skill - radius",
+    "tier": null,
+    "text": "Place up to 3 tree tokens in radius, not adjacent to a tree token. Heroes may move through a space with a tree token.\nDo not remove the tree tokens at the end of the round.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-purple-iv",
+    "name": "March of Nature",
+    "color": "purple",
+    "type": "ultimate",
+    "tier": "IV",
+    "text": "Tree tokens in the battle zone count as melee minions immune to ranged attacks as long as they are adjacent to you.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-blue-i",
+    "name": "Gifts of Nature",
+    "color": "blue",
+    "type": "skill",
+    "tier": "I",
+    "text": "If you are adjacent to a tree, you may retrieve a discarded card.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-red-i",
+    "name": "Nature's Protector",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "I",
+    "text": "Target a unit in range, adjacent to a tree token.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-green-i",
+    "name": "Toss Away",
+    "color": "green",
+    "type": "skill",
+    "tier": "I",
+    "text": "Move up to 1 space. Push a token adjacent to you up to 3 spaces. If the token is pushed 2 or more spaces, an enemy adjacent to that token discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-blue-ii",
+    "name": "Tree of Plenty",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Either you, or a hero in radius, may retrieve a discarded card if either of you are adjacent to a tree.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-red-ii",
+    "name": "Nature's Guardian",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "II",
+    "text": "Target a unit in range, adjacent to a tree token.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-green-ii",
+    "name": "Mighty Throw",
+    "color": "green",
+    "type": "skill",
+    "tier": "II",
+    "text": "Move up to 1 space. Push a token adjacent to you up to 4 spaces. If the token is pushed 2 or more spaces, an enemy adjacent to that token discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-blue-ii-alt",
+    "name": "Claim Dominance",
+    "color": "blue",
+    "type": "skill",
+    "tier": "II",
+    "text": "**This round:** Up to 1 non-immune enemy minion adjacent to you does not count towards the minion total during minion battle.",
+    "alternative": true
+  },
+  {
+    "id": "wuk1ed-red-ii-alt",
+    "name": "Trample",
+    "color": "red",
+    "type": "movement",
+    "tier": "II",
+    "text": "If you move in a straight line: You may ignore obstacles; if you moved through an enemy hero, that hero discards a card, or is defeated; defeat up to 1 minion you moved through.",
+    "alternative": true
+  },
+  {
+    "id": "wuk1ed-green-ii-alt",
+    "name": "Into the Canopy",
+    "color": "green",
+    "type": "skill - radius",
+    "tier": "II",
+    "text": "Swap with a tree token in radius.\nYou may then place a minion adjacent to that tree token into a space adjacent to you.",
+    "alternative": true
+  },
+  {
+    "id": "wuk1ed-blue-iii",
+    "name": "Abundance",
+    "color": "blue",
+    "type": "skill - radius",
+    "tier": "III",
+    "text": "Both you and a friendly hero in radius may retrieve a discarded card if either of you are adjacent to a tree.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-red-iii",
+    "name": "Nature's Champion",
+    "color": "red",
+    "type": "attack - ranged",
+    "tier": "III",
+    "text": "Target a unit in range, adjacent to a tree token.\nMay repeat once, on a different hero.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-green-iii",
+    "name": "Monstrous Throw",
+    "color": "green",
+    "type": "skill",
+    "tier": "III",
+    "text": "Move up to 1 space. Push a token adjacent to you up to 5 spaces. If the token is pushed 2 or more spaces, an enemy adjacent to that token discards a card, if able.",
+    "alternative": false
+  },
+  {
+    "id": "wuk1ed-blue-iii-alt",
+    "name": "Assert Dominance",
+    "color": "blue",
+    "type": "skill",
+    "tier": "III",
+    "text": "**This round:** Up to 2 enemy minions adjacent to you do not count towards the minion total during minion battle, regardless of immunity.",
+    "alternative": true
+  },
+  {
+    "id": "wuk1ed-red-iii-alt",
+    "name": "Angry Stampede",
+    "color": "red",
+    "type": "movement",
+    "tier": "III",
+    "text": "If you move in a straight line: You may ignore obstacles; if you moved through an enemy hero, that hero discards a card, or is defeated; defeat up to 2 minions you moved through.",
+    "alternative": true
+  },
+  {
+    "id": "wuk1ed-green-iii-alt",
+    "name": "Treetop Ride",
+    "color": "green",
+    "type": "defense/skill - radius",
+    "tier": "III",
+    "text": "Swap with a tree token in radius.\nYou may then place a unit adjacent to that tree token into a space adjacent to you.",
+    "alternative": true
+  }
+]
