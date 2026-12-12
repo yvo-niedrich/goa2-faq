@@ -34,7 +34,7 @@ const portraitHeight = computed(() => Math.max(props.portraitMin ?? 0, (() => {
                 <span v-if="!!level" class="hero-level">{{ level }}</span>
                 <span v-if="!isMobileVertical" class="hero-expansion">
                     {{ $t(hero.expansion) }}<template v-if="otherEdition"> &middot;
-                        <span :style="{ color: `var(--color-edition-${hero.edition})` }">{{ $t(`app.edition.${hero.edition}.short`) }}</span></template>
+                        <span class="hero-edition" :style="{ color: `var(--color-edition-${hero.edition})` }">{{ $t(`app.edition.${hero.edition}.short`) }}</span></template>
                 </span>
             </h2>
             <div class="hero-stats">
@@ -129,6 +129,10 @@ const portraitHeight = computed(() => Math.max(props.portraitMin ?? 0, (() => {
             border: 1px solid rgba(255, 255, 255, .18);
             border-radius: 1em;
             padding: 0 .75em;
+        }
+
+        .hero-edition {
+            text-transform: none;
         }
 
         .hero-complexity {
