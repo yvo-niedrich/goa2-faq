@@ -5,9 +5,13 @@ import HeroStat from './HeroStat.vue';
 import HeroIcon from './icons/HeroIcon.vue';
 import HeroDescription from './HeroDescription.vue';
 import CollapsibleSection from './CollapsibleSection.vue';
+import { useAppStore } from '@/stores/app';
 
 const props = defineProps<{ hero: Hero; portraitMin?: number; level?: number }>();
 const { isMobile, isTablet, isDesktop, isMobileHorizontal, isMobileVertical } = useViewport();
+const app = useAppStore();
+// Only mention the printing when it differs from the one the user prefers.
+const otherEdition = computed(() => props.hero.edition !== app.preferredEdition);
 const hasDescription = computed(() => props.hero.hasAdvice || props.hero.hasLore);
 const portraitHeight = computed(() => Math.max(props.portraitMin ?? 0, (() => {
     if (isDesktop.value) return 350;
@@ -28,7 +32,9 @@ const portraitHeight = computed(() => Math.max(props.portraitMin ?? 0, (() => {
             <h2>
                 <span class="hero-class">{{ $t(hero.class) }}</span>
                 <span v-if="!!level" class="hero-level">{{ level }}</span>
-                <span v-if="!isMobileVertical" class="hero-expansion">{{ $t(hero.expansion) }}</span>
+                <span v-if="!isMobileVertical" class="hero-expansion">
+                    {{ $t(hero.expansion) }}<template v-if="otherEdition"> &middot; {{ $t(`app.edition.${hero.edition}.short`) }}</template>
+                </span>
             </h2>
             <div class="hero-stats">
                 <HeroStat :name="$t('app.stat.attack')" :value="hero.stats.attack" />

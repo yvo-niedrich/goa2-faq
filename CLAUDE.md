@@ -54,14 +54,14 @@ npm run type-check         # TypeScript type checking
 ## Core Application Architecture
 
 ### State Management (Pinia)
-- `stores/app.ts` - Global app state (expansions filter, sort preferences)
+- `stores/app.ts` - Global app state (expansions filter, sort preferences, preferred printing and per-hero printing choices)
 - `stores/companion.ts` - Personal dashboard state (favorited hero, selected cards per color)
 - `stores/faq.ts` - FAQ popup state management
 - `stores/language.ts` - i18n locale management
 
 ### Routing
 Three main views (see `src/router/index.ts`):
-- `/hero/:hero?` - Hero selection and card overview
+- `/hero/:hero?/:edition?` - Hero selection and card overview. `:hero` is the hero ID (`ari`); the optional `:edition` pins a printing without remembering it. Printing IDs (`ari1ed`) redirect to `/hero/ari/1ed`
 - `/me` - Personal dashboard (favorited hero with hand management)
 - `/settings/:setting?` - App settings (QR code, propose FAQ)
 
@@ -82,6 +82,8 @@ Three main views (see `src/router/index.ts`):
 
 ### Printings (Editions)
 The app covers several printings of the game (`1ed`, `2ed`; see `src/types/Edition.ts`). A hero has one entry in `build/data/heroes.json` with shared `id`, `name`, `icon` and `expansion`, and a `printings` map holding everything that differs per printing (class, complexity, stats, cards, lore, advice). A hero only lists the printings it was published in; its expansion never changes between printings.
+
+Which printing the app shows for a hero is decided by `resolve()` in `src/data/heroes.ts`: the user's choice for that hero, else their preferred printing (Settings, `?edition=1ed`), else the hero's newest printing. The hero grid shows one tile per hero.
 
 Each printing is generated as its own `Hero` with a printing ID from `variantId()`: the 2nd printing keeps the bare hero ID (`ari`), the 1st appends `1ed` (`ari1ed`). Card, FAQ and translation keys use the printing ID as their prefix. 1st printing data lives in `build/data/cards/1ed/` and `build/data/faqs/1ed/`.
 
