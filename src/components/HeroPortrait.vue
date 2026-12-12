@@ -33,7 +33,8 @@ const portraitHeight = computed(() => Math.max(props.portraitMin ?? 0, (() => {
                 <span class="hero-class">{{ $t(hero.class) }}</span>
                 <span v-if="!!level" class="hero-level">{{ level }}</span>
                 <span v-if="!isMobileVertical" class="hero-expansion">
-                    {{ $t(hero.expansion) }}<template v-if="otherEdition"> &middot; {{ $t(`app.edition.${hero.edition}.short`) }}</template>
+                    {{ $t(hero.expansion) }}<template v-if="otherEdition"> &middot;
+                        <span :style="{ color: `var(--color-edition-${hero.edition})` }">{{ $t(`app.edition.${hero.edition}.short`) }}</span></template>
                 </span>
             </h2>
             <div class="hero-stats">

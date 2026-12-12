@@ -6,6 +6,7 @@ const props = withDefaults(
         name?: string;
         complexity?: number;
         badge?: string;
+        badgeColor?: string;
         path: string;
         height?: number;
         animate?: boolean;
@@ -31,14 +32,14 @@ function handleClick() {
 
 <template>
     <div class="hero-icon" :class="{ animate, inline, pointer: !!onClick }" @click="handleClick"
-        :style="{ backgroundImage: `url(${path})`, height: `${height}px`, width: `${height * f}px`, fontSize: `${fs}rem` }">
+        :style="{ backgroundImage: `url(${path})`, height: `${height}px`, width: `${height * f}px`, fontSize: `${fs}rem`, '--badge-color': badgeColor }">
         <div class="icon-container-left">
             <slot />
         </div>
         <div v-if="complexity" class="hero-complexity">
             <template v-for="index in complexity" :key="index">&starf;</template>
         </div>
-        <div v-if="name" class="name-overlay">
+        <div v-if="name" class="name-overlay" :class="{ 'has-badge': !!badge }">
             <div class="name-overlay-text">{{ name }}</div>
             <div v-if="badge" class="name-overlay-badge">{{ badge }}</div>
         </div>
@@ -124,18 +125,37 @@ function handleClick() {
     }
 
     .name-overlay-badge {
+        --tone: var(--badge-color, #dfdfdf);
+
         align-self: center;
-        margin-top: .3em;
-        padding: 0 .6em;
-        font-size: .7em;
+        display: inline-flex;
+        align-items: center;
+        gap: .35em;
+        margin-top: .35em;
+        padding: .05em .65em .05em .5em;
+        font-size: .65em;
+        font-weight: bold;
         line-height: 1.5;
-        letter-spacing: .04em;
+        letter-spacing: .06em;
         text-transform: uppercase;
-        color: #dfdfdf;
-        background-color: rgba(0, 0, 0, .65);
-        border: 1px solid rgba(255, 255, 255, .5);
+        color: color-mix(in srgb, var(--tone) 35%, #fff);
+        background-color: color-mix(in srgb, var(--tone) 22%, rgba(0, 0, 0, .8));
+        border: 1px solid color-mix(in srgb, var(--tone) 70%, transparent);
         border-radius: 1em;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, .6);
         user-select: none;
+
+        &::before {
+            content: '';
+            width: .55em;
+            height: .55em;
+            border-radius: 50%;
+            background-color: var(--tone);
+        }
+    }
+
+    .name-overlay.has-badge .name-overlay-text {
+        border-bottom-color: color-mix(in srgb, var(--badge-color, #fff) 70%, transparent);
     }
 
     &.animate:hover .name-overlay-text {
