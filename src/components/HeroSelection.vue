@@ -111,7 +111,8 @@ const isEmpty = computed(() => {
         <div v-else-if="Array.isArray(list)" class="list">
             <HeroIcon v-for="h of list" :key="h.id" :height="portraitHeight * (scale || 1)" :name="h.name"
                 :path="h.icon" :complexity="h.complexity" :onClick="() => onClick ? onClick(h) : false"
-                        :badge="h.edition !== preferredEdition ? $t(`app.edition.${h.edition}.short`) : undefined" />
+                        :badge="h.edition !== preferredEdition ? $t(`app.edition.${h.edition}.short`) : undefined"
+                        :badgeColor="`var(--color-edition-${h.edition})`" />
         </div>
         <div v-else class="groups">
             <div v-for="group of sortIf(Object.keys(list), layouts[layout].groupOrder)" :key="group" class="group">
@@ -120,7 +121,8 @@ const isEmpty = computed(() => {
                     <HeroIcon v-for="h of list[group]" :key="h.id" :height="portraitHeight * (scale || 1)"
                         :name="h.name" :path="h.icon" :complexity="h.complexity"
                         :onClick="() => onClick ? onClick(h) : false"
-                        :badge="h.edition !== preferredEdition ? $t(`app.edition.${h.edition}.short`) : undefined" />
+                        :badge="h.edition !== preferredEdition ? $t(`app.edition.${h.edition}.short`) : undefined"
+                        :badgeColor="`var(--color-edition-${h.edition})`" />
                 </div>
             </div>
         </div>

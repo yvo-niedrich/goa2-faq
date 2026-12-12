@@ -39,6 +39,10 @@
     --color-card-b-secondary: rgb(142, 158, 248);
     --color-card-u-primary: rgb(122, 75, 150);
     --color-card-u-secondary: rgb(191, 151, 228);
+
+    /* one accent per printing, kept apart from the card colors */
+    --color-edition-1ed: rgb(222, 146, 96);
+    --color-edition-2ed: rgb(84, 204, 188);
 }
 
 .hero-card-color-y {
