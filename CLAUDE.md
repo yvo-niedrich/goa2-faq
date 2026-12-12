@@ -17,8 +17,8 @@ This project uses a **two-phase build process**:
 ### Phase 1: Data Build (`npm run build-data`)
 Processes raw hero/card/FAQ data from `build/data/` into consumable JSON files:
 - Reads hero definitions from `build/data/heroes.json`
-- Loads card data from `build/data/cards/*.json` (one file per hero)
-- Loads FAQ entries from `build/data/faqs/*.json` (hero-specific and `common.json`)
+- Loads card data from `build/data/cards/{printing}/*.json` (one file per hero and printing)
+- Loads FAQ entries from `build/data/faqs/{printing}/*.json` (hero-specific and `common.json`)
 - Generates:
   - `src/data/heroes.generated.json` - Hero metadata and card references
   - `src/data/faq.generated.json` - Card ID to FAQ ID mapping
@@ -85,17 +85,17 @@ The app covers several printings of the game (`1ed`, `2ed`; see `src/types/Editi
 
 Which printing the app shows for a hero is decided by `resolve()` in `src/data/heroes.ts`: the user's choice for that hero, else their preferred printing (Settings, `?edition=1ed`), else the hero's newest printing. The hero grid shows one tile per hero.
 
-Each printing is generated as its own `Hero` with a printing ID from `variantId()`: the 2nd printing keeps the bare hero ID (`ari`), the 1st appends `1ed` (`ari1ed`). Card, FAQ and translation keys use the printing ID as their prefix. 1st printing data lives in `build/data/cards/1ed/` and `build/data/faqs/1ed/`.
+Each printing is generated as its own `Hero` with a printing ID from `variantId()`: the 2nd printing keeps the bare hero ID (`ari`), the 1st appends `1ed` (`ari1ed`). Card, FAQ and translation keys use the printing ID as their prefix. Cards and FAQs are stored per printing in `build/data/cards/{1ed,2ed}/` and `build/data/faqs/{1ed,2ed}/`.
 
 ### Adding a New Hero
-1. Create hero card data in `build/data/cards/{hero-name}.json` following the CardRaw interface (see `build/scripts/cards.ts:6-15`)
+1. Create hero card data in `build/data/cards/{printing}/{hero-name}.json` following the CardRaw interface (see `build/scripts/cards.ts:6-15`)
 2. Add the hero to `build/data/heroes.json` with a `printings` entry that references the card file
 3. Add hero icon to `public/hero/{hero-name}.png`
 4. Run `npm run build-data` to regenerate data files
 5. See `docs/contribute-hero.md` for detailed schema and examples
 
 ### Adding FAQ Entries
-1. Add FAQ to appropriate file in `build/data/faqs/`:
+1. Add FAQ to appropriate file in `build/data/faqs/{printing}/`:
    - Hero-specific: `{hero-name}.json`
    - General rules: `common.json`
 2. FAQ structure:

@@ -1,7 +1,7 @@
 # Add missing Hero Data
 
 To add any of the missing heroes, their card need to be added to the database. The list of
-cards for a hero follow the same layout (as an example have a a look at [Arien's](../build/data/cards/arien.json) cards):
+cards for a hero follow the same layout (as an example have a a look at [Arien's](../build/data/cards/2ed/arien.json) cards):
 
 ```ts
 type CardJSON = {
@@ -28,7 +28,7 @@ one entry per printing (`1ed`, `2ed`) under `printings`:
     "expansion": "core",
     "printings": {
         "1ed": { "class": "The Tidemaster", "complexity": 1, "stats": {}, "cards": "cards/1ed/arien.json" },
-        "2ed": { "class": "The Tidemaster", "complexity": 1, "stats": {}, "cards": "cards/arien.json" }
+        "2ed": { "class": "The Tidemaster", "complexity": 1, "stats": {}, "cards": "cards/2ed/arien.json" }
     }
 }
 ```
@@ -38,7 +38,7 @@ printing) is added as another entry under `printings`; its expansion stays the s
 
 Each printing has its own ID, which prefixes its card and FAQ IDs: the 2nd printing uses the
 hero's ID (`ari`, `ari-gold-…`), the 1st printing appends `1ed` (`ari1ed`, `ari1ed-gold`). Cards
-and FAQs of the 1st printing are stored in `cards/1ed/` and `faqs/1ed/`.
+and FAQs are stored per printing, in `cards/{1ed,2ed}/` and `faqs/{1ed,2ed}/`.
 
 If you want to contribute please propose a Pull Request or provide the necessary hero information as
 a [Github Issue](https://github.com/yvo-niedrich/goa2-faq/issues/new?title=New%20Hero%3A%20%3CNAME%3E&labels=%22help%20wanted%22).
