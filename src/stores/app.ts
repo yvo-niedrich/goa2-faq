@@ -1,6 +1,6 @@
 import { useStorage } from '@vueuse/core';
 import { defineStore } from 'pinia';
-import { ref } from 'vue';
+import { computed, ref } from 'vue';
 import { defaultEdition, Edition, parseEdition } from '@/types/Edition';
 import { resolve } from '@/data/heroes';
 
@@ -23,19 +23,18 @@ export const useAppStore = defineStore('app', () => {
         currentFaqCardName.value = null;
     }
 
-    function preferred(): Edition {
-        return parseEdition(preferredEdition.value) ?? defaultEdition;
-    }
+    // The stored value may be stale or hand-edited; this is the printing actually in effect.
+    const effectiveEdition = computed(() => parseEdition(preferredEdition.value) ?? defaultEdition);
 
     /** The printing of a hero to show, following the user's per-hero choice and preference. */
     function heroFor(heroId: string): Hero | null {
-        return resolve(heroId, preferred(), parseEdition(heroEditions.value[heroId]));
+        return resolve(heroId, effectiveEdition.value, parseEdition(heroEditions.value[heroId]));
     }
 
     /** Remembers a printing for a hero; picking the one shown anyway clears the choice. */
     function chooseEdition(heroId: string, edition: Edition) {
         const choices = { ...heroEditions.value };
-        if (resolve(heroId, preferred())?.edition === edition) {
+        if (resolve(heroId, effectiveEdition.value)?.edition === edition) {
             delete choices[heroId];
         } else {
             choices[heroId] = edition;
@@ -50,6 +49,7 @@ export const useAppStore = defineStore('app', () => {
     return {
         filteredExpansions,
         preferredEdition,
+        effectiveEdition,
         heroEditions,
         heroFor,
         chooseEdition,

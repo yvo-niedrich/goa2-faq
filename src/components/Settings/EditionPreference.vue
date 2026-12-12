@@ -5,7 +5,7 @@ import { useAppStore } from '@/stores/app';
 import { editions } from '@/types/Edition';
 
 const store = useAppStore();
-const { preferredEdition, heroEditions } = storeToRefs(store);
+const { preferredEdition, effectiveEdition, heroEditions } = storeToRefs(store);
 const chosenCount = computed(() => Object.keys(heroEditions.value).length);
 </script>
 
@@ -13,8 +13,9 @@ const chosenCount = computed(() => Object.keys(heroEditions.value).length);
     <div class="edition-preference">
         <h3>{{ $t('app.settings.edition') }}</h3>
         <div class="edition-options" role="radiogroup" :aria-label="$t('app.settings.edition')">
-            <label v-for="edition in editions" :key="edition" :class="{ active: preferredEdition === edition }">
-                <input type="radio" :value="edition" v-model="preferredEdition" />
+            <label v-for="edition in editions" :key="edition" :class="{ active: effectiveEdition === edition }">
+                <input type="radio" name="preferred-edition" :value="edition"
+                    :checked="effectiveEdition === edition" @change="preferredEdition = edition" />
                 {{ $t(`app.edition.${edition}`) }}
             </label>
         </div>
@@ -46,14 +47,25 @@ const chosenCount = computed(() => Object.keys(heroEditions.value).length);
         gap: .5em;
 
         label {
+            position: relative;
             cursor: pointer;
             padding: .25em 1em;
             border: 1px solid var(--color-border);
             border-radius: 2em;
             transition: .2s ease;
 
+            /* visually hidden, but still reachable by keyboard and screen readers */
             input {
-                display: none;
+                position: absolute;
+                opacity: 0;
+                width: 1px;
+                height: 1px;
+                margin: 0;
+            }
+
+            &:has(input:focus-visible) {
+                outline: 2px solid var(--color-border-highlight);
+                outline-offset: 2px;
             }
 
             &:hover {

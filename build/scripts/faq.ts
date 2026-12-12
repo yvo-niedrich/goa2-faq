@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync, writeFileSync } from 'fs';
-import { basename } from 'path';
+import { basename, dirname } from 'path';
+import { toEdition, variantId } from '../../src/types/Edition';
 import { __data } from './paths';
 
 interface FAQ {
@@ -62,8 +63,9 @@ for (const file of files) {
         let faqKey = key;
 
         if (Number.isInteger(faqKey) || faqKey.match(/^\d+$/)) {
-            // The file name, not its path: a nested FAQ must not be prefixed with the folder.
-            faqKey = `faq-${basename(file).substring(0, 3)}-${faqKey}`;
+            // FAQ files live in a printing folder (faqs/1ed/arien.json -> faq-ari1ed-…).
+            const heroId = basename(file).substring(0, 3);
+            faqKey = `faq-${variantId(heroId, toEdition(dirname(file)))}-${faqKey}`;
         }
 
         if (faqKey.match(/-\d+$/)) {

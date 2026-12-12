@@ -11,7 +11,7 @@ const props = defineProps<{ hero: Hero; portraitMin?: number; level?: number }>(
 const { isMobile, isTablet, isDesktop, isMobileHorizontal, isMobileVertical } = useViewport();
 const app = useAppStore();
 // Only mention the printing when it differs from the one the user prefers.
-const otherEdition = computed(() => props.hero.edition !== app.preferredEdition);
+const otherEdition = computed(() => props.hero.edition !== app.effectiveEdition);
 const hasDescription = computed(() => props.hero.hasAdvice || props.hero.hasLore);
 const portraitHeight = computed(() => Math.max(props.portraitMin ?? 0, (() => {
     if (isDesktop.value) return 350;

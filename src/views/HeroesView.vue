@@ -10,9 +10,17 @@ import HeroSelection from '@/components/HeroSelection.vue';
 const props = defineProps<{ hero?: string; edition?: string; }>();
 const store = useAppStore();
 
-// Printing IDs (`ari1ed`) are not part of the URL: redirect them to hero + printing.
 watchEffect(() => {
-    if (!props.hero || printings[props.hero]) return;
+    if (!props.hero) return;
+    if (printings[props.hero]) {
+        // A pinned printing the hero doesn't have: show the URL of what is actually displayed.
+        const pinned = parseEdition(props.edition);
+        if (props.edition && !(pinned && printings[props.hero][pinned])) {
+            router.replace({ name: 'heroes', params: { hero: props.hero } });
+        }
+        return;
+    }
+    // Printing IDs (`ari1ed`) are not part of the URL: redirect them to hero + printing.
     const h = heroes[props.hero];
     if (h) {
         router.replace({ name: 'heroes', params: { hero: h.hero, edition: h.edition } });
