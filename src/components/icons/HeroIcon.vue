@@ -5,6 +5,7 @@ const props = withDefaults(
     defineProps<{
         name?: string;
         complexity?: number;
+        badge?: string;
         path: string;
         height?: number;
         animate?: boolean;
@@ -39,6 +40,7 @@ function handleClick() {
         </div>
         <div v-if="name" class="name-overlay">
             <div class="name-overlay-text">{{ name }}</div>
+            <div v-if="badge" class="name-overlay-badge">{{ badge }}</div>
         </div>
     </div>
 </template>
@@ -119,6 +121,21 @@ function handleClick() {
         text-shadow: #000 0 0 8px;
         border-top: 1px solid rgba(255, 255, 255, .5);
         border-bottom: 1px solid rgba(255, 255, 255, .5);
+    }
+
+    .name-overlay-badge {
+        align-self: center;
+        margin-top: .3em;
+        padding: 0 .6em;
+        font-size: .7em;
+        line-height: 1.5;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        color: #dfdfdf;
+        background-color: rgba(0, 0, 0, .65);
+        border: 1px solid rgba(255, 255, 255, .5);
+        border-radius: 1em;
+        user-select: none;
     }
 
     &.animate:hover .name-overlay-text {

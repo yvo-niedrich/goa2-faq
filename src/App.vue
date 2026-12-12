@@ -7,7 +7,8 @@ import { computed, onMounted } from 'vue';
 import { get } from './data/heroes';
 import TimeIndicator from './components/TimeIndicator.vue';
 import { useAppStore } from './stores/app';
-import { expansions } from './types/Expansion';
+import { Expansion, toExpansion } from './types/Expansion';
+import { parseEdition } from './types/Edition';
 import UpdateNotification from './components/UpdateNotification.vue';
 
 const store = useCompanionStore();
@@ -18,36 +19,40 @@ const repoURL = __APP_REPO__;
 
 const router = useRouter();
 const route = useRoute();
+
+function queryList(value: unknown): string[] {
+    if (typeof value === 'string') return value.split(',');
+    if (Array.isArray(value)) return value.filter((v): v is string => typeof v === 'string');
+    return [];
+}
+
+function tryExpansion(value: string): Expansion | null {
+    try {
+        return toExpansion(value.trim());
+    } catch {
+        return null;
+    }
+}
+
 onMounted(async () => {
     await router.isReady();
     const query = route.query;
 
     if (Object.keys(query).length <= 0) return;
 
-    let qExpansions: string[];
-    if (typeof query.expansions === 'string') {
-        qExpansions = query.expansions.split(',')
-    } else if (Array.isArray(query.expansions)) {
-        qExpansions = query.expansions;
+    const app = useAppStore();
+
+    const qExpansions = queryList(query.expansions).map(tryExpansion).filter((e) => !!e);
+    if (qExpansions.length) {
+        app.filteredExpansions = qExpansions;
     }
 
-    if (!qExpansions || !qExpansions.length) {
-        return;
+    const qEdition = parseEdition(query.edition);
+    if (qEdition) {
+        app.preferredEdition = qEdition;
     }
 
-    qExpansions = qExpansions
-        .map(e => e.trim())
-        .map(e => e.charAt(0).toUpperCase() + e.slice(1).toLocaleLowerCase())
-        .filter(e => expansions.includes(e as any));
-
-    if (!qExpansions.length) return;
-
-    const store = useAppStore();
-    store.filteredExpansions = qExpansions;
-
-    if (Object.keys(query).length > 0) {
-        router.replace({ query: {} });
-    }
+    router.replace({ query: {} });
 });
 
 </script>

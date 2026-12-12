@@ -1,20 +1,29 @@
 <script setup lang="ts">
-import { computed } from 'vue';
-import { get } from '@/data/heroes'
+import { computed, watchEffect } from 'vue';
+import { heroes, printings } from '@/data/heroes'
 import router from '@/router';
+import { useAppStore } from '@/stores/app';
+import { parseEdition } from '@/types/Edition';
 import HeroOverview from '@/components/HeroOverview.vue';
 import HeroSelection from '@/components/HeroSelection.vue';
 
-const props = defineProps<{ hero?: string; }>();
+const props = defineProps<{ hero?: string; edition?: string; }>();
+const store = useAppStore();
+
+// Printing IDs (`ari1ed`) are not part of the URL: redirect them to hero + printing.
+watchEffect(() => {
+    if (!props.hero || printings[props.hero]) return;
+    const h = heroes[props.hero];
+    if (h) {
+        router.replace({ name: 'heroes', params: { hero: h.hero, edition: h.edition } });
+    }
+});
 
 const selectedHero = computed(() => {
-    if (!props.hero) return null;
-    try {
-        return get(props.hero);
-    } catch (e) {
-        console.warn(e);
-        return null
-    }
+    if (!props.hero || !printings[props.hero]) return null;
+    // An edition in the URL pins the printing without remembering it.
+    const pinned = parseEdition(props.edition);
+    return (pinned && printings[props.hero][pinned]) || store.heroFor(props.hero);
 });
 
 </script>
@@ -23,7 +32,7 @@ const selectedHero = computed(() => {
     <div class="hero-overview">
         <Transition :name="'slide-' + (selectedHero ? 'left' : 'right')">
             <div class="overview-selection" v-if="!selectedHero">
-                <HeroSelection :onClick="(h) => router.push({ name: 'heroes', params: { hero: h.id } })" />
+                <HeroSelection :onClick="(h) => router.push({ name: 'heroes', params: { hero: h.hero } })" />
             </div>
 
             <div class="overview-details" v-else>

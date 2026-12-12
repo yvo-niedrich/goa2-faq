@@ -3,9 +3,10 @@ import { ref, watch } from 'vue';
 import { debounce } from '@/helper/debounce';
 import { useViewport } from '@/viewport';
 import { expansions } from '@/data/heroes';
+import { Edition, editions } from '@/types/Edition';
 
 
-function getLink(expansions: string[] = []) {
+function getLink(expansions: string[] = [], edition: Edition | '' = '') {
     let url = window.location.origin;
 
     const baseUrl = import.meta.env.BASE_URL;
@@ -16,12 +17,20 @@ function getLink(expansions: string[] = []) {
         url += baseUrl;
     }
 
+    const params: string[] = [];
     if (expansions && expansions.length) {
+        params.push('expansions=' + encodeURIComponent(expansions.join(',')));
+    }
+    if (edition) {
+        params.push('edition=' + encodeURIComponent(edition));
+    }
+
+    if (params.length) {
         if (!url.endsWith('/')) {
             url += '/';
         }
 
-        url += '?expansions=' + encodeURIComponent(expansions.join(','));
+        url += '?' + params.join('&');
     }
 
     if (url.endsWith('/')) {
@@ -33,11 +42,12 @@ function getLink(expansions: string[] = []) {
 
 const qrCodeUrl = ref('');
 const selectedExpansions = ref([]);
+const selectedEdition = ref<Edition | ''>('');
 
 const viewport = useViewport();
-watch([viewport.width, selectedExpansions], debounce(function () {
+watch([viewport.width, selectedExpansions, selectedEdition], debounce(function () {
     const qrSize = Math.min(600, Math.max(150, Math.floor(viewport.width.value * .75)));
-    qrCodeUrl.value = 'http://api.qrserver.com/v1/create-qr-code/?data=' + getLink(selectedExpansions.value) + '&size=' + qrSize + 'x' + qrSize;
+    qrCodeUrl.value = 'http://api.qrserver.com/v1/create-qr-code/?data=' + encodeURIComponent(getLink(selectedExpansions.value, selectedEdition.value)) + '&size=' + qrSize + 'x' + qrSize;
 }, 800), { immediate: true })
 
 </script>
@@ -54,10 +64,24 @@ watch([viewport.width, selectedExpansions], debounce(function () {
                     </label>
                 </li>
             </ul>
+            <ul class="edition-filter">
+                <li>
+                    <label>
+                        <input type="radio" value="" v-model="selectedEdition" />
+                        &nbsp;{{ $t('app.settings.edition.any') }}
+                    </label>
+                </li>
+                <li v-for="option in editions" :key="option">
+                    <label>
+                        <input type="radio" :value="option" v-model="selectedEdition" />
+                        &nbsp;{{ $t(`app.edition.${option}`) }}
+                    </label>
+                </li>
+            </ul>
         </div>
 
         <div class="qr-container" v-if="qrCodeUrl">
-            <div class="qr-raw no-print">{{ getLink(selectedExpansions) }}</div>
+            <div class="qr-raw no-print">{{ getLink(selectedExpansions, selectedEdition) }}</div>
             <div class="qr-raw print-only">{{ getLink() }}</div>
 
             <div class="qr-wrapper">
@@ -98,6 +122,12 @@ watch([viewport.width, selectedExpansions], debounce(function () {
 
         @media (max-width: 320px) {
             grid-template-columns: none;
+        }
+
+        &.edition-filter {
+            margin-top: .75em;
+            padding-top: .75em;
+            border-top: 1px solid var(--color-border);
         }
 
         label {
