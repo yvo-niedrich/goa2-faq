@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { heroes, expansions, sortByComplexity, sortByExpansion, sortByName, sortExpansion } from '@/data/heroes';
+import { uniqueHeroIds, expansions, sortByComplexity, sortByExpansion, sortByName, sortExpansion } from '@/data/heroes';
 import HeroIcon from '@/components/icons/HeroIcon.vue'
 import { useViewport } from '@/viewport';
 import { computed, ref } from 'vue';
@@ -45,7 +45,8 @@ const layouts: {
     },
 };
 
-const { filteredExpansions: filterExp, selectionLayout: layout } = storeToRefs(useAppStore());
+const appStore = useAppStore();
+const { filteredExpansions: filterExp, selectionLayout: layout, preferredEdition } = storeToRefs(appStore);
 
 const { isTablet, isDesktop } = useViewport();
 const portraitHeight = computed(() => isDesktop.value ? 250 : isTablet.value ? 200 : 150);
@@ -60,7 +61,10 @@ function sortIf<T>(list: T[], s: null | SortFn<T>): T[] {
 }
 
 const list = computed(() => {
-    const filtered = Object.values(heroes)
+    // One tile per hero, in the printing the user gets to see.
+    const filtered = uniqueHeroIds
+        .map(id => appStore.heroFor(id))
+        .filter(h => !!h)
         .filter(h => filterExp.value.length === 0 || filterExp.value.includes(h.expansion))
         .filter(h => h.name.toLowerCase().includes(filterName.value.toLowerCase()));
 
@@ -106,7 +110,8 @@ const isEmpty = computed(() => {
         <p v-if="isEmpty" class="empty-state">{{ $t('app.search.empty') }}</p>
         <div v-else-if="Array.isArray(list)" class="list">
             <HeroIcon v-for="h of list" :key="h.id" :height="portraitHeight * (scale || 1)" :name="h.name"
-                :path="h.icon" :complexity="h.complexity" :onClick="() => onClick ? onClick(h) : false" />
+                :path="h.icon" :complexity="h.complexity" :onClick="() => onClick ? onClick(h) : false"
+                        :badge="h.edition !== preferredEdition ? $t(`app.edition.${h.edition}.short`) : undefined" />
         </div>
         <div v-else class="groups">
             <div v-for="group of sortIf(Object.keys(list), layouts[layout].groupOrder)" :key="group" class="group">
@@ -114,7 +119,8 @@ const isEmpty = computed(() => {
                 <div class="list">
                     <HeroIcon v-for="h of list[group]" :key="h.id" :height="portraitHeight * (scale || 1)"
                         :name="h.name" :path="h.icon" :complexity="h.complexity"
-                        :onClick="() => onClick ? onClick(h) : false" />
+                        :onClick="() => onClick ? onClick(h) : false"
+                        :badge="h.edition !== preferredEdition ? $t(`app.edition.${h.edition}.short`) : undefined" />
                 </div>
             </div>
         </div>

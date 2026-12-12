@@ -1,3 +1,4 @@
+import { Edition, editions } from '@/types/Edition';
 import { Expansion, expansions as allExpansions } from '@/types/Expansion';
 import { default as inferredHeroes } from './heroes.generated.json';
 
@@ -21,6 +22,34 @@ function getExpansionIndex(v: string | Expansion): number {
 
 export function sortExpansion(a: string | Expansion, b: string | Expansion): number {
     return getExpansionIndex(a) - getExpansionIndex(b);
+}
+
+/** Every printing of every hero, by hero ID. */
+export const printings: { [heroId: string]: Partial<Record<Edition, Hero>> } = {};
+Object.values(heroes).forEach((h) => {
+    (printings[h.hero] ??= {})[h.edition as Edition] = h;
+});
+
+/** Hero IDs (not printing IDs), one per hero. */
+export const uniqueHeroIds = Object.keys(printings);
+
+/** The printings a hero was published in, oldest first. */
+export function editionsOf(heroId: string): Edition[] {
+    const p = printings[heroId] ?? {};
+    return editions.filter((e) => !!p[e]);
+}
+
+/**
+ * The printing to show for a hero: the user's choice for this hero, otherwise their preferred
+ * printing, otherwise the newest printing the hero was published in.
+ */
+export function resolve(heroId: string, preferred: Edition, chosen?: Edition | null): Hero | null {
+    const p = printings[heroId];
+    if (!p) return null;
+    if (chosen && p[chosen]) return p[chosen];
+    if (p[preferred]) return p[preferred];
+    const available = editionsOf(heroId);
+    return p[available[available.length - 1]];
 }
 
 export const get = (id: string): Hero => {

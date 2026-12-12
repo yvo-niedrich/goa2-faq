@@ -8,7 +8,7 @@ const router = createRouter({
             redirect: { name: 'heroes' },
         },
         {
-            path: '/hero/:hero?',
+            path: '/hero/:hero?/:edition?',
             name: 'heroes',
             props: true,
             component: () => import('@/views/HeroesView.vue'),
