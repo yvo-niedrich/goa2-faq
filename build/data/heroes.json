@@ -33,7 +33,7 @@
                     "initiative": 4,
                     "movement": [5, 6]
                 },
-                "cards": "cards/arien.json",
+                "cards": "cards/2ed/arien.json",
                 "lore": "Start mocking his name, and you’ll quickly discover the difference between a mermaid princess and a high elf seafarer.",
                 "advice": "- Use your gold card to move allies out of harm’s way, or to set up future attacks.\n- Your silver can force opponents to play around it while it’s in your hand and disrupt their plans when you finally activate it.\n- The red and blue level-up choices define your battlefield role the most — will you rely on your blade to fight minion waves up-close or your magic to harass enemies?\n- Both green branches enhance your mobility but require some practice to master."
             }
@@ -73,7 +73,7 @@
                     "initiative": 1,
                     "movement": [2, 4]
                 },
-                "cards": "cards/brogan.json",
+                "cards": "cards/2ed/brogan.json",
                 "lore": "Brogan regained his senses in the midst of battle. War drums resonated with the pounding in his ears, and the elf made a note to quit Drakenhuff Grog. As the enemy mounted their charge, he reached behind him: first feeling the strings of his lute, then the handle of his axe.",
                 "advice": "- Your extreme survivability is your greatest advantage. If opponents are focused on you, they aren’t attacking your allies.\n- Don’t get stranded away from the action.\n- Utilize fast travel and attacks with bonus movement to offset your low mobility.\n- An attack card in hand can be as much of a threat as an attack card played."
             }
@@ -113,7 +113,7 @@
                     "initiative": 8,
                     "movement": [7, 8]
                 },
-                "cards": "cards/tigerclaw.json",
+                "cards": "cards/2ed/tigerclaw.json",
                 "lore": "Tigerclaw is as elusive as a shadow in the desert. A useful quality to have, when half the continent wants you dead and the other half wants you quartered first and then dead.",
                 "advice": "- The best defense is not to get hit at all.\n- Use mobility and your silver card to stay alive.\n- Ranged attacks and discard effects are the main threats to you.  \n- Enemies can deny your basic attack by blocking a crucial space. Don’t let them!"
             }
@@ -153,7 +153,7 @@
                     "initiative": 6,
                     "movement": 5
                 },
-                "cards": "cards/wasp.json",
+                "cards": "cards/2ed/wasp.json",
                 "lore": "As all heiresses to the throne of the Gilded Empire, Wasp was exiled from the palace as soon as she could hold a dagger. She needs to learn to control her powers before she can face the ultimate challenge and claim her birthright.",
                 "advice": "- Your basic cards can lock down enemy heroes, preventing their escape or stopping them from threatening you or your allies.\n- While you can successfully fight in melee, you cannot afford to absorb repeated damage or high-value attacks, so choose your targets wisely and know when to disengage.\n- You have many tools to displace your enemies — by placing, pushing, or swapping them. Use these to help your team win minion waves."
             }
@@ -193,7 +193,7 @@
                     "initiative": 5,
                     "movement": [5, 6]
                 },
-                "cards": "cards/sabina.json",
+                "cards": "cards/2ed/sabina.json",
                 "lore": "Sabina was unfairly accused of atrocities after a rogue faction of soldiers in similar uniforms committed horrific acts in a neighboring city. Despite her protests of innocence, suspicion weighed heavily upon her. Feeling betrayed by those she once considered comrades, she now leads a band of minions into battle.",
                 "advice": "- You become considerably stronger when you are near friendly minions. Stay in formation!\n- Use your skills to shuffle minions on the board to foil enemy plans and assist your team.\n- Your gold card is a great defensive counter to non-ranged attacks.\n- Your choice of red card affects your preferred win condition the most. Choose wisely!"
             }
@@ -233,7 +233,7 @@
                     "initiative": 3,
                     "movement": 6
                 },
-                "cards": "cards/xargatha.json",
+                "cards": "cards/2ed/xargatha.json",
                 "lore": "Xargatha was the high priestess of the sacred shrine when it was desecrated and the holy relic was stolen. Her anger and grief were so powerful that they’ve changed her into a monster. She abandoned the temple to find the thieves and return the relic.",
                 "advice": "- Surround yourself with enemy minions to boost your powers, but be careful not to overextend.\n- Your silver card is versatile, helping you farm minions, assist allies, and set up ambushes.\n- You can use high movement on your primary red card to pursue wounded enemy heroes and finish them off with your gold card."
             }
@@ -273,7 +273,7 @@
                     "initiative": 7,
                     "movement": 5
                 },
-                "cards": "cards/dodger.json",
+                "cards": "cards/2ed/dodger.json",
                 "lore": "Dodger hated delving through the dusty tomes. It was always the more practical aspects of dark magic that fascinated her, so when a daemon offered to complete her training by bypassing the boring formalities, it took a mirror for her to realize that there was fine print in that contract.",
                 "advice": "- Your main weakness is your low defense. Keep this in mind when leveling up.\n- You are stronger when there are many empty minion spawn points in the battle zone, which can be achieved by defeating minions or displacing them through other means.\n- Play your silver card on turns when you expect enemy heroes to attack minions."
             }
@@ -295,7 +295,7 @@
                     "initiative": 4,
                     "movement": [3, 5]
                 },
-                "cards": "cards/rowenna.json",
+                "cards": "cards/2ed/rowenna.json",
                 "lore": "From a young age, Rowenna dreamed of becoming a knight. She trained relentlessly, honing her combat skills and mastering the code of chivalry. Whether facing monstrous beasts or overwhelming odds, Rowenna stands unwavering, ready to defend the innocent, support her comrades, and lead her troops to victory.",
                 "advice": "- Your silver is most effective when jumping to a space adjacent to multiple enemy units.\n- Your best chance to defeat an enemy hero with your gold card is when they have a low-defense card in their discard.\n- Talk to your teammates to maximize the impact of your red cards.\n"
             }
@@ -335,7 +335,7 @@
                     "initiative": 3,
                     "movement": [5, 6]
                 },
-                "cards": "cards/garrus.json",
+                "cards": "cards/2ed/garrus.json",
                 "lore": "Garrus was the reigning champion of the Arena until his defeat at the hands of a stranger, who tricked him into losing his temper. He roams the land, seeking to regain his title and his honor. They say that his shield can deflect a point-blank ballista shot. No one has ever dared to check if it's true.",
                 "advice": "- Attacking second with your gold card can be an easy way to deal extra damage.\n- Your silver card can be very effective against heroes with high movement values.\n- With certain builds, enemies may be forced to prioritize you as a target when you have a card in the discard. Use this to your advantage.\n"
             }
@@ -375,7 +375,7 @@
                     "initiative": 4,
                     "movement": [5, 6]
                 },
-                "cards": "cards/bain.json",
+                "cards": "cards/2ed/bain.json",
                 "lore": "I wouldn't go around asking questions about Bain. Shady character, that one. Some say he is a nobleman looking for his lost sister, some say he is just an ordinary drunk. Drunk or not, he is the best shot this side of the desert. Unless you want him for a job, stay clear of him, partner!",
                 "advice": "- The psychological effect of the bounty marker should not be underestimated.\n- Your silver card can save allies, disrupt enemies, and help clear minion waves faster."
             }
@@ -415,7 +415,7 @@
                     "initiative": 7,
                     "movement": [3, 5]
                 },
-                "cards": "cards/whisper.json",
+                "cards": "cards/2ed/whisper.json",
                 "lore": "Whisper was the Grand Judicator of the Underkingdom when he condemned a powerful noble attempting to escape punishment. Refusing to look the other way, he was blinded and left to die. As if he wasn't dead in the first place! The fools!",
                 "advice": "- Your primary weakness is your limited mobility, with the exception of your green cards.\n- Your gold card can assist your allies in hunting down enemy heroes or scaring them away.\n- However, time your gold carefully; if used at the wrong moment, the target might escape.\n- Your silver makes you difficult to kill, provided there is a wounded enemy nearby.\n"
             }
@@ -455,7 +455,7 @@
                     "initiative": 7,
                     "movement": [1, 8]
                 },
-                "cards": "cards/misa.json",
+                "cards": "cards/2ed/misa.json",
                 "lore": "Misa will fight against overwhelming odds to protect her master. Unfortunately, she has yet to find anyone worthy of her blade and loyalty.",
                 "advice": "- You only have one attack card — make it count.\n- Watch for opportunities to use your silver card for extra mobility and self-healing.\n- Your primary role in the game heavily depends on your blue and green level-up choices, so ensure they align with your teammates.\n- If your team is focused on winning the waves rather than fighting heroes, you probably don't need the \"Slash and Dash.\"\n- Your alt-green is strong, but tricky to land.\n"
             }
@@ -495,7 +495,7 @@
                     "initiative": 5,
                     "movement": [1, 5]
                 },
-                "cards": "cards/ursafar.json",
+                "cards": "cards/2ed/ursafar.json",
                 "lore": "When Ursafar roars, the frost beasts cower in their icy caves, and the tribesmen place fresh fish outside their igloos to appease the great bear.",
                 "advice": "- You excel when enemies come to you; don't waste precious movement on pursuits.\n- Often, the best way to fuel your rage is by attacking a minion with your red or gold cards. Use your blues as a backup source of rage.\n- Your biggest weakness is low base mobility, and your worst nightmare is finding yourself on the wrong side of the board after a lane push.\n- Once enraged, you can use your gold, followed by your silver, as powerful zoning tools.\n"
             }
@@ -535,7 +535,7 @@
                     "initiative": 7,
                     "movement": [6, 7]
                 },
-                "cards": "cards/silverarrow.json",
+                "cards": "cards/2ed/silverarrow.json",
                 "lore": "Silverarrow never imagined she would leave the Forest until the Oracle uttered the prophecy. The hardest step of any path is the very first one; after that, you just keep moving.",
                 "advice": "- Your ranged attacks have extended range, but they can easily be disrupted.\n- Know your weaknesses and don’t let enemies catch you off guard. Staying too close to enemy units makes you vulnerable, so maintain your distance.\n- However, don’t be tempted to avoid the fight entirely — your allies rely on your firepower and utility skills, and abandoning them could cost you the game.\n"
             }
@@ -575,7 +575,7 @@
                     "initiative": 8,
                     "movement": 6
                 },
-                "cards": "cards/min.json",
+                "cards": "cards/2ed/min.json",
                 "lore": "The monks of the Order of the Dragon once worshipped the ancient beasts. But with their patrons gone, Min and his brothers had to adopt more practical applications of their beliefs",
                 "advice": "- End movement in straight lines from enemy heroes to utilize your smoke bomb.\n- Your gold card can be powered up even if your red card was used for movement or defense.\n- Mines cover more ground but are less reliable. Grenades require precise timing.\n"
             }
@@ -597,7 +597,7 @@
                     "initiative": 1,
                     "movement": [2, 4]
                 },
-                "cards": "cards/mrak.json",
+                "cards": "cards/2ed/mrak.json",
                 "lore": "In the shadows beneath the old cobblestone bridge, where whispers of forgotten tales and echoes of passing travelers intertwine, resides Mrak. As befits a retired troll geomancer, he isn’t particularly fond of unexpected guests.",
                 "advice": "- Mrak specializes in area denial and control.\n- You are difficult to take down, especially if you level up the alternative red branch.\n- If you struggle with low mobility, the alternative green branch will get you rolling."
             }
@@ -637,7 +637,7 @@
                     "initiative": 6,
                     "movement": [4, 8]
                 },
-                "cards": "cards/cutter.json",
+                "cards": "cards/2ed/cutter.json",
                 "lore": "The daring exploits of Cutter, the captain of the skyship Black Sparrow, are the crowd favorite in every tavern across the continent! She traded her life as a noble-born debutante for that of a swashbuckler and a scoundrel.",
                 "advice": "- Both your gold and red cards can be tricky to land, so use your other tools to set them up.\n- Your silver allows you to move long distances at low initiative, enabling aggressive plays.\n- Primary blue and green rely on timing but can force tough choices on your opponents.\n- Your alternate green branch offers reliable mobility and helps set up minion takes.\n- Your alt blue can get you extra coin, if you have an action to spare."
             }
@@ -677,7 +677,7 @@
                     "initiative": 6,
                     "movement": [7, 8]
                 },
-                "cards": "cards/trinkets.json",
+                "cards": "cards/2ed/trinkets.json",
                 "lore": "Trinkets is really smart — well, by kobold standards, that is. He was expelled from Drakenhuff after almost destroying the entire city. When he’s not busy constructing doomsday devices or unearthing spare parts, he’s tinkering with his automated turret.",
                 "advice": "- Plan ahead when placing your turret to avoid spending actions on moving it each round.\n- Use the turret to tactically block key spaces.\n- Your level-up choices significantly influence your strategic options, so choose wisely."
             }
@@ -717,7 +717,7 @@
                     "initiative": [5, 8],
                     "movement": 5
                 },
-                "cards": "cards/tali.json",
+                "cards": "cards/2ed/tali.json",
                 "lore": "When she heard their voices for the first time, no one believed her. Tali held no grudges. When the frost beasts threatened her tribe, she did what she had to do. And when the village was saved, she left — the spirits were calling her.",
                 "advice": "- Tali relies on her team to do the right thing. Make sure that you are all on the same page.\n- Know when you can afford to discard a card.\n- Your basic attack benefits from attack items more than most."
             }
@@ -757,7 +757,7 @@
                     "initiative": 4,
                     "movement": [3, 7]
                 },
-                "cards": "cards/swift.json",
+                "cards": "cards/2ed/swift.json",
                 "lore": "When Swift’s application to the Royal Fleet Academy was declined, she didn’t give up on her dreams of roaming the skies. She joined the mobile scouts just before the Last War and earned her place as the best shot of her regiment.",
                 "advice": "- Threatening to attack both an enemy hero and a minion forces the hero to react.\n- The sniper rifle is more effective for pushing, while the shotgun excels against heroes.\n- Sometimes, it’s better to use your gold card to defeat an adjacent minion.\n- If you’re having difficulty landing attacks, rely on your blue and green Tactician skills."
             }
@@ -797,7 +797,7 @@
                     "initiative": 1,
                     "movement": [3, 4]
                 },
-                "cards": "cards/wuk.json",
+                "cards": "cards/2ed/wuk.json",
                 "lore": "The grove does not need protection; Wuk simply chooses to stay here. Trees make the best company when you prefer not to be disturbed. If you’re daring enough to enter his domain, whatever you do, don’t touch the trees!",
                 "advice": "- Plan ahead. Where will you need those trees next turn? And what about in the next round?\n- You can use trees to block key spaces.\n- Mobility is not your strongest attribute, so move along when the wave is about to push."
             }
@@ -837,7 +837,7 @@
                     "initiative": 8,
                     "movement": [7, 8]
                 },
-                "cards": "cards/hanu.json",
+                "cards": "cards/2ed/hanu.json",
                 "lore": "A day without mischief is a day wasted. Free from his brother’s wise guidance, Hanu roams the ruins of the old Atlantean capital, playing tricks on any would-be explorer reckless enough to enter the domain of the Great Tricker.",
                 "advice": "- Your gold card will help you stay alive as long as you have an escape route.\n- Your silver can assist your allies in landing attacks, but it can also be used on enemy heroes to force them to move early when they intended to go later.\n- It’s often worth strategizing with your team, even if it reveals your plans. You have many ways to set up your allies for success."
             }
@@ -859,7 +859,7 @@
                     "initiative": 7,
                     "movement": [5, 6]
                 },
-                "cards": "cards/brynn.json",
+                "cards": "cards/2ed/brynn.json",
                 "lore": "Born in a remote mountain settlement, Brunn was expected to become a healer like her mother. However, her true passion lay in braving the surrounding wilderness. When a mysterious plague struck and even her mother fell ill, Bryn set out for the fabled grove where the only cure could be found.",
                 "advice": "- When the condition isn’t met, your cards still have an effect. The non-conditional part is less powerful but much more reliable.\n- Coordinate with your team — they can help you unlock the full potential of your cards.\n- Your red ranged attack makes you a better pusher but also leaves you more vulnerable.\n- Use the silver to help your team get minions."
             }
@@ -881,7 +881,7 @@
                     "initiative": 2,
                     "movement": 4
                 },
-                "cards": "cards/mortimer.json",
+                "cards": "cards/2ed/mortimer.json",
                 "lore": "Mortimer the Awakener wields an ancient relic from a bygone age, forged from obsidian and infused with the pure essence of Death Metal. As he plucks the strings of his isntrument, the fallen souls of his fans rise!",
                 "advice": "- Use your zombies to zone and block enemy heroes, but be cautious not to obstruct friendly heroes' movement.\n- You are considerably stronger at higher levels and your farm blue can get you there faster."
             }
@@ -903,7 +903,7 @@
                     "initiative": 4,
                     "movement": [5, 6]
                 },
-                "cards": "cards/widget.json",
+                "cards": "cards/2ed/widget.json",
                 "lore": "Widget’s tribe clung to the old ways — quite unusual for kobolds. The young warrior paid little attention to fairy tales or the dusty prophecies about the dragons’ return, until one journey led her to a strange egg. When it hatched, she named the youngling Pyro.",
                 "advice": "- Pyro is Widget’s dragon companion, who you can summon using her silver card.\n- While Pyro is on the board, Widget becomes significantly more powerful.\n- Although Pyro is represented by a miniature, he counts as a token and can be removed by a “Clear” action — keep him out of trouble.\n- Winning with this duo comes from properly positioning Pyro and timing your gold attack."
             }
@@ -925,7 +925,7 @@
                     "initiative": 2,
                     "movement": [4, 5]
                 },
-                "cards": "cards/snorri.json",
+                "cards": "cards/2ed/snorri.json",
                 "lore": "Like any other self-respecting dwarf, Snorri never planned to go on an adventure. That plan went south when his former apprentice strayed from the path of tradition and delved into the murky realm of experimental runic graffiti. Snorri needed to adjust his plans.",
                 "advice": "- Plan ahead. Readjusting rune placement costs you an action.\n- The higher your level, the more versatile you become. Ensure you get enough coins."
             }
@@ -947,7 +947,7 @@
                     "initiative": 8,
                     "movement": [6, 7]
                 },
-                "cards": "cards/razzle.json",
+                "cards": "cards/2ed/razzle.json",
                 "lore": "A lesser-known fact about magical mirrors is that they break easily. Razzle froze as her mirror shattered into a myriad of twinkling fragments, as if a troupe of mischievous pixies had decided to test their acrobatic skills. When the silence fell, she found herself surrounded by a host of identical faces, each wearing an expression of utter confusion.",
                 "advice": "- At the start of the game or when you respawn, there's only one of you placed on the board.\n- Once a copy is spawned, you cannot spawn it again with your gold card.\n- The more of you in play, the stronger you are.\n- Your survival often relies on keeping your clones within the radius of your silver card."
             }
@@ -969,8 +969,8 @@
                     "initiative": 3,
                     "movement": [1, 4]
                 },
-                "cards": "cards/gydion.json",
-                "spellbook": "cards/gydion_spellbook.json",
+                "cards": "cards/2ed/gydion.json",
+                "spellbook": "cards/2ed/gydion_spellbook.json",
                 "lore": "Gydion the Archwizard is an odd blend of ancient wisdom and forgetfulness that could make a goldfish look like a meticulous archivist. Despite this, he has an uncanny knack for invoking the right spells at exactly the right moment.",
                 "advice": "- When casting spells, treat the actions on spell cards like any other actions.\n- Keep spells you cannot cast yet in a separate facedown pile while they remain in the spellbook."
             }
@@ -1010,7 +1010,7 @@
                     "initiative": 1,
                     "movement": [2, 5]
                 },
-                "cards": "cards/nebkher.json",
+                "cards": "cards/2ed/nebkher.json",
                 "lore": "NebKher is an enigmatic traveler, draped in exotic garb, his face concealed behind a terrifying mask. Those who have encountered him speak of his unnatural powers over the minds of living beings.",
                 "advice": "- Keep as many opponents within range of your gold as possible to maximize your options.\n- Your silver allows you to rearrange resolved cards of other heroes, which is useful for your gold.\n- Your green cards, paired with your silver, are your main mobility tool. Play them early."
             }
@@ -1050,7 +1050,7 @@
                     "initiative": 2,
                     "movement": [4, 5]
                 },
-                "cards": "cards/ignatia.json",
+                "cards": "cards/2ed/ignatia.json",
                 "lore": "There is a fine line between genius and madness, and Ignatia is the living proof of this. The dwarven fire-mage is as powerful as she is unpredictable, just like the forces she commands.",
                 "advice": "- Always aim to have a target, regardless of which side the tie-breaker coin lands on.\n- The effects tied to your team's color are less likely to be thwarted by an untimely coin flip.\n- Your silver card allows you to take full control of your powers, but it makes you significantly more vulnerable while in use."
             }
@@ -1072,7 +1072,7 @@
                     "initiative": [3, 5],
                     "movement": [1, 5]
                 },
-                "cards": "cards/takahide.json",
+                "cards": "cards/2ed/takahide.json",
                 "lore": "Takahide rose to become a feared warlord, leading his armies from victory to victory — until a lone warrior refused to obey his orders. Now, he is consumed by a relentless obsession to crush his warrior for defying him.",
                 "advice": "- You have access to three gold cards, instead of one, though only one of them is in your hand (until you reach the ultimate).\n- Plan ahead, and try to have the exact gold card that you need in your hand at the exact time when you need it.\n- A lot of your skills require allies to have discarded cards. Talk to your allies and make sure you work together as a team."
             }
@@ -1094,7 +1094,7 @@
                     "initiative": 1,
                     "movement": [2, 4]
                 },
-                "cards": "cards/emmitt.json",
+                "cards": "cards/2ed/emmitt.json",
                 "lore": "Emmitt the Traveler is a visitor from the distant future. Armed with a portable time-travel device, he fights to restore fractured timelines, using both his sharp mind and the occasional power-fist punch, appearing where and when he is needed most.",
                 "advice": "- The effect of your gold card impacts everyone, so be cautious not to endanger your allies.\n- Use your silver to boost mobility, but remember it makes you more vulnerable."
             }
