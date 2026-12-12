@@ -80,9 +80,14 @@ Three main views (see `src/router/index.ts`):
 
 ## Adding New Content
 
+### Printings (Editions)
+The app covers several printings of the game (`1ed`, `2ed`; see `src/types/Edition.ts`). A hero has one entry in `build/data/heroes.json` with shared `id`, `name`, `icon` and `expansion`, and a `printings` map holding everything that differs per printing (class, complexity, stats, cards, lore, advice). A hero only lists the printings it was published in; its expansion never changes between printings.
+
+Each printing is generated as its own `Hero` with a printing ID from `variantId()`: the 2nd printing keeps the bare hero ID (`ari`), the 1st appends `1ed` (`ari1ed`). Card, FAQ and translation keys use the printing ID as their prefix. 1st printing data lives in `build/data/cards/1ed/` and `build/data/faqs/1ed/`.
+
 ### Adding a New Hero
 1. Create hero card data in `build/data/cards/{hero-name}.json` following the CardRaw interface (see `build/scripts/cards.ts:6-15`)
-2. Add hero metadata to `build/data/heroes.json` with reference to the card file
+2. Add the hero to `build/data/heroes.json` with a `printings` entry that references the card file
 3. Add hero icon to `public/hero/{hero-name}.png`
 4. Run `npm run build-data` to regenerate data files
 5. See `docs/contribute-hero.md` for detailed schema and examples
