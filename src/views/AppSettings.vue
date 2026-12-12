@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import ProposeFAQ from '@/components/Settings/ProposeFAQ.vue';
 import QrCode from '@/components/Settings/QrCode.vue';
+import EditionPreference from '@/components/Settings/EditionPreference.vue';
 
 defineProps<{ setting?: string; }>();
 </script>
@@ -16,6 +17,7 @@ defineProps<{ setting?: string; }>();
     </div>
     <div v-else>
         <div class="app-settings">
+            <EditionPreference />
             <div>
                 <RouterLink to="/settings/faq">{{ $t('app.settings.propose-FAQ') }}</RouterLink>
             </div>
