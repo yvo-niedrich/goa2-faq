@@ -1,42 +1,93 @@
 /* eslint-disable  @typescript-eslint/no-explicit-any */
+import { Edition, editions, toEdition, variantId } from '../../src/types/Edition';
 import { toExpansion } from '../../src/types/Expansion';
 import { default as heroes } from '../data/heroes.json';
 import { loadCards } from './cards';
 
 import '../../env.d.ts';
 
+interface PrintingRaw {
+    class: string;
+    complexity: number;
+    roles?: string[];
+    stats: Record<string, unknown>;
+    cards?: string;
+    spellbook?: string;
+    lore?: string;
+    advice?: string;
+}
+
+interface HeroRaw {
+    id: string;
+    name: string;
+    icon: string;
+    expansion: string;
+    printings: Record<string, PrintingRaw>;
+}
+
+// Printings in the order they were added to the app. Heroes (and with them the generated
+// translation keys) are emitted printing by printing, so a new printing only appends to en.json.
+const buildOrder = [Edition.Second, Edition.First];
+if (editions.some((e) => !buildOrder.includes(e))) {
+    throw new Error('Every printing needs a place in buildOrder (build/scripts/hero.ts)');
+}
+
 export function load(filterFn: (h: Hero) => boolean = () => true) {
     const h: Hero[] = [];
-    for (const r of heroes) {
-        const advice = typeof r.advice === 'string' ? r.advice : null;
-        const lore = typeof r.lore === 'string' ? r.lore : null;
+    const ids = new Set<string>();
 
-        const hero: Hero = {
-            id: r.id,
-            name: r.name,
-            class: r.class,
-            icon: r.icon,
-            complexity: r.complexity,
-            expansion: toExpansion(r.expansion),
-            stats: r.stats as any,
-            cards: typeof r.cards === 'string' ? loadCards(r.cards) : [],
-            hasLore: !!lore,
-            hasAdvice: !!advice,
-            ...(r.spellbook && r.spellbook.length
-                ? { spellbook: loadCards(r.spellbook) as unknown as SpellbookCard[] }
-                : {}),
-        };
+    for (const r of heroes as HeroRaw[]) {
+        if (!r.printings || Object.keys(r.printings).length === 0) {
+            throw new Error(`Hero without printings: ${r.id}`);
+        }
+        Object.keys(r.printings).forEach(toEdition); // throws on unknown printings
+        toExpansion(r.expansion);
+    }
 
-        if (filterFn(hero)) {
-            translationCache[`${hero.id}.class`] = hero.class;
-            hero.class = `${hero.id}.class`;
+    for (const edition of buildOrder) {
+        for (const r of heroes as HeroRaw[]) {
+            const p = r.printings[edition];
+            if (!p) continue;
 
-            if (advice) translationCache[`${hero.id}.advice`] = advice;
-            if (lore) translationCache[`${hero.id}.lore`] = lore;
+            const expansion = toExpansion(r.expansion);
+            const id = variantId(r.id, edition);
+            const advice = typeof p.advice === 'string' ? p.advice : null;
+            const lore = typeof p.lore === 'string' ? p.lore : null;
 
-            h.push(hero);
-        } else {
-            console.log(`Hero Skipped: ${hero.name} / ${hero.id}`);
+            if (ids.has(id)) {
+                throw new Error(`Hero ID not unique: ${id}`);
+            }
+            ids.add(id);
+
+            const hero: Hero = {
+                id,
+                hero: r.id,
+                edition,
+                name: r.name,
+                class: p.class,
+                icon: r.icon,
+                complexity: p.complexity,
+                expansion,
+                stats: p.stats as any,
+                cards: typeof p.cards === 'string' ? loadCards(p.cards) : [],
+                hasLore: !!lore,
+                hasAdvice: !!advice,
+                ...(p.spellbook && p.spellbook.length
+                    ? { spellbook: loadCards(p.spellbook) as unknown as SpellbookCard[] }
+                    : {}),
+            };
+
+            if (filterFn(hero)) {
+                translationCache[`${hero.id}.class`] = hero.class;
+                hero.class = `${hero.id}.class`;
+
+                if (advice) translationCache[`${hero.id}.advice`] = advice;
+                if (lore) translationCache[`${hero.id}.lore`] = lore;
+
+                h.push(hero);
+            } else {
+                console.log(`Hero Skipped: ${hero.name} / ${hero.id}`);
+            }
         }
     }
 

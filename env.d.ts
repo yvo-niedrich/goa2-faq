@@ -53,8 +53,11 @@ declare interface SpellbookCard extends Card {
         | 'wish';
 }
 
+/** One printing of a hero. `id` identifies the printing, `hero` the hero across printings. */
 declare interface Hero {
     id: string;
+    hero: string;
+    edition: '1ed' | '2ed';
     name: string;
     class: string;
     icon: string;
@@ -65,6 +68,11 @@ declare interface Hero {
         defense: number | [number, number];
         initiative: number | [number, number];
         movement: number | [number, number];
+        // 1st printing only
+        initiator?: number;
+        pusher?: number;
+        brawler?: number;
+        support?: number;
     };
     cards: Card[];
     spellbook?: SpellbookCard[];
