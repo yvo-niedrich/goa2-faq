@@ -46,7 +46,7 @@ const layouts: {
 };
 
 const appStore = useAppStore();
-const { filteredExpansions: filterExp, selectionLayout: layout, preferredEdition } = storeToRefs(appStore);
+const { filteredExpansions: filterExp, selectionLayout: layout, effectiveEdition } = storeToRefs(appStore);
 
 const { isTablet, isDesktop } = useViewport();
 const portraitHeight = computed(() => isDesktop.value ? 250 : isTablet.value ? 200 : 150);
@@ -111,7 +111,7 @@ const isEmpty = computed(() => {
         <div v-else-if="Array.isArray(list)" class="list">
             <HeroIcon v-for="h of list" :key="h.id" :height="portraitHeight * (scale || 1)" :name="h.name"
                 :path="h.icon" :complexity="h.complexity" :onClick="() => onClick ? onClick(h) : false"
-                        :badge="h.edition !== preferredEdition ? $t(`app.edition.${h.edition}.short`) : undefined"
+                        :badge="h.edition !== effectiveEdition ? $t(`app.edition.${h.edition}.short`) : undefined"
                         :badgeColor="`var(--color-edition-${h.edition})`" />
         </div>
         <div v-else class="groups">
@@ -121,7 +121,7 @@ const isEmpty = computed(() => {
                     <HeroIcon v-for="h of list[group]" :key="h.id" :height="portraitHeight * (scale || 1)"
                         :name="h.name" :path="h.icon" :complexity="h.complexity"
                         :onClick="() => onClick ? onClick(h) : false"
-                        :badge="h.edition !== preferredEdition ? $t(`app.edition.${h.edition}.short`) : undefined"
+                        :badge="h.edition !== effectiveEdition ? $t(`app.edition.${h.edition}.short`) : undefined"
                         :badgeColor="`var(--color-edition-${h.edition})`" />
                 </div>
             </div>

@@ -146,6 +146,8 @@ Example: German translations must use "benachbart" for "adjacent" and "visieren"
 Format: `{hero-shortcode}-{color}-{tier}-{name-lowercase-dashed}`
 Example: `arien-gold-i-swift-strike`
 
+1st printing cards use a shorter format without the name: `{printing-id}-{color}[-{tier}][-alt]` (e.g. `ari1ed-gold`, `wuk1ed-blue-iii-alt`). Keep these IDs stable: they are stored in saved dashboard hands, FAQ `ref`s and all locale files.
+
 ### FAQ IDs
 Format: `faq-{hero-shortcode}-{unique-id}`
 Example: `faq-ari-AbCd1234`

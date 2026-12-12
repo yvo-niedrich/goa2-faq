@@ -40,7 +40,13 @@ export function load(filterFn: (h: Hero) => boolean = () => true) {
         if (!r.printings || Object.keys(r.printings).length === 0) {
             throw new Error(`Hero without printings: ${r.id}`);
         }
-        Object.keys(r.printings).forEach(toEdition); // throws on unknown printings
+        for (const key of Object.keys(r.printings)) {
+            if (toEdition(key) !== key) {
+                throw new Error(
+                    `Invalid printing "${key}" for hero ${r.id}, expected "${toEdition(key)}"`,
+                );
+            }
+        }
         toExpansion(r.expansion);
     }
 

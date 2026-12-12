@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { ref, computed } from 'vue';
-import { sortByName, heroes, get } from '@/data/heroes';
+import { sortByName, heroes, get, editionsOf } from '@/data/heroes';
 import { useFaqStore } from '@/stores/faq';
 import { storeToRefs } from 'pinia';
 
@@ -17,6 +17,8 @@ function generateId(length = 8) {
 const store = useFaqStore();
 const { hero, cards } = storeToRefs(store);
 const selectedHero = computed(() => hero.value ? get(hero.value) : null);
+// Heroes published in several printings are listed once per printing.
+const hasPrintings = (h: Hero) => editionsOf(h.hero).length > 1;
 const selectedCards = computed<Card[]>(() => cards.value?.length && selectedHero.value ? selectedHero.value.cards.filter(c => cards.value.includes(c.id)) : []);
 const faqQuestion = ref('');
 const faqAnswer = ref('');
@@ -51,7 +53,7 @@ function submitToGithub() {
         heroName = 'Multiple'
     } else {
         prefixKey = selectedHero.value.id;
-        heroName = selectedHero.value.name;
+        heroName = selectedHero.value.name + (hasPrintings(selectedHero.value) ? ` (${selectedHero.value.edition})` : '');
     }
     const issueTitle = `FAQ: ${heroName}`;
     const body = `
@@ -107,7 +109,7 @@ function reset() {
                     <select id="hero-select" v-model="hero" class="">
                         <option disabled value="">-- Choose a hero --</option>
                         <option v-for="hero in Object.values(heroes).sort(sortByName)" :key="hero.id" :value="hero.id">
-                            {{ hero.name }}
+                            {{ hero.name }}<template v-if="hasPrintings(hero)"> ({{ $t(`app.edition.${hero.edition}.short`) }})</template>
                         </option>
                     </select>
                 </div>
