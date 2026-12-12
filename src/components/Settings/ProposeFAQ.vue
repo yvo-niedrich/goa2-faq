@@ -1,7 +1,9 @@
 <script lang="ts" setup>
 import { ref, computed } from 'vue';
-import { sortByName, heroes, get, editionsOf } from '@/data/heroes';
+import { sortByName, get, editionsOf, uniqueHeroIds } from '@/data/heroes';
 import { useFaqStore } from '@/stores/faq';
+import { useAppStore } from '@/stores/app';
+import { variantId, type Edition } from '@/types/Edition';
 import { storeToRefs } from 'pinia';
 
 function generateId(length = 8) {
@@ -16,9 +18,19 @@ function generateId(length = 8) {
 
 const store = useFaqStore();
 const { hero, cards } = storeToRefs(store);
+const appStore = useAppStore();
 const selectedHero = computed(() => hero.value ? get(hero.value) : null);
-// Heroes published in several printings are listed once per printing.
-const hasPrintings = (h: Hero) => editionsOf(h.hero).length > 1;
+const heroOptions = uniqueHeroIds.map(appStore.heroFor).sort(sortByName);
+// The hero select picks the hero, the printing select picks which of its printings `hero` holds.
+const baseHero = computed({
+    get: () => selectedHero.value?.hero ?? '',
+    set: (h: string) => { hero.value = appStore.heroFor(h).id; },
+});
+const heroEditions = computed(() => selectedHero.value ? editionsOf(selectedHero.value.hero) : []);
+const edition = computed({
+    get: () => selectedHero.value?.edition ?? '',
+    set: (e: string) => { if (selectedHero.value) hero.value = variantId(selectedHero.value.hero, e as Edition); },
+});
 const selectedCards = computed<Card[]>(() => cards.value?.length && selectedHero.value ? selectedHero.value.cards.filter(c => cards.value.includes(c.id)) : []);
 const faqQuestion = ref('');
 const faqAnswer = ref('');
@@ -53,7 +65,7 @@ function submitToGithub() {
         heroName = 'Multiple'
     } else {
         prefixKey = selectedHero.value.id;
-        heroName = selectedHero.value.name + (hasPrintings(selectedHero.value) ? ` (${selectedHero.value.edition})` : '');
+        heroName = selectedHero.value.name + (heroEditions.value.length > 1 ? ` (${selectedHero.value.edition})` : '');
     }
     const issueTitle = `FAQ: ${heroName}`;
     const body = `
@@ -106,11 +118,13 @@ function reset() {
             <div class="faq-hero-wrapper">
                 <!-- Hero Selection -->
                 <div class="faq-hero">
-                    <select id="hero-select" v-model="hero" class="">
+                    <select id="hero-select" v-model="baseHero" class="">
                         <option disabled value="">-- Choose a hero --</option>
-                        <option v-for="hero in Object.values(heroes).sort(sortByName)" :key="hero.id" :value="hero.id">
-                            {{ hero.name }}<template v-if="hasPrintings(hero)"> ({{ $t(`app.edition.${hero.edition}.short`) }})</template>
-                        </option>
+                        <option v-for="h in heroOptions" :key="h.hero" :value="h.hero">{{ h.name }}</option>
+                    </select>
+                    <select v-if="heroEditions.length > 1" id="edition-select" v-model="edition"
+                        :aria-label="$t('app.hero.edition')">
+                        <option v-for="e in heroEditions" :key="e" :value="e">{{ $t(`app.edition.${e}`) }}</option>
                     </select>
                 </div>
 
@@ -182,6 +196,9 @@ function reset() {
         width: 100%;
         box-sizing: border-box;
 
+        & + select {
+            margin-top: .5em;
+        }
 
         /* Hover + focus */
         &:hover,

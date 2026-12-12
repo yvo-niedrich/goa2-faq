@@ -6,7 +6,7 @@
     },
     "faq-ari1ed-PvttfbfM": {
         "q": "What does Arien’s Alt Blue restrict?",
-        "a": "Arien’s Alt Blue restricts the movement, by a movement action, of Heroes in radius. It will not affect pushing, swapping, or placement effects (including fast travel!). It also will not restrict movement as part of other actions (such as Brogan’s Primary Red or Tigerclaw’s Primary Green). Additionally, because movement restrictions are checked at the beginning of a movement, a Hero can freely move into and through the radius of Arien’s effect without being affected.",
+        "a": "Arien’s Alt Blue restricts the movement, by a movement action, of Heroes in radius. It will not affect pushing, swapping, or placement effects (including fast travel!). It also will not restrict movement as part of other actions (such as Brogan’s Primary Red (_Mad Dash_) or Tigerclaw’s Primary Green (_Light-Fingered_)). Additionally, because movement restrictions are checked at the beginning of a movement, a Hero can freely move into and through the radius of Arien’s effect without being affected.",
         "ref": ["ari1ed-blue-ii-alt", "ari1ed-blue-iii-alt"]
     },
     "faq-ari1ed-LZuPjII4": {

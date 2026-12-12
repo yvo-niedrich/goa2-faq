@@ -6,7 +6,7 @@
     },
     "faq-was1ed-RsIXH6qE": {
         "q": "How does Wasp’s Silver work?",
-        "a": "Static Barrier divides the map into 2 regions: spaces within its radius and outside its radius, and enemy units cannot move or fast travel across the “barrier” between the two:\n- They cannot take a move action (to move of fast travel) to move across the barrier.\n- They cannot use an attack or skill involving movement to cross the barrier.\n- They cannot cross the barrier on their path, even if they cross back. That is, a hero outside the barrier cannot walk into the radius and then walk back out.\n- They _can_ use a “place” or “swap” effect (such as Arien’s Alt Blue) to cross the barrier.\n- They _can_ be pushed across the barrier (pushing is not movement) or moved by another player’s card.",
+        "a": "Static Barrier divides the map into 2 regions: spaces within its radius and outside its radius, and enemy units cannot move or fast travel across the “barrier” between the two:\n- They cannot take a move action (to move of fast travel) to move across the barrier.\n- They cannot use an attack or skill involving movement to cross the barrier.\n- They cannot cross the barrier on their path, even if they cross back. That is, a hero outside the barrier cannot walk into the radius and then walk back out.\n- They _can_ use a “place” or “swap” effect (such as Arien’s Alt Green (_Arcane Swap_)) to cross the barrier.\n- They _can_ be pushed across the barrier (pushing is not movement) or moved by another player’s card.",
         "ref": ["was1ed-silver"]
     },
     "faq-was1ed-zVFSU7zT": {
