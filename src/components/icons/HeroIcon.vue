@@ -136,8 +136,7 @@ function handleClick() {
         font-size: .65em;
         font-weight: bold;
         line-height: 1.5;
-        letter-spacing: .06em;
-        text-transform: uppercase;
+        letter-spacing: .03em;
         color: color-mix(in srgb, var(--tone) 35%, #fff);
         background-color: color-mix(in srgb, var(--tone) 22%, rgba(0, 0, 0, .8));
         border: 1px solid color-mix(in srgb, var(--tone) 70%, transparent);
