@@ -45,8 +45,6 @@
     "app.card-type.defense": "Verteidigung",
     "app.card.upgrade": "Upgrade",
     "app.card.downgrade": "Downgrade",
-    "app.card.previous": "Vorherige Karte",
-    "app.card.next": "Nächste Karte",
     "app.spell-school.cantrip": "Trick",
     "app.spell-school.evocation": "Hervorrufung",
     "app.spell-school.necromancy": "Nekromantie",

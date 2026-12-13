@@ -1,0 +1,202 @@
+<script setup lang="ts">
+import { ref } from 'vue';
+
+import HeroCard from '@/components/HeroCard.vue';
+import CardSelectPopup from '@/components/popups/CardSelectPopup.vue';
+
+defineProps<{ cards: HandCard[] }>();
+// Only matters on narrow screens, where one card is shown at a time.
+const focus = defineModel<number>('focus', { default: 0 });
+
+const choice = ref<null | { cards: Card[], select: HandCard['modify'] }>(null);
+
+function setNewCard(cards: Card[], select: HandCard['modify']) {
+    if (cards.length === 0) return;
+    if (cards.length === 1) return select(cards[0]);
+
+    choice.value = { cards, select };
+}
+</script>
+
+<template>
+    <div class="hand">
+        <CardSelectPopup v-if="choice?.cards" :cards="choice.cards" :select="choice.select"
+            :close="() => choice = null" />
+
+        <div class="hand-tabs" role="tablist">
+            <button v-for="(card, index) in cards" :key="index" type="button" role="tab" class="hand-tab"
+                :class="[`color-${card.data.color}`, { active: index === focus }]" :aria-selected="index === focus"
+                :aria-label="card.data.name" :title="card.data.name" @click="focus = index">
+                {{ card.data.tier }}
+            </button>
+        </div>
+
+        <div class="hand-cards">
+            <div v-for="(card, index) in cards" :key="index" class="hand-slot" role="tabpanel"
+                :class="{ 'is-focused': index === focus }">
+
+                <button type="button" class="card-modification upgrade"
+                    :class="{ 'disabled': card.upgrades.length === 0 }" :disabled="card.upgrades.length === 0"
+                    :title="$t('app.card.upgrade')" :aria-label="`${$t('app.card.upgrade')}: ${card.data.name}`"
+                    @click="() => setNewCard(card.upgrades, card.modify)">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="5 5 12 12" fill="none">
+                        <path d="M6 16L12 10L18 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M6 12L12 6L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <HeroCard class="card" :card="card.data" />
+
+                <button type="button" class="card-modification downgrade"
+                    :class="{ 'disabled': card.downgrades.length === 0 }" :disabled="card.downgrades.length === 0"
+                    :title="$t('app.card.downgrade')" :aria-label="`${$t('app.card.downgrade')}: ${card.data.name}`"
+                    @click="() => setNewCard(card.downgrades, card.modify)">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="5 7 12 12" fill="none">
+                        <path d="M6 8L12 14L18 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M6 12L12 18L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</template>
+
+<style scoped lang="scss">
+.hand {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: .5rem 1rem;
+}
+
+/* Every card gets the same column width; columns wrap as the screen narrows. */
+.hand-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(275px, 340px));
+    justify-content: center;
+    gap: .5rem;
+}
+
+.hand-slot {
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    flex: auto;
+    min-width: 0;
+    margin: 0;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+}
+
+.hand-tabs {
+    display: none;
+}
+
+/* Narrow screens show one card at a time, picked by a coloured tab: one tap instead of swiping. */
+@media (max-width: 767px) {
+    .hand-tabs {
+        display: flex;
+        gap: .5rem;
+        margin: .25rem 0 .5rem 0;
+    }
+
+    .hand-cards {
+        grid-template-columns: minmax(0, 480px);
+    }
+
+    .hand-slot:not(.is-focused) {
+        display: none;
+    }
+}
+
+.hand-tab {
+    flex: 1;
+    height: 2.25em;
+    border-radius: .35em;
+    border: 1px solid var(--color-border);
+    opacity: .55;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--color-heading-dark);
+    transition: all .2s ease-in-out;
+
+    &.active {
+        opacity: 1;
+        border-color: #000;
+        box-shadow:
+            0 0 0 1px var(--color-border-highlight),
+            0 2px 6px rgba(0, 0, 0, .7);
+        transform: translateY(-1px);
+    }
+
+    &.color-y {
+        background-color: var(--color-card-y-primary);
+    }
+
+    &.color-s {
+        background-color: var(--color-card-s-primary);
+    }
+
+    &.color-r {
+        background-color: var(--color-card-r-primary);
+    }
+
+    &.color-g {
+        background-color: var(--color-card-g-primary);
+    }
+
+    &.color-b {
+        background-color: var(--color-card-b-primary);
+    }
+}
+
+.card-modification {
+    transition: .5s ease-out;
+    align-self: center;
+    width: 45%;
+    height: 2rem;
+    padding: 0;
+    border: 0;
+    cursor: pointer;
+    color: var(--color-text);
+    opacity: .7;
+
+    &:hover {
+        opacity: 1;
+    }
+
+    &.upgrade {
+        border-top-right-radius: 1em;
+        border-top-left-radius: 1em;
+        background: linear-gradient(to bottom, rgba(var(--color-background-highlight-rgb), 0.5), transparent);
+
+        &:hover svg {
+            transform: translateY(-7px);
+        }
+    }
+
+    &.downgrade {
+        border-bottom-right-radius: 1em;
+        border-bottom-left-radius: 1em;
+        background: linear-gradient(to top, rgba(var(--color-background-highlight-rgb), 0.5), transparent);
+
+        &:hover svg {
+            transform: translateY(7px);
+        }
+    }
+
+    /* keeps its space so cards stay aligned across the row */
+    &.disabled {
+        visibility: hidden;
+    }
+
+    svg {
+        transition: 0.5s ease-out;
+    }
+}
+</style>
