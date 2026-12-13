@@ -81,7 +81,7 @@ Three main views (see `src/router/index.ts`):
 ## Adding New Content
 
 ### Printings (Editions)
-The app covers several printings of the game (`1ed`, `2ed`; see `src/types/Edition.ts`). A hero has one entry in `build/data/heroes.json` with shared `id`, `name`, `icon` and `expansion`, and a `printings` map holding everything that differs per printing (class, complexity, stats, cards, lore, advice). A hero only lists the printings it was published in; its expansion never changes between printings.
+The app covers several printings of the game (`1ed`, `2ed`; see `src/types/Edition.ts`). A hero has one entry in `build/data/heroes.json` with shared `id`, `name`, `icon` and `expansion`, and a `printings` map holding everything that differs per printing (class key, complexity, stats, cards, lore, advice). A hero only lists the printings it was published in; its expansion never changes between printings.
 
 Which printing the app shows for a hero is decided by `resolve()` in `src/data/heroes.ts`: the user's choice for that hero, else their preferred printing (Settings, `?edition=1ed`), else the hero's newest printing. The hero grid shows one tile per hero.
 

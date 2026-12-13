@@ -2,11 +2,13 @@
 import { Edition, editions, toEdition, variantId } from '../../src/types/Edition';
 import { toExpansion } from '../../src/types/Expansion';
 import { default as heroes } from '../data/heroes.json';
+import { default as classes } from '../data/classes.json';
 import { loadCards } from './cards';
 
 import '../../env.d.ts';
 
 interface PrintingRaw {
+    /** Key into build/data/classes.json */
     class: string;
     complexity: number;
     roles?: string[];
@@ -48,6 +50,13 @@ export function load(filterFn: (h: Hero) => boolean = () => true) {
             }
         }
         toExpansion(r.expansion);
+        for (const [edition, p] of Object.entries(r.printings)) {
+            if (!(p.class in classes)) {
+                throw new Error(
+                    `Unknown class "${p.class}" for hero ${r.id} (${edition}), add it to classes.json`,
+                );
+            }
+        }
     }
 
     for (const edition of buildOrder) {
@@ -84,8 +93,8 @@ export function load(filterFn: (h: Hero) => boolean = () => true) {
             };
 
             if (filterFn(hero)) {
-                translationCache[`${hero.id}.class`] = hero.class;
-                hero.class = `${hero.id}.class`;
+                hero.class = `class.${p.class}`;
+                translationCache[hero.class] = (classes as Record<string, string>)[p.class];
 
                 if (advice) translationCache[`${hero.id}.advice`] = advice;
                 if (lore) translationCache[`${hero.id}.lore`] = lore;

@@ -6,7 +6,7 @@
         "expansion": "core",
         "printings": {
             "1ed": {
-                "class": "The Tidemaster",
+                "class": "tidemaster",
                 "complexity": 1,
                 "roles": ["Short Range", "Mobility", "Anti-Skill"],
                 "stats": {
@@ -24,7 +24,7 @@
                 "advice": "- Your silver card is probably the most powerful tool in your arsenal. It can force your opponents to play around it, as long as you are close enough to the action.\n- Use your gold card to protect friendly units and to set up future attacks.\n- Both of your green branches are great for mobility and setting up attacks, as long as you can play around their limitations."
             },
             "2ed": {
-                "class": "The Tidemaster",
+                "class": "tidemaster",
                 "complexity": 1,
                 "roles": ["Tactician", "Disabler", "Durable", "Pusher"],
                 "stats": {
@@ -46,7 +46,7 @@
         "expansion": "core",
         "printings": {
             "1ed": {
-                "class": "The Destroyer",
+                "class": "destroyer",
                 "complexity": 1,
                 "roles": ["Long Range", "Discard", "Heal", "Self Heal"],
                 "stats": {
@@ -64,7 +64,7 @@
                 "advice": "- If you expect trouble, play your silver card.\n- Use fast travel and attacks with built-in movement to compensate for your low mobility.\n- Don’t let yourself get stranded away from the action.\n- An attack card in hand can be as much of a threat as an attack card played.\n- Do not underestimate your support options."
             },
             "2ed": {
-                "class": "The Destroyer",
+                "class": "destroyer",
                 "complexity": 1,
                 "roles": ["Durable", "Disabler", "Pusher", "Farming"],
                 "stats": {
@@ -86,7 +86,7 @@
         "expansion": "core",
         "printings": {
             "1ed": {
-                "class": "The Cutpurse",
+                "class": "cutpurse",
                 "complexity": 1,
                 "roles": ["Short Range", "Escape", "Mobility", "Farm"],
                 "stats": {
@@ -104,7 +104,7 @@
                 "advice": "- The best defense is to not get hit at all.\n- Use mobility and your silver card to stay alive.\n- Ranged attacks and discard are the main threats to you.\n- Enemies can deny you your basic attack by blocking a crucial space. Do not let them!"
             },
             "2ed": {
-                "class": "The Cutpurse",
+                "class": "cutpurse",
                 "complexity": 1,
                 "roles": ["Melee", "Disabler", "Farming"],
                 "stats": {
@@ -126,7 +126,7 @@
         "expansion": "core",
         "printings": {
             "1ed": {
-                "class": "The Warmaiden",
+                "class": "warmaiden",
                 "complexity": 1,
                 "roles": ["Long Range", "Anti-Range", "Discard", "Anti-Skill"],
                 "stats": {
@@ -144,7 +144,7 @@
                 "advice": "- Your gold card carries the most value when you are close to the enemy heroes. However, you do not have the capacity to endure consistent damage. Know when to disengage.\n- Your silver card is a versatile tool that can be used to deny enemies access to minions.\n- You have access to many tools that can disrupt enemy positioning, and deny attacks when used in the right moment."
             },
             "2ed": {
-                "class": "The Warmaiden",
+                "class": "warmaiden",
                 "complexity": 1,
                 "roles": ["Disabler", "Tactician", "Sniper"],
                 "stats": {
@@ -166,7 +166,7 @@
         "expansion": "core",
         "printings": {
             "1ed": {
-                "class": "The Gunslinger",
+                "class": "gunslinger",
                 "complexity": 1,
                 "roles": ["Short Range", "Escape", "Discard"],
                 "stats": {
@@ -184,7 +184,7 @@
                 "advice": "- You become considerably stronger when you are around friendly minions. Stay in formation!\n- Your gold card is a great defensive counter to non-ranged attacks.\n- Your main weakness is your below-average defense, paired with a lack of self-heal.\n- Position in a way to be able to use your silver.\n- Your choice of red branch will strongly impact your avenues to victory. Choose wisely."
             },
             "2ed": {
-                "class": "The Commander",
+                "class": "commander",
                 "complexity": 1,
                 "roles": ["Tactician", "Pusher"],
                 "stats": {
@@ -206,7 +206,7 @@
         "expansion": "core",
         "printings": {
             "1ed": {
-                "class": "The Changed",
+                "class": "changed",
                 "complexity": 1,
                 "roles": ["Short Range", "Self Heal", "Immobilize"],
                 "stats": {
@@ -224,7 +224,7 @@
                 "advice": "- Offense is the best defense. Use your gold card to dissuade the enemy from attacking.\n- Your silver card is extremely versatile. It can be used to farm minions more easily, assist allies, and to set up ambushes.\n- You can use high movement on your primary red card to pursue wounded enemy heroes and finish them off with your gold card."
             },
             "2ed": {
-                "class": "The Changed",
+                "class": "changed",
                 "complexity": 1,
                 "roles": ["Tactician", "Pusher", "Disabler", "Durable", "Sniper"],
                 "stats": {
@@ -246,7 +246,7 @@
         "expansion": "core",
         "printings": {
             "1ed": {
-                "class": "The Warlock",
+                "class": "warlock",
                 "complexity": 1,
                 "roles": ["Long Range", "Discard", "Self Heal", "Farm"],
                 "stats": {
@@ -264,7 +264,7 @@
                 "advice": "- Your main weakness is your low defense. Keep this in mind when leveling up.\n- You are the strongest when there are many empty minion spawn points in the battle zone. This can be achieved by defeating minions, or by displacing them through other means.\n- Some cards let you remove friendly minions. Use this to control when the lane is pushed."
             },
             "2ed": {
-                "class": "The Warlock",
+                "class": "warlock",
                 "complexity": 1,
                 "roles": ["Damager", "Sniper", "Pusher", "Farming", "Disabler"],
                 "stats": {
@@ -286,7 +286,7 @@
         "expansion": "arcane",
         "printings": {
             "2ed": {
-                "class": "The Vanguard",
+                "class": "vanguard",
                 "complexity": 2,
                 "roles": ["Melee", "Durable", "Healer", "Farming", "Pusher", "Tactician"],
                 "stats": {
@@ -308,7 +308,7 @@
         "expansion": "defiant",
         "printings": {
             "1ed": {
-                "class": "The Gladiator",
+                "class": "gladiator",
                 "complexity": 2,
                 "roles": ["Self Heal", "Discard", "Anti-Range"],
                 "stats": {
@@ -326,7 +326,7 @@
                 "advice": "- Attacking second with your gold card can be an easy way to deal extra damage.\n- Your silver can be very effective against heroes with high movement values.\n- With certain builds, enemies may be forced to prioritize you as a target when you have a card in the discard. Use this to your advantage."
             },
             "2ed": {
-                "class": "The Gladiator",
+                "class": "gladiator",
                 "complexity": 2,
                 "roles": ["Disabler", "Durable", "Tactician"],
                 "stats": {
@@ -348,7 +348,7 @@
         "expansion": "defiant",
         "printings": {
             "1ed": {
-                "class": "The Bounty Hunter",
+                "class": "bounty-hunter",
                 "complexity": 2,
                 "roles": ["Heal", "Extreme Range", "Farm", "Immobilize", "Discard"],
                 "stats": {
@@ -366,7 +366,7 @@
                 "advice": "- The psychological effect of the bounty marker should not be underestimated.\n- Your silver card is a great tool capable of both saving your allies and setting up traps."
             },
             "2ed": {
-                "class": "The Bounty Hunter",
+                "class": "bounty-hunter",
                 "complexity": 2,
                 "roles": ["Tactician", "Sniper", "Healer", "Farming", "Durable"],
                 "stats": {
@@ -388,7 +388,7 @@
         "expansion": "devoted",
         "printings": {
             "1ed": {
-                "class": "The Outcast",
+                "class": "outcast",
                 "complexity": 2,
                 "roles": ["Discard", "Long Range", "Mobility", "Escape", "Self Heal"],
                 "stats": {
@@ -406,7 +406,7 @@
                 "advice": "- Your main weakness is in your limited mobility. Use your green cards as a work-around.\n- Your gold card discard can help your allies to defeat enemy heroes, or to scare them away.\n- Time your gold card correctly; used at the wrong moment, it can help the target escape.\n- Your silver card makes you really hard to kill, as long as a nearby enemy is wounded."
             },
             "2ed": {
-                "class": "The Outcast",
+                "class": "outcast",
                 "complexity": 2,
                 "roles": ["Damager", "Durable", "Tactician", "Pusher"],
                 "stats": {
@@ -428,7 +428,7 @@
         "expansion": "devoted",
         "printings": {
             "1ed": {
-                "class": "The Samurai",
+                "class": "samurai",
                 "complexity": 2,
                 "roles": ["Short Range", "Mobility", "Farm", "Discard"],
                 "stats": {
@@ -446,7 +446,7 @@
                 "advice": "- Misa is one of the quirkiest heroes in the game. Most of your cards do not follow the usual conventions.\n- You only have one attack card. Make it count.\n- Your gold card is both your best defense and best movement, but it cannot defeat minions.\n- Your role is closely tied to your choice of green card. One branch helps with pushing the lane, while the other is more fight-oriented.\n- When used in the right moment, your silver card can both deny minions and protect allies."
             },
             "2ed": {
-                "class": "The Samurai",
+                "class": "samurai",
                 "complexity": 2,
                 "roles": ["Tactician", "Durable", "Damager"],
                 "stats": {
@@ -468,7 +468,7 @@
         "expansion": "devoted",
         "printings": {
             "1ed": {
-                "class": "The Savage",
+                "class": "savage",
                 "complexity": 2,
                 "roles": ["Discard", "Self Heal", "Farm"],
                 "stats": {
@@ -486,7 +486,7 @@
                 "advice": "- Ursafar is the best brawler in the game. Use this advantage to stay in the thick of things.\n- You are at your best when the enemies come to you. Don’t waste your precious movement actions on pointless pursuit.\n- Your biggest weakness is your low mobility. Your worst nightmare is to end up on the wrong side of the board after the lane is pushed.\n- The best way to get enraged is by attacking an enemy, or by defending with your silver card. Build your items accordingly."
             },
             "2ed": {
-                "class": "The Savage",
+                "class": "savage",
                 "complexity": 2,
                 "roles": ["Durable", "Pusher", "Farming", "Melee"],
                 "stats": {
@@ -508,7 +508,7 @@
         "expansion": "devoted",
         "printings": {
             "1ed": {
-                "class": "The Pathfinder",
+                "class": "pathfinder",
                 "complexity": 2,
                 "roles": ["Self Heal", "Heal", "Extreme Range", "Discard", "Mobility"],
                 "stats": {
@@ -526,7 +526,7 @@
                 "advice": "- Your ranged attacks are among the most powerful, but they are fairly easy to disrupt. Know your weaknesses and don’t let the enemies surprise you.\n- Being adjacent to enemy units disables a large portion of your abilities. Keep your distance!\n- While it may feel tempting to stay away from the fight, don’t leave your allies alone. They rely on your firepower and utility skills."
             },
             "2ed": {
-                "class": "The Pathfinder",
+                "class": "pathfinder",
                 "complexity": 2,
                 "roles": ["Sniper", "Damager", "Disabler", "Healer", "Farming"],
                 "stats": {
@@ -548,7 +548,7 @@
         "expansion": "renowned",
         "printings": {
             "1ed": {
-                "class": "The Dragonmonk",
+                "class": "dragonmonk",
                 "complexity": 2,
                 "roles": ["Tokens", "Short Range", "Self Heal", "Discard", "Anti-Range"],
                 "stats": {
@@ -566,7 +566,7 @@
                 "advice": "- End movement in straight lines from enemy heroes to be able to use your smoke bomb.\n- Your gold can copy the effect of your red card even if it was used for movement or defense.\n- Mines persist and cover more ground, but are less reliable. Grenades require precise timing."
             },
             "2ed": {
-                "class": "The Dragonmonk",
+                "class": "dragonmonk",
                 "complexity": 2,
                 "roles": ["Tokens", "Disabler", "Damager", "Melee"],
                 "stats": {
@@ -588,7 +588,7 @@
         "expansion": "arcane",
         "printings": {
             "2ed": {
-                "class": "The Stoneshaper",
+                "class": "stoneshaper",
                 "complexity": 3,
                 "roles": ["Melee", "Tokens", "Durable", "Disabler", "Tactician"],
                 "stats": {
@@ -610,7 +610,7 @@
         "expansion": "defiant",
         "printings": {
             "1ed": {
-                "class": "The Sky Pirate",
+                "class": "sky-pirate",
                 "complexity": 2,
                 "roles": ["Short Range", "Discard", "Mobility", "Farm"],
                 "stats": {
@@ -628,7 +628,7 @@
                 "advice": "- Both your red and gold cards can be tricky to land. This is compensated by access to multiple alternative discard options.\n- Your silver card lets you move at low initiative, which can be used to set up aggressive plays.\n- Avoid getting hit. Your defense is fairly low.\n- Your alt blue branch is not only a great mobility option, but can also be used to grant extra coins to yourself, or to your allies."
             },
             "2ed": {
-                "class": "The Sky Pirate",
+                "class": "sky-pirate",
                 "complexity": 3,
                 "roles": ["Tactician", "Disabler", "Farming"],
                 "stats": {
@@ -650,7 +650,7 @@
         "expansion": "defiant",
         "printings": {
             "1ed": {
-                "class": "The Scavenger",
+                "class": "scavenger",
                 "complexity": 3,
                 "roles": ["Tokens", "Long Range", "Anti-Skill", "Mobility", "Discard"],
                 "stats": {
@@ -668,7 +668,7 @@
                 "advice": "- Think ahead when placing your turret.\n- Avoid wasting actions to move the turret to a new spot every single round.\n- You can use your turret to block movement."
             },
             "2ed": {
-                "class": "The Scavenger",
+                "class": "scavenger",
                 "complexity": 3,
                 "roles": ["Sniper", "Damager", "Pusher"],
                 "stats": {
@@ -690,7 +690,7 @@
         "expansion": "devoted",
         "printings": {
             "1ed": {
-                "class": "The Spiritcaller",
+                "class": "spiritcaller",
                 "complexity": 3,
                 "roles": ["Tokens", "Long Range", "Heal", "Self Heal", "Discard"],
                 "stats": {
@@ -708,7 +708,7 @@
                 "advice": "- More than any other hero, Tali relies on her team to do the right thing.\n- Know when you can afford to discard.\n- You have a wide array of options, but will have to make hard choices when leveling up."
             },
             "2ed": {
-                "class": "The Spiritcaller",
+                "class": "spiritcaller",
                 "complexity": 3,
                 "roles": ["Damager", "Pusher", "Healer", "Durable", "Tokens"],
                 "stats": {
@@ -730,7 +730,7 @@
         "expansion": "renowned",
         "printings": {
             "1ed": {
-                "class": "The Sharpshooter",
+                "class": "sharpshooter",
                 "complexity": 3,
                 "roles": ["Extreme Range", "Discard", "Mobility", "Escape"],
                 "stats": {
@@ -748,7 +748,7 @@
                 "advice": "- Threatening to attack both an enemy hero and a minion will force that hero to react.\n- The sniper rifle helps more with a push, while the shotgun tends to be better against heroes.\n- Even if you were forced to discard your red, you can still swap it out of the discard with your silver and use reload to fire a shot.\n- You can use gold on your skill cards as well."
             },
             "2ed": {
-                "class": "The Sharpshooter",
+                "class": "sharpshooter",
                 "complexity": 3,
                 "roles": ["Sniper", "Farming", "Tactician"],
                 "stats": {
@@ -770,7 +770,7 @@
         "expansion": "renowned",
         "printings": {
             "1ed": {
-                "class": "The Grove Keeper",
+                "class": "grove-keeper",
                 "complexity": 3,
                 "roles": ["Tokens", "Long Range", "Heal", "Self Heal", "Discard"],
                 "stats": {
@@ -788,7 +788,7 @@
                 "advice": "- Plan ahead. Where will you need those trees next turn? What about next round?\n- Trees can be used to block specific spaces.\n- Pay extra attention to the push direction. Mobility is not your strong point."
             },
             "2ed": {
-                "class": "The Grove Guardian",
+                "class": "grove-guardian",
                 "complexity": 3,
                 "roles": ["Tokens", "Pusher", "Durable", "Sniper", "Tactician", "Healer"],
                 "stats": {
@@ -810,7 +810,7 @@
         "expansion": "renowned",
         "printings": {
             "1ed": {
-                "class": "The Trickster",
+                "class": "trickster",
                 "complexity": 3,
                 "roles": ["Extreme Range", "Escape", "Mobility", "Immobilize"],
                 "stats": {
@@ -828,7 +828,7 @@
                 "advice": "- Don’t wait too long to use your gold card. The longer you wait, the higher the risk.\n- The best moment to use your silver card on an enemy hero is when they plan to use a card with a high movement value to move.\n- It is often worth strategizing with your team, even if it reveals your plans. You have many ways to set up your allies for success."
             },
             "2ed": {
-                "class": "The Trickster",
+                "class": "trickster",
                 "complexity": 3,
                 "roles": ["Tactician", "Sniper", "Pusher"],
                 "stats": {
@@ -850,7 +850,7 @@
         "expansion": "wayward",
         "printings": {
             "2ed": {
-                "class": "The Seeker",
+                "class": "seeker",
                 "complexity": 3,
                 "roles": ["Tactician", "Damager", "Durable"],
                 "stats": {
@@ -872,7 +872,7 @@
         "expansion": "wayward",
         "printings": {
             "2ed": {
-                "class": "The Awakener",
+                "class": "awakener",
                 "complexity": 3,
                 "roles": ["Melee", "Tokens", "Farming", "Durable", "Pusher"],
                 "stats": {
@@ -894,7 +894,7 @@
         "expansion": "wayward",
         "printings": {
             "2ed": {
-                "class": "The Dragonbonded",
+                "class": "dragonbonded",
                 "complexity": 3,
                 "roles": ["Melee", "Tokens", "Damager"],
                 "stats": {
@@ -916,7 +916,7 @@
         "expansion": "arcane",
         "printings": {
             "2ed": {
-                "class": "The Runescribe",
+                "class": "runescribe",
                 "complexity": 4,
                 "roles": ["Sniper", "Farming", "Durable", "Damager", "Pusher", "Healer"],
                 "stats": {
@@ -938,7 +938,7 @@
         "expansion": "arcane",
         "printings": {
             "2ed": {
-                "class": "The Fay",
+                "class": "fay",
                 "complexity": 4,
                 "roles": ["Tactician", "Melee"],
                 "stats": {
@@ -960,7 +960,7 @@
         "expansion": "arcane",
         "printings": {
             "2ed": {
-                "class": "The Archwizard",
+                "class": "archwizard",
                 "complexity": 4,
                 "roles": ["Sniper", "Tactician", "Farming", "Damager", "Pusher", "Tokens"],
                 "stats": {
@@ -983,7 +983,7 @@
         "expansion": "defiant",
         "printings": {
             "1ed": {
-                "class": "The Harbinger",
+                "class": "harbinger",
                 "complexity": 3,
                 "roles": ["Long Range", "Tokens", "Escape", "Anti-Range"],
                 "stats": {
@@ -1001,7 +1001,7 @@
                 "advice": "- Stay close to have more targets for your gold.\n- Some abilities can let you rearrange resolved cards to pick a better candidate for your gold.\n- Your silver card is efficient at denying minions."
             },
             "2ed": {
-                "class": "The Harbinger",
+                "class": "harbinger",
                 "complexity": 4,
                 "roles": ["Disabler", "Tokens", "Sniper"],
                 "stats": {
@@ -1023,7 +1023,7 @@
         "expansion": "renowned",
         "printings": {
             "1ed": {
-                "class": "The Mad",
+                "class": "mad",
                 "complexity": 3,
                 "roles": ["Long Range", "Discard", "Tokens", "Mobility"],
                 "stats": {
@@ -1041,7 +1041,7 @@
                 "advice": "- Always aim to have a target whichever side the tie-breaker coin flips to.\n- Your silver can be used to help your allies, as well as making sure you get the desired effect.\n- The effects tied to your team’s color are less likely to be thwarted by an untimely coin flip."
             },
             "2ed": {
-                "class": "The Mad",
+                "class": "mad",
                 "complexity": 4,
                 "roles": ["Sniper", "Damager", "Tokens", "Tactician", "Pusher"],
                 "stats": {
@@ -1063,7 +1063,7 @@
         "expansion": "wayward",
         "printings": {
             "2ed": {
-                "class": "The Warlord",
+                "class": "warlord",
                 "complexity": 4,
                 "roles": ["Durable", "Sniper", "Tactician", "Damager", "Farming"],
                 "stats": {
@@ -1085,7 +1085,7 @@
         "expansion": "wayward",
         "printings": {
             "2ed": {
-                "class": "The Traveller",
+                "class": "traveller",
                 "complexity": 4,
                 "roles": ["Melee", "Tactician", "Durable", "Disabler", "Tokens"],
                 "stats": {
