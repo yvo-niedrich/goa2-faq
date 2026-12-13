@@ -42,7 +42,6 @@ function getDowngrades(list: Card[], card: Card) {
 
 function getCard(color: Card['color'], id?: string | null, modifyFn?: HandCard['modify']): HandCard {
     const list = hCards.value[color];
-    // Start on the regular card, not the Handicap that now sorts first.
     const card = (id && list.find(c => c.id === id)) || list.find(c => c.tier !== 'H') || list[0];
     const upgrades = getUpgrades(hCards.value[color], card);
     const downgrades = getDowngrades(hCards.value[color], card);
@@ -57,7 +56,6 @@ const cards = computed(() => [
     getCard('g', store.green, (card: Card) => { store.green = card.id }),
     getCard('b', store.blue, (card: Card) => { store.blue = card.id }),
 ]);
-// Not held in hand: it is a passive unlocked at the end of the game.
 const ultimate = computed(() => hCards.value['u']?.[0]);
 
 function tierToLevel(t: string | null) {

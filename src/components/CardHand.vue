@@ -7,10 +7,8 @@ import HeroCard from '@/components/HeroCard.vue';
 import CardSelectPopup from '@/components/popups/CardSelectPopup.vue';
 
 defineProps<{ cards: HandCard[], ultimate?: Card }>();
-// Only matters on narrow screens, where one card is shown at a time.
 const focus = defineModel<number>('focus', { default: 0 });
 
-// Matches the CSS breakpoint where the hand switches to tabs.
 const { isMobile } = useViewport();
 
 const choice = ref<null | { cards: Card[], select: HandCard['modify'], title: string, from: string }>(null);
@@ -68,9 +66,7 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
                 </div>
             </div>
 
-            <!-- Not held in hand: a passive unlocked late in the game, so it sits below the hand. -->
             <div v-if="ultimate" class="ultimate-slot">
-                <!-- on phones the full card would push the spellbook far down -->
                 <CollapsibleSection v-if="isMobile" class="ultimate-collapsible"
                     :title="`${$t('app.card-type.ultimate')}: ${ultimate.name}`">
                     <HeroCard class="card" :card="ultimate" />
@@ -89,7 +85,6 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
     padding: .5rem 1rem;
 }
 
-/* Gold and silver centred above red, green and blue: each card spans two of six half-columns. */
 .hand-cards {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 170px));
@@ -102,7 +97,6 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
     display: flex;
     flex-direction: column;
     grid-column: span 2;
-    /* room for the controls hanging off the card's bottom edge */
     padding-bottom: .9rem;
 
     &:first-child {
@@ -123,7 +117,6 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
 }
 
-/* a deeper footer, so the controls sit in the card's frame below the rules text */
 .hand-slot .card {
     padding-bottom: 1.6rem;
 }
@@ -136,7 +129,6 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
     display: none;
 }
 
-/* Narrow screens show one card at a time, picked by a coloured tab: one tap instead of swiping. */
 @media (max-width: 767px) {
     .hand-tabs {
         display: flex;
@@ -199,7 +191,6 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
     }
 }
 
-/* One small pill on the card's bottom edge, in the same place on every card. */
 .card-controls {
     position: absolute;
     bottom: 0;

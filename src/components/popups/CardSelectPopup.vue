@@ -4,15 +4,12 @@ import HeroCard from '../HeroCard.vue';
 
 const props = defineProps<{
     cards: Card[],
-    /** What the choice is for, e.g. "Upgrade" */
     title: string,
-    /** The card being replaced */
     from: string,
     select: (card: Card) => boolean | null | void
     close: () => boolean | null | void
 }>()
 
-// Opened only when mounted, so the enter transition plays.
 const isOpen = ref(false);
 const popupRef = ref<HTMLElement | null>(null);
 const lastFocused = document.activeElement as HTMLElement | null;
@@ -86,7 +83,6 @@ onBeforeUnmount(() => {
     z-index: 900;
 }
 
-/* Same frame as the FAQ popup */
 .card-select-popup {
     background: linear-gradient(0deg, var(--color-background-mute) 30%, var(--color-background) 90%);
     margin: 0 1.5em 0 1.15em;
@@ -133,7 +129,6 @@ onBeforeUnmount(() => {
 
         font-weight: bold;
         font-size: 1.8em;
-        /* a wide pill: an easier target than the old square-ish badge */
         padding: 0.05em 0.7em 0.15em 0.7em;
         border-radius: 1em;
         box-shadow: 0 0 8px #000000;
@@ -181,7 +176,6 @@ onBeforeUnmount(() => {
     scrollbar-color: var(--color-border) transparent;
 }
 
-/* The options side by side where they fit, so branches can be compared at a glance. */
 .card-select-options {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(275px, 100%), 1fr));

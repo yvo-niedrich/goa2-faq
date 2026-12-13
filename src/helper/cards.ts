@@ -16,7 +16,6 @@ export function sortCardsByColor(a: Card, b: Card) {
     return colorRanking[a.color] > colorRanking[b.color] ? 1 : -1;
 }
 
-// H (Handicap) is a weaker gold: it ranks below the untiered card, so it counts as a downgrade.
 const tierRanking = {
     H: -1,
     I: 1,
