@@ -41,7 +41,9 @@ function getDowngrades(list: Card[], card: Card) {
 }
 
 function getCard(color: Card['color'], id?: string | null, modifyFn?: HandCard['modify']): HandCard {
-    const card = id ? hCards.value[color].find(c => c.id === id) : hCards.value[color][0];
+    const list = hCards.value[color];
+    // Start on the regular card, not the Handicap that now sorts first.
+    const card = (id && list.find(c => c.id === id)) || list.find(c => c.tier !== 'H') || list[0];
     const upgrades = getUpgrades(hCards.value[color], card);
     const downgrades = getDowngrades(hCards.value[color], card);
 

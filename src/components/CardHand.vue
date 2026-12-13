@@ -35,31 +35,32 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
             <div v-for="(card, index) in cards" :key="index" class="hand-slot" role="tabpanel"
                 :class="{ 'is-focused': index === focus }">
 
-                <button type="button" class="card-modification upgrade"
-                    :class="{ 'disabled': card.upgrades.length === 0 }" :disabled="card.upgrades.length === 0"
-                    :title="$t('app.card.upgrade')" :aria-label="`${$t('app.card.upgrade')}: ${card.data.name}`"
-                    @click="() => setNewCard(card.upgrades, card.modify)">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="5 5 12 12" fill="none">
-                        <path d="M6 16L12 10L18 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                            stroke-linejoin="round" />
-                        <path d="M6 12L12 6L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                            stroke-linejoin="round" />
-                    </svg>
-                </button>
-
                 <HeroCard class="card" :card="card.data" />
 
-                <button type="button" class="card-modification downgrade"
-                    :class="{ 'disabled': card.downgrades.length === 0 }" :disabled="card.downgrades.length === 0"
-                    :title="$t('app.card.downgrade')" :aria-label="`${$t('app.card.downgrade')}: ${card.data.name}`"
-                    @click="() => setNewCard(card.downgrades, card.modify)">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="5 7 12 12" fill="none">
-                        <path d="M6 8L12 14L18 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                            stroke-linejoin="round" />
-                        <path d="M6 12L12 18L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                            stroke-linejoin="round" />
-                    </svg>
-                </button>
+                <div v-if="card.upgrades.length || card.downgrades.length" class="card-controls">
+                    <button type="button" class="card-modification downgrade"
+                        :disabled="card.downgrades.length === 0"
+                        :title="$t('app.card.downgrade')" :aria-label="`${$t('app.card.downgrade')}: ${card.data.name}`"
+                        @click="() => setNewCard(card.downgrades, card.modify)">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="5 7 12 12" fill="none">
+                            <path d="M6 8L12 14L18 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M6 12L12 18L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <button type="button" class="card-modification upgrade"
+                        :disabled="card.upgrades.length === 0"
+                        :title="$t('app.card.upgrade')" :aria-label="`${$t('app.card.upgrade')}: ${card.data.name}`"
+                        @click="() => setNewCard(card.upgrades, card.modify)">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="5 5 12 12" fill="none">
+                            <path d="M6 16L12 10L18 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M6 12L12 6L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
             </div>
 
             <!-- Not held in hand: a passive unlocked late in the game, so it sits below the hand. -->
@@ -87,9 +88,12 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
 }
 
 .hand-slot {
+    position: relative;
     display: flex;
     flex-direction: column;
     grid-column: span 2;
+    /* room for the controls hanging off the card's bottom edge */
+    padding-bottom: .9rem;
 
     &:first-child {
         grid-column: 2 / span 2;
@@ -176,48 +180,44 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
     }
 }
 
+/* One small pill on the card's bottom edge, in the same place on every card. */
+.card-controls {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    border: 1px solid #000;
+    border-radius: .75rem;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .6);
+}
+
 .card-modification {
-    transition: .5s ease-out;
-    align-self: center;
-    width: 45%;
-    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 1.75rem;
     padding: 0;
     border: 0;
     cursor: pointer;
     color: var(--color-text);
-    opacity: .7;
+    background: rgb(var(--color-background-highlight-rgb));
+    transition: background .2s ease-out;
 
-    &:hover {
-        opacity: 1;
+    & + & {
+        border-left: 1px solid #000;
     }
 
-    &.upgrade {
-        border-top-right-radius: 1em;
-        border-top-left-radius: 1em;
-        background: linear-gradient(to bottom, rgba(var(--color-background-highlight-rgb), 0.5), transparent);
-
-        &:hover svg {
-            transform: translateY(-7px);
-        }
+    &:hover:not(:disabled) {
+        background: rgba(var(--color-background-highlight-rgb), .6);
+        color: #fff;
     }
 
-    &.downgrade {
-        border-bottom-right-radius: 1em;
-        border-bottom-left-radius: 1em;
-        background: linear-gradient(to top, rgba(var(--color-background-highlight-rgb), 0.5), transparent);
-
-        &:hover svg {
-            transform: translateY(7px);
-        }
-    }
-
-    /* keeps its space so cards stay aligned across the row */
-    &.disabled {
-        visibility: hidden;
-    }
-
-    svg {
-        transition: 0.5s ease-out;
+    &:disabled {
+        opacity: .35;
+        cursor: default;
     }
 }
 </style>
