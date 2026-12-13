@@ -35,6 +35,7 @@
 | Move (verb)     | bewegen                       | "bewege dich", "bewegt sich"                  |
 | Movement (noun) | Bewegung                      | The stat or action type                       |
 | Push            | **stoßen**                    | NEVER "schieben" or "drücken"                 |
+| Push (lane)     | **Lane-Push** / **pushen**    | MOBA term, NEVER "vorschieben" or "stoßen"    |
 | Fizzle          | verpuffen                     | Abilities that can be executed only partially |
 | Fast Travel     | Schnellreise                  | Alternative movement                          |
 | Skill           | Fertigkeit                    | Action type, in detail unique to a hero       |
@@ -136,8 +137,13 @@
 - Always translate **"adjacent"** as:
   `benachbart` (NEVER "anliegend").
 
-- Always translate **"push"** as:
+- Always translate **"push"** (a hero pushing a unit) as:
   `stoßen` (NEVER "schieben" or "drücken").
+
+- Translate the **lane push** (the lane moving after minion battle: "the lane pushes",
+  "pushing the lane", "lose the push") with the English loanword German MOBA players use:
+  `Lane-Push` / `Push` (der) and `pushen` (e.g., _die Lane wird gepusht_, _beim Pushen der Lane_).
+  NEVER "vorschieben" or "stoßen", which would confuse it with the hero action.
 
 ### Important Distinctions
 
@@ -155,6 +161,7 @@
   - **Move** = **bewegen** (normal movement)
   - **Place** = **platzieren** (teleport-like)
   - **Push** = **stoßen** (forced movement)
+  - **Lane push** = **Lane-Push** / **pushen** (the lane advancing, not a movement type)
   - **Swap** = **tauschen** (exchange positions)
 
 ### Terms NEVER to Translate
