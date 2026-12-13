@@ -4,8 +4,6 @@ import { computed, watch } from 'vue';
 import router from '@/router';
 
 import CardHand from '@/components/CardHand.vue';
-import CollapsibleSection from '@/components/CollapsibleSection.vue';
-import HeroCard from '@/components/HeroCard.vue';
 import HeroPortrait from '@/components/HeroPortrait.vue';
 import HeroActionButton from '@/components/HeroActionButton.vue';
 import CardColorColumns from '@/components/CardColorColumns.vue';
@@ -78,11 +76,7 @@ const heroLevel = computed(() => cards.value.reduce((agg, card) => agg + tierToL
             </template>
         </HeroPortrait>
 
-        <CardHand :cards="cards" v-model:focus="store.focus" />
-
-        <CollapsibleSection v-if="ultimate" class="ultimate" :title="`${$t('app.card-type.ultimate')}: ${ultimate.name}`">
-            <HeroCard :card="ultimate" />
-        </CollapsibleSection>
+        <CardHand :cards="cards" :ultimate="ultimate" v-model:focus="store.focus" />
 
         <div v-if="hero.spellbook && hero.spellbook.length" class="spellbook-container">
             <CardColorColumns :cards="hero.spellbook" />
@@ -91,11 +85,6 @@ const heroLevel = computed(() => cards.value.reduce((agg, card) => agg + tierToL
 </template>
 
 <style scoped lang="scss">
-.ultimate {
-    max-width: 480px;
-    margin: .5rem auto 1rem auto;
-}
-
 .spellbook-container {
     transition: .25s ease-out;
     background: linear-gradient(0deg, var(--color-background-mute) 0%, var(--color-background-highlight) 70%);

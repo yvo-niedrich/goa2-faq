@@ -4,7 +4,7 @@ import { ref } from 'vue';
 import HeroCard from '@/components/HeroCard.vue';
 import CardSelectPopup from '@/components/popups/CardSelectPopup.vue';
 
-defineProps<{ cards: HandCard[] }>();
+defineProps<{ cards: HandCard[], ultimate?: Card }>();
 // Only matters on narrow screens, where one card is shown at a time.
 const focus = defineModel<number>('focus', { default: 0 });
 
@@ -61,6 +61,11 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
                     </svg>
                 </button>
             </div>
+
+            <!-- Not held in hand: a passive unlocked late in the game, so it sits below the hand. -->
+            <div v-if="ultimate" class="ultimate-slot">
+                <HeroCard class="card" :card="ultimate" />
+            </div>
         </div>
     </div>
 </template>
@@ -73,10 +78,10 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
     padding: .5rem 1rem;
 }
 
-/* Every card gets the same column width; columns wrap as the screen narrows. */
+/* Gold and silver centred above red, green and blue: each card spans two of six half-columns. */
 .hand-cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(275px, 340px));
+    grid-template-columns: repeat(6, minmax(0, 170px));
     justify-content: center;
     gap: .5rem;
 }
@@ -84,6 +89,17 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
 .hand-slot {
     display: flex;
     flex-direction: column;
+    grid-column: span 2;
+
+    &:first-child {
+        grid-column: 2 / span 2;
+    }
+}
+
+.ultimate-slot {
+    display: flex;
+    grid-column: 3 / span 2;
+    margin-top: 1rem;
 }
 
 .card {
@@ -107,6 +123,11 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
 
     .hand-cards {
         grid-template-columns: minmax(0, 480px);
+    }
+
+    .hand-slot,
+    .ultimate-slot {
+        grid-column: auto !important;
     }
 
     .hand-slot:not(.is-focused) {
