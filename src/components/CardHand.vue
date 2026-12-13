@@ -1,12 +1,17 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 
+import { useViewport } from '@/viewport';
+import CollapsibleSection from '@/components/CollapsibleSection.vue';
 import HeroCard from '@/components/HeroCard.vue';
 import CardSelectPopup from '@/components/popups/CardSelectPopup.vue';
 
 defineProps<{ cards: HandCard[], ultimate?: Card }>();
 // Only matters on narrow screens, where one card is shown at a time.
 const focus = defineModel<number>('focus', { default: 0 });
+
+// Matches the CSS breakpoint where the hand switches to tabs.
+const { isMobile } = useViewport();
 
 const choice = ref<null | { cards: Card[], select: HandCard['modify'] }>(null);
 
@@ -65,7 +70,12 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
 
             <!-- Not held in hand: a passive unlocked late in the game, so it sits below the hand. -->
             <div v-if="ultimate" class="ultimate-slot">
-                <HeroCard class="card" :card="ultimate" />
+                <!-- on phones the full card would push the spellbook far down -->
+                <CollapsibleSection v-if="isMobile" class="ultimate-collapsible"
+                    :title="`${$t('app.card-type.ultimate')}: ${ultimate.name}`">
+                    <HeroCard class="card" :card="ultimate" />
+                </CollapsibleSection>
+                <HeroCard v-else class="card" :card="ultimate" />
             </div>
         </div>
     </div>
@@ -111,6 +121,15 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
     min-width: 0;
     margin: 0;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+}
+
+/* a deeper footer, so the controls sit in the card's frame below the rules text */
+.hand-slot .card {
+    padding-bottom: 1.6rem;
+}
+
+.ultimate-collapsible {
+    flex: auto;
 }
 
 .hand-tabs {
