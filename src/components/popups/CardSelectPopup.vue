@@ -1,41 +1,81 @@
 <script setup lang="ts">
+import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue';
 import HeroCard from '../HeroCard.vue';
 
 const props = defineProps<{
     cards: Card[],
+    /** What the choice is for, e.g. "Upgrade" */
+    title: string,
+    /** The card being replaced */
+    from: string,
     select: (card: Card) => boolean | null | void
     close: () => boolean | null | void
 }>()
+
+// Opened only when mounted, so the enter transition plays.
+const isOpen = ref(false);
+const popupRef = ref<HTMLElement | null>(null);
+const lastFocused = document.activeElement as HTMLElement | null;
 
 function choice(c: Card) {
     props.select(c);
     props.close();
 }
 
+function onKeydown(event: KeyboardEvent) {
+    if (event.key === 'Escape') {
+        event.stopPropagation();
+        props.close();
+    }
+}
+
+onMounted(async () => {
+    isOpen.value = true;
+    document.body.style.overflow = 'hidden';
+    document.addEventListener('keydown', onKeydown);
+    await nextTick();
+    popupRef.value?.focus();
+});
+
+onBeforeUnmount(() => {
+    document.body.style.overflow = '';
+    document.removeEventListener('keydown', onKeydown);
+    lastFocused?.focus?.();
+});
 </script>
 
 <template>
     <Teleport to="body">
-        <div class="card-select-overlay" @click.self="close">
-            <div class="card-select-popup">
-                <button class="close-btn" @click="close">×</button>
+        <Transition name="card-select" appear>
+            <div v-if="isOpen" class="card-select-overlay" @click.self="close">
+                <div ref="popupRef" class="card-select-popup" role="dialog" aria-modal="true"
+                    :aria-label="`${title}: ${from}`" tabindex="-1">
+                    <button class="close-btn" @click="close" :aria-label="$t('app.button.close')"
+                        :title="$t('app.button.close')">×</button>
 
-                <div class="scroll-container">
+                    <div class="card-select-header">
+                        <span class="card-select-eyebrow">{{ title }}</span>
+                        <span class="card-select-from">{{ from }}</span>
+                    </div>
+
                     <div class="card-select-scroll">
-                        <div v-for="(card, id) in cards" :key="id" class="card-select-record">
-                            <HeroCard :card="card" />
-                            <div style="text-align: center;">
-                                <input class="popup-select" type="button" :value="$t('app.button.select')" @click="() => choice(card)" />
+                        <div class="card-select-options">
+                            <div v-for="card in cards" :key="card.id" class="card-select-record">
+                                <HeroCard :card="card" />
+                                <button type="button" class="card-select-button" @click="() => choice(card)"
+                                    :aria-label="`${$t('app.button.select')}: ${card.name}`">
+                                    {{ $t('app.button.select') }}
+                                </button>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </Transition>
     </Teleport>
 </template>
 
-<style lang="scss">
+<style lang="scss" scoped>
 .card-select-overlay {
     position: fixed;
     inset: 0;
@@ -46,12 +86,12 @@ function choice(c: Card) {
     z-index: 900;
 }
 
-
+/* Same frame as the FAQ popup */
 .card-select-popup {
-    transition: .5s ease-out;
-    background: var(--color-background);
-    border: 1px solid var(--color-border-hover);
+    background: linear-gradient(0deg, var(--color-background-mute) 30%, var(--color-background) 90%);
     margin: 0 1.5em 0 1.15em;
+    border-radius: 1em;
+    border: 1px solid var(--color-border-hover);
 
     box-shadow:
         inset 2px 2px 5px #000,
@@ -59,22 +99,23 @@ function choice(c: Card) {
         2px 2px 10px 1px #000,
         -2px -2px 10px 1px #000;
 
-
-    border-radius: 0.75rem;
-    padding: 1em 0;
+    padding: 1em 1.25em;
     max-width: 800px;
-    width: 90%;
+    width: 92%;
     max-height: 90vh;
-    min-height: 15vh;
     position: relative;
     display: flex;
     flex-direction: column;
 
+    &:focus {
+        outline: none;
+    }
+
     @media (max-width: 520px) {
         font-size: .9em;
         width: 95%;
+        padding: 1em .75em;
     }
-
 
     .close-btn {
         position: absolute;
@@ -84,8 +125,6 @@ function choice(c: Card) {
         transition: .5s ease-out;
         cursor: pointer;
 
-
-        /* Orange badge */
         outline: 0;
         border: 1px solid var(--color-border-hover);
         background-color: var(--color-background-soft);
@@ -93,7 +132,6 @@ function choice(c: Card) {
         text-shadow: 0 0 1px #000000;
 
         font-weight: bold;
-        vertical-align: top;
         font-size: 1.8em;
         padding: 0.1em 0.225em 0.2em 0.225em;
         border-radius: 40%;
@@ -101,82 +139,104 @@ function choice(c: Card) {
         z-index: 1;
         line-height: 1em;
 
-
         &:hover {
             color: var(--color-text);
             background-color: var(--color-background-mute);
             border: 1px solid var(--color-border-highlight);
-            box-shadow: 0 0 5px #000000;
         }
     }
+}
 
-    .scroll-container {
-        flex: 1;
-        width: 100%;
-        overflow: hidden;
-        display: flex;
-        flex-direction: column;
+.card-select-header {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: .1em;
+    padding: 0 2em .6em 0;
+    margin-bottom: .8em;
+    border-bottom: 1px solid var(--color-border-shadow);
+
+    .card-select-eyebrow {
+        font-size: .8em;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        color: var(--color-text-muted);
+        line-height: 1.2;
     }
 
-
-    .card-select-scroll {
-        position: relative;
-        overflow-y: auto;
-        flex: 1;
-        padding: 0 .75em .5em;
+    .card-select-from {
+        font-family: 'ModestoPoster', serif;
+        font-size: 1.5em;
+        line-height: 1.2;
+        color: var(--color-heading-bright);
     }
+}
 
-    .card-select-record:not(:last-of-type) {
-        position: relative;
-        padding-bottom: 1.25em;
-        margin-bottom: 1.25em;
+.card-select-scroll {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    flex: 1;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+}
 
-        &::after {
-            content: "";
-            position: absolute;
-            bottom: 0;
-            /* or use top: 100% if you want it below the div */
-            left: 2.5%;
-            /* to match 95% width with centered alignment */
-            width: 95%;
-            height: 1px;
-            background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.75), rgba(0, 0, 0, 0));
-        }
-    }
+/* The options side by side where they fit, so branches can be compared at a glance. */
+.card-select-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(275px, 100%), 1fr));
+    gap: 1em;
+}
+
+.card-select-record {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .75em;
 
     .hero-card-wrapper {
-        margin: .5em auto;
+        flex: auto;
+        width: 100%;
+        min-width: 0;
+        margin: .5em 0 0 0;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+    }
+}
+
+.card-select-button {
+    padding: .4em 2.5em;
+    color: var(--color-text);
+    background: var(--color-background-mute);
+    border: 1px solid var(--color-border);
+    border-radius: 2em;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: border-color .2s ease-out, color .2s ease-out;
+
+    &:hover {
+        color: var(--color-heading-bright);
+        border-color: var(--color-border-hover);
     }
 
-    input[type="button"] {
-        --btn-color-top: var(--color-border-highlight);
-        --btn-color-middle: var(--color-border-highlight);
-        --btn-color-bottom: var(--color-background-highlight);
+    &:active {
+        transform: scale(0.97);
+    }
+}
 
-        transition: 0.5s ease;
-        background: linear-gradient(to bottom, var(--btn-color-top), var(--btn-color-middle), var(--btn-color-bottom));
-        background-position-y: 0;
-        background-repeat: no-repeat no-repeat;
+.card-select-enter-active,
+.card-select-leave-active {
+    transition: opacity .18s ease-out;
 
-        color: var(--color-text-dark);
-        border: 1px solid #000;
-        margin: 0 auto;
-        padding: 0.6em 15%;
-        font-size: 1rem;
-        border-radius: 1em;
-        cursor: pointer;
-        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+    .card-select-popup {
+        transition: transform .18s ease-out;
+    }
+}
 
-        &:hover {
-            --btn-color-middle: var(--color-background-highlight);
-            --btn-color-bottom: var(--color-background-mute);
-            box-shadow: 0 1px 2px rgba(60, 60, 60, 0.5);
-            color: #000;
-        }
+.card-select-enter-from,
+.card-select-leave-to {
+    opacity: 0;
 
-        &:active {
-            transform: scale(0.97);
-        }
+    .card-select-popup {
+        transform: translateY(1.5em) scale(.97);
     }
 }
 </style>

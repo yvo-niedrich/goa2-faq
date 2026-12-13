@@ -13,20 +13,20 @@ const focus = defineModel<number>('focus', { default: 0 });
 // Matches the CSS breakpoint where the hand switches to tabs.
 const { isMobile } = useViewport();
 
-const choice = ref<null | { cards: Card[], select: HandCard['modify'] }>(null);
+const choice = ref<null | { cards: Card[], select: HandCard['modify'], title: string, from: string }>(null);
 
-function setNewCard(cards: Card[], select: HandCard['modify']) {
+function setNewCard(cards: Card[], select: HandCard['modify'], title: string, from: Card) {
     if (cards.length === 0) return;
     if (cards.length === 1) return select(cards[0]);
 
-    choice.value = { cards, select };
+    choice.value = { cards, select, title, from: from.name };
 }
 </script>
 
 <template>
     <div class="hand">
-        <CardSelectPopup v-if="choice?.cards" :cards="choice.cards" :select="choice.select"
-            :close="() => choice = null" />
+        <CardSelectPopup v-if="choice?.cards" :cards="choice.cards" :select="choice.select" :title="choice.title"
+            :from="choice.from" :close="() => choice = null" />
 
         <div class="hand-tabs" role="tablist">
             <button v-for="(card, index) in cards" :key="index" type="button" role="tab" class="hand-tab"
@@ -46,7 +46,7 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
                     <button type="button" class="card-modification downgrade"
                         :disabled="card.downgrades.length === 0"
                         :title="$t('app.card.downgrade')" :aria-label="`${$t('app.card.downgrade')}: ${card.data.name}`"
-                        @click="() => setNewCard(card.downgrades, card.modify)">
+                        @click="() => setNewCard(card.downgrades, card.modify, $t('app.card.downgrade'), card.data)">
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="5 7 12 12" fill="none">
                             <path d="M6 8L12 14L18 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round" />
@@ -57,7 +57,7 @@ function setNewCard(cards: Card[], select: HandCard['modify']) {
                     <button type="button" class="card-modification upgrade"
                         :disabled="card.upgrades.length === 0"
                         :title="$t('app.card.upgrade')" :aria-label="`${$t('app.card.upgrade')}: ${card.data.name}`"
-                        @click="() => setNewCard(card.upgrades, card.modify)">
+                        @click="() => setNewCard(card.upgrades, card.modify, $t('app.card.upgrade'), card.data)">
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="5 5 12 12" fill="none">
                             <path d="M6 16L12 10L18 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                 stroke-linejoin="round" />
