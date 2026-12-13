@@ -27,11 +27,15 @@ one entry per printing (`1ed`, `2ed`) under `printings`:
     "icon": "/hero/arien.png",
     "expansion": "core",
     "printings": {
-        "1ed": { "class": "The Tidemaster", "complexity": 1, "stats": {}, "cards": "cards/1ed/arien.json" },
-        "2ed": { "class": "The Tidemaster", "complexity": 1, "stats": {}, "cards": "cards/2ed/arien.json" }
+        "1ed": { "class": "tidemaster", "complexity": 1, "stats": {}, "cards": "cards/1ed/arien.json" },
+        "2ed": { "class": "tidemaster", "complexity": 1, "stats": {}, "cards": "cards/2ed/arien.json" }
     }
 }
 ```
+
+`class` is a key into [classes.json](../build/data/classes.json), which holds each class's English
+text once (`"tidemaster": "The Tidemaster"`). Printings or heroes with the same class share the key,
+so it is translated once (as `class.tidemaster`). Add a new class there before referencing it.
 
 A hero only lists the printings it was published in. A reprint of a hero (e.g. in a later
 printing) is added as another entry under `printings`; its expansion stays the same.
