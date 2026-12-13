@@ -133,7 +133,7 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
     .hand-tabs {
         display: flex;
         gap: .5rem;
-        margin: .25rem 0 .5rem 0;
+        margin: .75rem 0 1rem 0;
     }
 
     .hand-cards {
@@ -159,14 +159,12 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
     cursor: pointer;
     font-weight: bold;
     color: var(--color-heading-dark);
+    text-shadow: 0 0 3px rgba(255, 255, 255, .8);
     transition: all .2s ease-in-out;
 
     &.active {
         opacity: 1;
-        border-color: #000;
-        box-shadow:
-            0 0 0 1px var(--color-border-highlight),
-            0 2px 6px rgba(0, 0, 0, .7);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, .6);
         transform: translateY(-1px);
     }
 
@@ -180,6 +178,8 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
 
     &.color-r {
         background-color: var(--color-card-r-primary);
+        color: #fff;
+        text-shadow: 0 0 3px #000, 0 1px 2px #000;
     }
 
     &.color-g {
@@ -188,6 +188,8 @@ function setNewCard(cards: Card[], select: HandCard['modify'], title: string, fr
 
     &.color-b {
         background-color: var(--color-card-b-primary);
+        color: #fff;
+        text-shadow: 0 0 3px #000, 0 1px 2px #000;
     }
 }
 
