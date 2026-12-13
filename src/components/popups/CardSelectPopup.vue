@@ -133,8 +133,9 @@ onBeforeUnmount(() => {
 
         font-weight: bold;
         font-size: 1.8em;
-        padding: 0.1em 0.225em 0.2em 0.225em;
-        border-radius: 40%;
+        /* a wide pill: an easier target than the old square-ish badge */
+        padding: 0.05em 0.7em 0.15em 0.7em;
+        border-radius: 1em;
         box-shadow: 0 0 8px #000000;
         z-index: 1;
         line-height: 1em;
