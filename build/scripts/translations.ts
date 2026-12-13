@@ -48,8 +48,6 @@ export function applicationTranslations(): TranslationMap {
         'app.last-update': 'Last update',
         'app.card.upgrade': 'Upgrade',
         'app.card.downgrade': 'Downgrade',
-        'app.card.previous': 'Previous card',
-        'app.card.next': 'Next card',
         'app.card-type.basic': 'Basic',
         'app.card-type.basic.attack': 'Basic Attack',
         'app.card-type.basic.defense': 'Basic Defense',

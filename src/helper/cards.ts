@@ -17,11 +17,11 @@ export function sortCardsByColor(a: Card, b: Card) {
 }
 
 const tierRanking = {
+    H: -1,
     I: 1,
     II: 2,
     III: 3,
     IV: 4,
-    H: 5,
 };
 
 export function sortCardsByTier(a: Card, b: Card) {

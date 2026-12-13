@@ -3,7 +3,7 @@ import { computed, watch } from 'vue';
 
 import router from '@/router';
 
-import CardCarousel from '@/components/CardCarousel.vue';
+import CardHand from '@/components/CardHand.vue';
 import HeroPortrait from '@/components/HeroPortrait.vue';
 import HeroActionButton from '@/components/HeroActionButton.vue';
 import CardColorColumns from '@/components/CardColorColumns.vue';
@@ -41,7 +41,8 @@ function getDowngrades(list: Card[], card: Card) {
 }
 
 function getCard(color: Card['color'], id?: string | null, modifyFn?: HandCard['modify']): HandCard {
-    const card = id ? hCards.value[color].find(c => c.id === id) : hCards.value[color][0];
+    const list = hCards.value[color];
+    const card = (id && list.find(c => c.id === id)) || list.find(c => c.tier !== 'H') || list[0];
     const upgrades = getUpgrades(hCards.value[color], card);
     const downgrades = getDowngrades(hCards.value[color], card);
 
@@ -54,8 +55,8 @@ const cards = computed(() => [
     getCard('r', store.red, (card: Card) => { store.red = card.id }),
     getCard('g', store.green, (card: Card) => { store.green = card.id }),
     getCard('b', store.blue, (card: Card) => { store.blue = card.id }),
-    getCard('u'),
 ]);
+const ultimate = computed(() => hCards.value['u']?.[0]);
 
 function tierToLevel(t: string | null) {
     if (t === 'II') return 1;
@@ -75,7 +76,7 @@ const heroLevel = computed(() => cards.value.reduce((agg, card) => agg + tierToL
             </template>
         </HeroPortrait>
 
-        <CardCarousel :cards="cards" v-model:focus="store.focus" />
+        <CardHand :cards="cards" :ultimate="ultimate" v-model:focus="store.focus" />
 
         <div v-if="hero.spellbook && hero.spellbook.length" class="spellbook-container">
             <CardColorColumns :cards="hero.spellbook" />

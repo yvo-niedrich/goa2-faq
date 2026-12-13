@@ -34,8 +34,6 @@
     "app.last-update": "最后更新",
     "app.card.upgrade": "升级",
     "app.card.downgrade": "降级",
-    "app.card.previous": "上一张卡牌",
-    "app.card.next": "下一张卡牌",
     "app.card-type.basic": "基础",
     "app.card-type.basic.attack": "基础攻击",
     "app.card-type.basic.defense": "基础防御",
